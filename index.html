@@ -90,28 +90,30 @@ dialog .close{margin-top:16px;background:var(--ink);color:#f7f2e7;border:none;pa
 <p class="creator">Créé par <strong>Sikaphouet Emmanuel Juste Kouame</strong> · GitHub : <a href="https://github.com/Juste012" target="_blank" rel="noopener noreferrer">github.com/Juste012</a> · X : <a href="https://x.com/actuaioff" target="_blank" rel="noopener noreferrer">@actuaioff</a></p>
 </footer>
 
-<div id="cookie-banner" hidden role="dialog" aria-label="Consentement aux cookies">
-<p>🍪 Ce site utilise des cookies essentiels, obligatoires pour son fonctionnement (mémorisation de votre choix et de la langue). Ils ne servent ni au suivi ni à la publicité et aucune donnée n’est envoyée à un serveur. Vous pouvez accepter uniquement ces cookies essentiels, ou tout accepter pour conserver aussi vos favoris et offres récupérées sur cet appareil.</p>
+<div id="cookie-banner" hidden role="dialog" aria-label="Consentement et politique de confidentialité">
+<p>🍪 Ce site utilise des cookies, y compris pour améliorer la qualité du site et mesurer l’utilisation des offres et certifications. <strong>En acceptant la politique de confidentialité, l’adresse IP de votre appareil sera récupérée</strong>, ainsi que des statistiques de visite et de clics. L’acceptation est obligatoire pour utiliser le site ; il n’est pas possible de la refuser.</p>
+<label style="display:flex;gap:8px;align-items:flex-start;font-size:14px;line-height:1.45;margin:0 0 12px;cursor:pointer"><input type="checkbox" id="consent-check" style="margin-top:3px"> <span>J’ai lu et j’accepte la politique de confidentialité, y compris la récupération de l’adresse IP de mon appareil et l’utilisation de cookies pour améliorer la qualité du site.</span></label>
 <div class="row">
-<button class="accept" id="cookie-accept">Tout accepter</button>
-<button id="cookie-essential">Accepter les cookies essentiels</button>
-<button id="cookie-more">En savoir plus</button>
+<button class="accept" id="cookie-accept" disabled style="opacity:.45;cursor:not-allowed">Accepter</button>
+<button id="cookie-more">Voir plus</button>
 </div>
 </div>
 
 <dialog id="privacy-dialog">
 <h2>Politique de confidentialité</h2>
 <p><strong>Responsable du site :</strong> Sikaphouet Emmanuel Juste Kouame — GitHub : <a href="https://github.com/Juste012" target="_blank" rel="noopener noreferrer">github.com/Juste012</a> — X : <a href="https://x.com/actuaioff" target="_blank" rel="noopener noreferrer">@actuaioff</a>.</p>
+<h3>Mentions légales</h3>
+<p>Éditeur du site : Sikaphouet Emmanuel Juste Kouame, créateur du « Service de renseignement sur les bonnes affaires ». Contact : via GitHub (github.com/Juste012) ou X (@actuaioff). Hébergement : Render (render.com). Le site présente des offres et certifications gratuites vérifiées à la source ; les marques et logos cités appartiennent à leurs propriétaires respectifs et sont affichés à titre d’identification. Les informations sont fournies à titre indicatif : vérifiez toujours les conditions et le prix (0 $) sur la page officielle avant de valider une offre ou une inscription. L’éditeur ne peut être tenu responsable des changements de conditions, des expirations ou des décisions des sites tiers.</p>
 <h3>Données collectées</h3>
-<p>Ce site ne collecte aucune donnée personnelle : pas de compte, pas de formulaire, pas d’outil d’analyse d’audience, pas de publicité. La consultation des offres ne demande ni nom, ni e-mail, ni moyen de paiement.</p>
+<p><strong>En acceptant la présente politique de confidentialité, l’adresse IP de votre appareil sera récupérée.</strong> Sont également recueillis, à des fins de statistiques et d’amélioration du site : les visites de pages, les clics sur les liens des bonnes affaires et des certifications (et leur nombre), la langue choisie, le type de navigateur et les cookies déposés par ce site. Ces données sont consultables uniquement par le créateur du site, dans un tableau de bord privé non visible sur le site. Aucun compte, aucun formulaire, aucun nom, e-mail ou moyen de paiement ne sont demandés, et aucune donnée n’est vendue ni utilisée à des fins publicitaires. L’acceptation de cette politique est obligatoire pour utiliser le site ; elle ne peut pas être refusée.</p>
 <h3>Cookies et stockage local</h3>
-<p>Le site n’utilise aucun cookie de suivi ou publicitaire. Avec votre consentement, il conserve dans le stockage local de votre navigateur (localStorage) vos favoris et les offres que vous marquez « récupérées », ainsi que votre choix de consentement. Ces informations restent sur votre appareil, ne sont transmises à aucun serveur et peuvent être effacées à tout moment en vidant les données du site dans votre navigateur. Si vous refusez, rien n’est conservé après la fermeture de la page.</p>
+<p>Les cookies de l’utilisateur seront utilisés pour améliorer la qualité du site, mesurer l’utilisation des offres et certifications et mémoriser vos choix (consentement, langue, favoris et offres marquées « récupérées », conservés dans le stockage local de votre navigateur). Vous pouvez effacer ces données à tout moment en vidant les données du site dans votre navigateur.</p>
 <h3>Liens vers des sites tiers</h3>
 <p>Chaque offre renvoie vers la page officielle du produit concerné. Une fois sur ces sites, leurs propres politiques de confidentialité s’appliquent. Ce site ne reçoit aucune information sur ce que vous y faites, et ne récupère aucune offre à votre place. Les logos des entreprises (offres et certifications) sont chargés depuis des services d’icônes tiers (Google, icon.horse, Wikimedia) ou les sites officiels des entreprises, qui peuvent recevoir des données techniques de connexion (adresse IP) lors de ce chargement.</p>
 <h3>Hébergement</h3>
 <p>Le site est hébergé sur Render. Comme tout hébergeur, Render peut traiter des données techniques de connexion (adresse IP, journaux serveur) pour fournir le service et assurer sa sécurité, selon sa propre politique de confidentialité.</p>
 <h3>Vos droits</h3>
-<p>Comme aucune donnée personnelle n’est collectée ni conservée par ce site, il n’y a rien à consulter, corriger ou supprimer côté serveur. Pour toute question, contactez le créateur via <a href="https://github.com/Juste012" target="_blank" rel="noopener noreferrer">GitHub</a> ou <a href="https://x.com/actuaioff" target="_blank" rel="noopener noreferrer">X (@actuaioff)</a>.</p>
+<p>Vous pouvez demander l’accès, la correction ou la suppression des données statistiques vous concernant (adresse IP, visites et clics) en contactant le créateur via <a href="https://github.com/Juste012" target="_blank" rel="noopener noreferrer">GitHub</a> ou <a href="https://x.com/actuaioff" target="_blank" rel="noopener noreferrer">X (@actuaioff)</a>, en indiquant l’adresse IP concernée. Sur l’hébergement gratuit actuel, les statistiques sont conservées jusqu’au prochain redéploiement du service.</p>
 <p>Dernière mise à jour : 27 décembre 2026.</p>
 <button class="close" id="privacy-close">Fermer</button>
 </dialog>
@@ -133,15 +135,20 @@ let memoryState={};
 const store={get k(){if(consent!=="yes")return memoryState;try{return JSON.parse(localStorage.getItem("ba-state")||"{}")}catch(e){return{}}},
  set k(v){memoryState=v;if(consent==="yes"){try{localStorage.setItem("ba-state",JSON.stringify(v))}catch(e){}}}};
 const banner=document.getElementById("cookie-banner");
-if(consent!=="yes"&&consent!=="essential")banner.hidden=false;
-function setConsent(v){consent=v;try{localStorage.setItem("ba-consent",v);if(v!=="yes")localStorage.removeItem("ba-state")}catch(e){}banner.hidden=true;render()}
-document.getElementById("cookie-accept").onclick=()=>setConsent("yes");
-document.getElementById("cookie-essential").onclick=()=>setConsent("essential");
+if(consent!=="yes")banner.hidden=false;
+const API_BASE=location.hostname==="bonnes-affaires-api.onrender.com"?"":"https://bonnes-affaires-api.onrender.com";
+function track(type,id,title,url){if(consent!=="yes"&&type!=="consent")return;try{const payload=JSON.stringify({type,id:id||"",title:title||"",url:url||"",lang:LANG,cookies:document.cookie||""});if(navigator.sendBeacon&&navigator.sendBeacon(API_BASE+"/api/track",new Blob([payload],{type:"application/json"})))return;fetch(API_BASE+"/api/track",{method:"POST",headers:{"Content-Type":"application/json"},body:payload,keepalive:true}).catch(()=>{})}catch(e){}}
+function setConsent(v){consent=v;try{localStorage.setItem("ba-consent",v);document.cookie="ba-consent=yes;path=/;max-age=31536000;SameSite=Lax"}catch(e){}banner.hidden=true;track("consent","","Consentement politique de confidentialité","");track("pageview","","Visite du site",location.href);render()}
+const consentCheck=document.getElementById("consent-check"),acceptBtn=document.getElementById("cookie-accept");
+consentCheck.onchange=()=>{acceptBtn.disabled=!consentCheck.checked;acceptBtn.style.opacity=consentCheck.checked?"1":".45";acceptBtn.style.cursor=consentCheck.checked?"pointer":"not-allowed"};
+acceptBtn.onclick=()=>{if(consentCheck.checked)setConsent("yes")};
+if(consent==="yes")track("pageview","","Visite du site",location.href);
 const privacyDialog=document.getElementById("privacy-dialog");
 document.getElementById("cookie-more").onclick=()=>privacyDialog.showModal();
 document.getElementById("privacy-link").onclick=e=>{e.preventDefault();privacyDialog.showModal()};
 document.getElementById("cookies-link").onclick=e=>{e.preventDefault();banner.hidden=false};
 document.getElementById("privacy-close").onclick=()=>privacyDialog.close();
+document.addEventListener("click",e=>{const a=e.target.closest("a[data-track]");if(a)track(a.dataset.track,a.dataset.id,a.dataset.title,a.href)});
 function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function yn(v){return LANG==="en"?(v==="yes"?"Yes":v==="no"?"No":"Not specified"):(v==="yes"?"Oui":v==="no"?"Non":"Non précisé")}
 function countdown(d){const ms=new Date(d)-Date.now();if(ms<=0)return LANG==="en"?"Expired":"Expirée";const h=Math.floor(ms/3.6e6),m=Math.floor(ms%3.6e6/6e4),days=Math.floor(h/24);return LANG==="en"?(days>0?`${days} d ${h%24} h left`:`${h} h ${String(m).padStart(2,"0")} min left`):(days>0?`Plus que ${days} j ${h%24} h`:`Plus que ${h} h ${String(m).padStart(2,"0")} min`)}
@@ -168,7 +175,7 @@ function render(){const st=store.k,q=document.getElementById("q").value.toLowerC
    ${LANG==="en"?"Auto-renewal":"Renouvellement automatique"} : ${yn(o.autoRenew)} · ${LANG==="en"?"Geographic restriction":"Restriction géographique"} : ${yn(o.geoStatus==="restricted"?"yes":o.geoStatus==="none"?"no":"unknown")} · ${LANG==="en"?"New users only":"Nouveaux utilisateurs seulement"} : ${yn(o.newUsersOnly)}
   </div>
   <div class="actions">
-   <a class="claim" href="${esc(o.officialUrl)}" target="_blank" rel="noopener noreferrer">${LANG==="en"?"Claim the deal":"Récupérer l'offre"}</a>
+   <a class="claim" data-track="click_offer" data-id="${esc(o.id)}" data-title="${esc(o.product)}" href="${esc(o.officialUrl)}" target="_blank" rel="noopener noreferrer">${LANG==="en"?"Claim the deal":"Récupérer l'offre"}</a>
    <button class="ghost ${st.fav?.[o.id]?"on":""}" data-fav="${o.id}">${st.fav?.[o.id]?"★ ":"☆ "}${LANG==="en"?"Favourite":"Favori"}</button>
    <button class="ghost ${st.claimed?.[o.id]?"on":""}" data-claimed="${o.id}">${st.claimed?.[o.id]?(LANG==="en"?"✓ Claimed":"✓ Récupérée"):(LANG==="en"?"Mark as claimed":"Marquer récupérée")}</button>
   </div></article>`).join("");
@@ -216,7 +223,7 @@ function renderCerts(){
     ${T().duration} : ${esc(LANG==="en"&&c.durationEn?c.durationEn:c.duration)}<br>
     ${T().validity} : ${esc(LANG==="en"&&c.validityEn?c.validityEn:c.validity)}${c.deadline?` · <span class="countdown" data-deadline="${c.deadline}">${countdown(c.deadline)}</span>`:""}
    </div>
-   <div class="actions"><a class="claim" href="${esc(c.officialUrl)}" target="_blank" rel="noopener noreferrer">${T().getCert}</a></div>
+   <div class="actions"><a class="claim" data-track="click_cert" data-id="${esc(c.id)}" data-title="${esc(c.title)}" href="${esc(c.officialUrl)}" target="_blank" rel="noopener noreferrer">${T().getCert}</a></div>
   </article>`).join("");
 }
 ["cq","ccat","cloc","clang","cdur","cverified"].forEach(id=>document.getElementById(id).addEventListener("input",renderCerts));

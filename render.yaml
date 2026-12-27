@@ -8,3 +8,18 @@ services:
       - path: /offers.json
         name: Cache-Control
         value: no-cache
+      - path: /certifications.json
+        name: Cache-Control
+        value: no-cache
+  - type: web
+    name: bonnes-affaires-api
+    runtime: node
+    plan: free
+    buildCommand: ""
+    startCommand: node server.js
+    healthCheckPath: /healthz
+    envVars:
+      - key: ADMIN_USER
+        value: juste
+      - key: ADMIN_PASSWORD
+        generateValue: true

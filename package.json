@@ -1,0 +1,1 @@
+{"description":"Service de renseignement sur les bonnes affaires : offres gratuites vérifiées et certifications gratuites, mises à jour trois fois par jour.","engines":{"node":">=18"},"main":"server.js","name":"bonnes-affaires","private":true,"scripts":{"start":"node server.js"},"version":"1.1.0"}
