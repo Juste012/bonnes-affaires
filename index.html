@@ -50,6 +50,11 @@ dialog .close{margin-top:16px;background:var(--ink);color:#f7f2e7;border:none;pa
 <p>Offres gratuites vérifiées sur les pages officielles, classées S/A/B/C. Mis à jour automatiquement trois fois par jour. <span id="updated"></span></p>
 </header>
 <main>
+<nav class="tabs" id="sections">
+<button data-section="offers" class="active">🎁 Bonnes affaires</button>
+<button data-section="certs">🎓 Certifications gratuites</button>
+</nav>
+<section id="offers-section">
 <div class="controls">
 <input type="search" id="q" placeholder="Rechercher une offre…" aria-label="Rechercher">
 <select id="cat" aria-label="Catégorie"><option value="">Toutes catégories</option></select>
@@ -60,6 +65,27 @@ dialog .close{margin-top:16px;background:var(--ink);color:#f7f2e7;border:none;pa
 <nav class="tabs" id="tabs"></nav>
 <section class="grid" id="grid"></section>
 <p class="empty" id="empty" hidden>Aucune offre dans cette rubrique pour le moment.</p>
+</section>
+<section id="certs-section" hidden>
+<h2 style="margin:8px 0 4px">🎓 Certifications obtenables gratuitement</h2>
+<p style="color:var(--muted);margin:0 0 10px">Recherche avancée par catégorie, localisation de l’entreprise délivrante, langue et durée. <span id="certs-updated"></span></p>
+<div class="controls">
+<input type="search" id="cq" placeholder="Rechercher un certificat, une entreprise…" aria-label="Rechercher une certification">
+<select id="ccat" aria-label="Catégorie du certificat"><option value="">Toutes catégories</option></select>
+<select id="cloc" aria-label="Localisation de l’entreprise délivrante"><option value="">Toutes localisations</option></select>
+<select id="clang" aria-label="Langue"><option value="">Toutes langues</option></select>
+<select id="cdur" aria-label="Durée maximale">
+<option value="">Toutes durées</option>
+<option value="5">5 h maximum</option>
+<option value="10">10 h maximum</option>
+<option value="30">30 h maximum</option>
+<option value="100">100 h maximum</option>
+</select>
+<label class="badge" style="align-self:center"><input type="checkbox" id="cverified"> Vérifiées seulement</label>
+</div>
+<section class="grid" id="certs-grid"></section>
+<p class="empty" id="certs-empty" hidden>Aucune certification ne correspond à ces critères.</p>
+</section>
 </main>
 <footer>
 <p>Les favoris et les offres marquées « récupérées » sont conservés sur cet appareil uniquement. Vérifiez toujours le prix affiché (0 $) et les conditions sur la page officielle avant de valider une offre. Les informations non vérifiées sont signalées en rouge.</p>
@@ -153,6 +179,49 @@ setInterval(()=>document.querySelectorAll("[data-deadline]").forEach(el=>el.text
 fetch("offers.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{offers=d.offers||[];
  document.getElementById("updated").textContent="Dernière mise à jour : "+new Date(d.updatedAt).toLocaleString("fr-FR",{timeZone:"Africa/Abidjan"})+" (Abidjan).";
  render()}).catch(()=>{document.getElementById("empty").hidden=false;document.getElementById("empty").textContent="Impossible de charger les offres pour le moment."});
+
+// ===== Certifications gratuites =====
+let certifications=[];
+const sectionsEl=document.getElementById("sections");
+sectionsEl.querySelectorAll("button").forEach(b=>b.onclick=()=>{
+  sectionsEl.querySelectorAll("button").forEach(x=>x.classList.toggle("active",x===b));
+  document.getElementById("offers-section").hidden=b.dataset.section!=="offers";
+  document.getElementById("certs-section").hidden=b.dataset.section!=="certs";
+});
+function fillSelect(id,values){const el=document.getElementById(id);[...new Set(values)].sort().forEach(v=>{const o=document.createElement("option");o.value=v;o.textContent=v;el.appendChild(o)})}
+function renderCerts(){
+  const q=document.getElementById("cq").value.toLowerCase(),cat=document.getElementById("ccat").value,
+        loc=document.getElementById("cloc").value,lang=document.getElementById("clang").value,
+        dur=document.getElementById("cdur").value,ver=document.getElementById("cverified").checked;
+  const list=certifications.filter(c=>(!cat||c.category===cat)&&(!loc||c.location===loc)&&
+    (!lang||(c.languages||[]).includes(lang))&&(!dur||(c.durationHours??999)<=Number(dur))&&
+    (!ver||c.verified)&&(!q||(c.title+" "+c.description+" "+c.issuer+" "+c.category+" "+c.location).toLowerCase().includes(q)))
+    .sort((a,b)=>new Date(b.discoveredAt||0)-new Date(a.discoveredAt||0));
+  document.getElementById("certs-empty").hidden=list.length>0;
+  document.getElementById("certs-grid").innerHTML=list.map(c=>`<article class="card">
+   <div class="top"><span class="tier tier-A">🎓</span><span class="cat">${esc(c.category)}</span>
+   <span class="badge ${c.verified?"verified":"unverified"}">${c.verified?"Vérifiée":"Non vérifiée"}</span></div>
+   <h2>${esc(c.title)}</h2>
+   <p class="cond">${esc(c.description)}</p>
+   <div class="meta">
+    🏢 Délivrée par : <strong>${esc(c.issuer)}</strong><br>
+    📍 Localisation : ${esc(c.location)}<br>
+    🗣️ Langues : ${esc((c.languages||[]).join(", "))}<br>
+    ⏱️ Durée moyenne d’obtention : ${esc(c.duration)}<br>
+    📅 Validité de l’offre : ${esc(c.validity)}${c.deadline?` · <span class="countdown" data-deadline="${c.deadline}">${countdown(c.deadline)}</span>`:""}
+   </div>
+   <div class="actions"><a class="claim" href="${esc(c.officialUrl)}" target="_blank" rel="noopener noreferrer">Obtenir le certificat</a></div>
+  </article>`).join("");
+}
+["cq","ccat","cloc","clang","cdur","cverified"].forEach(id=>document.getElementById(id).addEventListener("input",renderCerts));
+fetch("certifications.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
+  certifications=d.certifications||[];
+  document.getElementById("certs-updated").textContent="Dernière mise à jour : "+new Date(d.updatedAt).toLocaleString("fr-FR",{timeZone:"Africa/Abidjan"})+" (Abidjan), en même temps que les bonnes affaires.";
+  fillSelect("ccat",certifications.map(c=>c.category));
+  fillSelect("cloc",certifications.map(c=>c.location));
+  fillSelect("clang",certifications.flatMap(c=>c.languages||[]));
+  renderCerts();
+}).catch(()=>{document.getElementById("certs-empty").hidden=false;document.getElementById("certs-empty").textContent="Impossible de charger les certifications pour le moment."});
 </script>
 </body>
 </html>
