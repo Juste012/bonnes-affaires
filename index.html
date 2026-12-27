@@ -125,6 +125,7 @@ const CATEN={"IA":"AI","Sécurité":"Security","Infographie":"Graphic design","H
 function catLabel(c){return LANG==="en"?(CATEN[c]||c):c}
 const LANGEN={"Français":"French","Anglais":"English","Espagnol":"Spanish","Arabe":"Arabic","Japonais":"Japanese","Allemand":"German","Portugais":"Portuguese","Multilingue":"Multilingual"};
 function langLabel(l){return LANG==="en"?(LANGEN[l]||l):l}
+const CATS_EN={ia_abonnements:"AI subscriptions",api_tokens:"Free API / tokens",serveurs:"Free servers",domaine_hebergement:"Free domain / hosting",licences:"Software licences",plateformes_limite:"Limited-access platforms",jeux:"Free Steam/Epic games",codes:"Redemption codes"};
 const CATS={ia_abonnements:"Abonnements IA",api_tokens:"API / jetons gratuits",serveurs:"Serveurs gratuits",domaine_hebergement:"Domaine / hébergement gratuits",licences:"Licences logicielles",plateformes_limite:"Plateformes en accès limité",jeux:"Jeux gratuits Steam/Epic",codes:"Codes d'échange"};
 const TABS=[["new","Nouveautés du jour"],["major","Offres majeures"],["expiring","Bientôt expirées"],["lifetime","Gratuites à vie"],["claimed","Déjà récupérées"],["fav","Mes favoris"]];
 let offers=[],tab="new";
@@ -144,7 +145,7 @@ document.getElementById("cookies-link").onclick=e=>{e.preventDefault();banner.hi
 document.getElementById("privacy-close").onclick=()=>privacyDialog.close();
 function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function yn(v){return LANG==="en"?(v==="yes"?"Yes":v==="no"?"No":"Not specified"):(v==="yes"?"Oui":v==="no"?"Non":"Non précisé")}
-function countdown(d){const ms=new Date(d)-Date.now();if(ms<=0)return"Expirée";const h=Math.floor(ms/3.6e6),m=Math.floor(ms%3.6e6/6e4),days=Math.floor(h/24);return days>0?`Plus que ${days} j ${h%24} h`:`Plus que ${h} h ${String(m).padStart(2,"0")} min`}
+function countdown(d){const ms=new Date(d)-Date.now();if(ms<=0)return LANG==="en"?"Expired":"Expirée";const h=Math.floor(ms/3.6e6),m=Math.floor(ms%3.6e6/6e4),days=Math.floor(h/24);return LANG==="en"?(days>0?`${days} d ${h%24} h left`:`${h} h ${String(m).padStart(2,"0")} min left`):(days>0?`Plus que ${days} j ${h%24} h`:`Plus que ${h} h ${String(m).padStart(2,"0")} min`)}
 function inTab(o,st){const now=Date.now();
  if(tab==="new")return now-new Date(o.discoveredAt)<36*3.6e6;
  if(tab==="major")return o.tier==="S"||o.tier==="A";
@@ -158,7 +159,7 @@ function render(){const st=store.k,q=document.getElementById("q").value.toLowerC
   .sort((a,b)=>"SABC".indexOf(a.tier)-"SABC".indexOf(b.tier)||new Date(a.deadline||"2999")-new Date(b.deadline||"2999"));
  document.getElementById("empty").hidden=list.length>0;
  document.getElementById("grid").innerHTML=list.map(o=>`<article class="card">
-  <div class="top"><span class="tier tier-${o.tier}">${o.tier}</span><span class="cat">${esc(CATS[o.category]||o.category)}</span>
+  <div class="top"><span class="tier tier-${o.tier}">${o.tier}</span><span class="cat">${esc((LANG==="en"?CATS_EN:CATS)[o.category]||o.category)}</span>
   <span class="badge ${o.verified?"verified":"unverified"}">${o.verified?T().verified:T().unverified}</span>${o.lifetimeFree?`<span class="badge">${LANG==="en"?"Free for life":"Gratuite à vie"}</span>`:""}</div>
   <h2>${esc(o.product)}</h2><h3>${esc(LANG==="en"&&o.titleEn?o.titleEn:o.title)}</h3>
   <p class="cond">${esc(LANG==="en"&&o.conditionsEn?o.conditionsEn:o.conditions)}</p>
@@ -241,6 +242,7 @@ function applyLang(){
   document.getElementById("cverified-label").textContent=T().verifiedOnly;
   document.getElementById("cat").options[0].textContent=T().allCats;
   document.getElementById("tier").options[0].textContent=T().allTiers;
+  [...document.getElementById("cat").options].slice(1).forEach(o=>o.textContent=(LANG==="en"?CATS_EN:CATS)[o.value]||o.value);
   document.querySelectorAll("#tabs button").forEach(b=>b.textContent=T().tabs[b.dataset.tab]);
   document.getElementById("empty").textContent=T().empty;
   document.querySelector("#certs-section h2").textContent=T().certTitle;
