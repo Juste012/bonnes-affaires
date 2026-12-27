@@ -1616,7 +1616,30 @@
    "logoUrl": "https://icon.horse/icon/harvard.edu",
    "verified": true,
    "discoveredAt": "2026-12-27T17:10:55Z"
+  },
+  {
+   "id": "open-mooc-anglais-professionnel",
+   "title": "MOOC d'anglais professionnel gratuits — programme OPEN (Département d'État américain)",
+   "titleEn": "Free professional English MOOCs — OPEN Program (U.S. Department of State)",
+   "description": "MOOC gratuits d'anglais professionnel et pédagogique (tourisme, business, carrière, rédaction de recherche, STEM, enseignement de l'anglais) : badge numérique et e-certificat gratuits dès 70 % de réussite. Sessions 2027, inscriptions de plusieurs cours à partir du 4 janvier 2027. Les Global Online Courses pour enseignants sont sur nomination via l'ambassade américaine locale.",
+   "descriptionEn": "Free professional and teaching English MOOCs (tourism, business, career readiness, research writing, STEM, English teaching): free digital badge and e-certificate at 70% or above. 2027 sessions, enrolment for several courses from 4 January 2027. Global Online Courses for teachers are by nomination through the local U.S. Embassy.",
+   "category": "Éducation",
+   "issuer": "U.S. Department of State (programme OPEN / FHI 360)",
+   "location": "Washington, États-Unis",
+   "languages": [
+    "Anglais"
+   ],
+   "duration": "5 à 12 semaines selon le cours",
+   "durationEn": "5 to 12 weeks depending on the course",
+   "durationHours": 30,
+   "validity": "Gratuit, sessions 2027",
+   "validityEn": "Free, 2027 sessions",
+   "deadline": null,
+   "officialUrl": "https://www.openenglishprograms.org/MOOC",
+   "logoUrl": "https://icon.horse/icon/openenglishprograms.org",
+   "verified": true,
+   "discoveredAt": "2026-12-27T18:51:06Z"
   }
  ],
- "updatedAt": "2026-12-27T17:10:55Z"
+ "updatedAt": "2026-12-27T18:51:06Z"
 }
