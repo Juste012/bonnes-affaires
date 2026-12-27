@@ -1400,7 +1400,82 @@
    "verified": false,
    "discoveredAt": "2026-12-27T12:06:40Z",
    "logoUrl": "https://www.google.com/s2/favicons?domain=microsoft.com&sz=128"
+  },
+  {
+   "id": "unu-eau-science-comportementale-1",
+   "title": "Science comportementale pour la sécurité de l'eau, cours 1 : fondements — Université des Nations Unies",
+   "titleEn": "Foundations of Behavioural Science for Water Security (Course 1) — United Nations University",
+   "description": "Premier des trois cours gratuits UNU-INWEH (projet BASIN) : concepts comportementaux, psychologiques et sociaux appliqués à la sécurité de l'eau. À son rythme, en français, certificat UNU gratuit avec QR code de vérification à la fin du cours.",
+   "descriptionEn": "First of three free UNU-INWEH courses (BASIN project): behavioural, psychological and social concepts applied to water security. Self-paced, in French, English and Kiswahili, free UNU certificate with verification QR code on completion.",
+   "officialUrl": "https://lc.unu.edu/courses/course-v1:UNU-INWEH+INWEH-35+2026_T2/about",
+   "category": "Humanitaire",
+   "issuer": "Université des Nations Unies (UNU-INWEH)",
+   "location": "Richmond Hill, Canada",
+   "languages": [
+    "Français",
+    "Anglais",
+    "Kiswahili"
+   ],
+   "duration": "Environ 4 h (12 h pour les 3 cours)",
+   "durationEn": "About 4 hours (12 hours for all 3 courses)",
+   "durationHours": 4,
+   "validity": "Gratuit sans date limite publiée",
+   "validityEn": "Free with no published deadline",
+   "deadline": null,
+   "verified": true,
+   "discoveredAt": "2026-12-27T16:54:56Z",
+   "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/United_Nations_University_logo.svg"
+  },
+  {
+   "id": "unu-eau-science-comportementale-2",
+   "title": "Science comportementale pour la sécurité de l'eau, cours 2 : conception centrée sur le comportement 1 — Université des Nations Unies",
+   "titleEn": "Behaviour-Centred Design 1: Behaviour Specification and Diagnosis (Course 2) — United Nations University",
+   "description": "Deuxième cours gratuit UNU-INWEH : identifier, définir et diagnostiquer les comportements qui influencent la sécurité de l'eau. À son rythme, en français, certificat UNU gratuit à la fin du cours.",
+   "descriptionEn": "Second free UNU-INWEH course: identify, define and diagnose behaviours influencing water security. Self-paced, in French, English and Kiswahili, free UNU certificate on completion.",
+   "officialUrl": "https://lc.unu.edu",
+   "category": "Humanitaire",
+   "issuer": "Université des Nations Unies (UNU-INWEH)",
+   "location": "Richmond Hill, Canada",
+   "languages": [
+    "Français",
+    "Anglais",
+    "Kiswahili"
+   ],
+   "duration": "Environ 4 h (12 h pour les 3 cours)",
+   "durationEn": "About 4 hours (12 hours for all 3 courses)",
+   "durationHours": 4,
+   "validity": "Gratuit sans date limite publiée",
+   "validityEn": "Free with no published deadline",
+   "deadline": null,
+   "verified": true,
+   "discoveredAt": "2026-12-27T16:54:56Z",
+   "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/United_Nations_University_logo.svg"
+  },
+  {
+   "id": "unu-eau-science-comportementale-3",
+   "title": "Science comportementale pour la sécurité de l'eau, cours 3 : conception centrée sur le comportement 2 — Université des Nations Unies",
+   "titleEn": "Behaviour-Centred Design 2: Intervention Design, Implementation and Evaluation (Course 3) — United Nations University",
+   "description": "Troisième cours gratuit UNU-INWEH : concevoir, mettre en œuvre et évaluer des interventions comportementales pour la sécurité de l'eau. À son rythme, en français, certificat UNU gratuit à la fin du cours.",
+   "descriptionEn": "Third free UNU-INWEH course: design, implement and evaluate behaviourally informed interventions for water security. Self-paced, in French, English and Kiswahili, free UNU certificate on completion.",
+   "officialUrl": "https://lc.unu.edu",
+   "category": "Humanitaire",
+   "issuer": "Université des Nations Unies (UNU-INWEH)",
+   "location": "Richmond Hill, Canada",
+   "languages": [
+    "Français",
+    "Anglais",
+    "Kiswahili"
+   ],
+   "duration": "Environ 4 h (12 h pour les 3 cours)",
+   "durationEn": "About 4 hours (12 hours for all 3 courses)",
+   "durationHours": 4,
+   "validity": "Gratuit sans date limite publiée",
+   "validityEn": "Free with no published deadline",
+   "deadline": null,
+   "verified": true,
+   "discoveredAt": "2026-12-27T16:54:56Z",
+   "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/United_Nations_University_logo.svg"
   }
  ],
- "updatedAt": "2026-12-27T13:00:37Z"
+ "updatedAt": "2026-12-27T16:54:56Z"
 }
