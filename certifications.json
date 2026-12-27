@@ -823,7 +823,6 @@
    "description": "Certification officielle Google sur Google Analytics 4 : configuration, rapports, audiences et mesure des résultats. Cours et examen gratuits sur Skillshop, 50 questions, 80 % requis, valable 12 mois.",
    "descriptionEn": "Official Google certification on Google Analytics 4: setup, reports, audiences and measuring results. Free courses and exam on Skillshop, 50 questions, 80% required, valid 12 months.",
    "category": "Marketing",
-   "provider": "Google (Skillshop)",
    "location": "Mountain View, États-Unis",
    "languages": [
     "Français",
@@ -836,7 +835,9 @@
    "validityEn": "Free, certificate valid 12 months, renewable for free",
    "deadline": null,
    "officialUrl": "https://skillshop.withgoogle.com/",
-   "verified": true
+   "verified": true,
+   "issuer": "Google (Skillshop)",
+   "discoveredAt": "2026-12-27T10:09:45Z"
   },
   {
    "id": "google-ads-skillshop",
@@ -845,7 +846,6 @@
    "description": "Certifications officielles Google Ads par spécialité (Search, Display, Video, Shopping, Apps, Mesure) : cours et examens gratuits sur Skillshop, 80 % requis, valables 1 an.",
    "descriptionEn": "Official Google Ads certifications by specialty (Search, Display, Video, Shopping, Apps, Measurement): free courses and exams on Skillshop, 80% required, valid 1 year.",
    "category": "Marketing",
-   "provider": "Google (Skillshop)",
    "location": "Mountain View, États-Unis",
    "languages": [
     "Français",
@@ -858,7 +858,9 @@
    "validityEn": "Free, certificate valid 1 year, renewable for free",
    "deadline": null,
    "officialUrl": "https://skillshop.withgoogle.com/",
-   "verified": true
+   "verified": true,
+   "issuer": "Google (Skillshop)",
+   "discoveredAt": "2026-12-27T10:09:45Z"
   },
   {
    "id": "hubspot-inbound-marketing",
@@ -867,7 +869,6 @@
    "description": "Méthode inbound complète : attirer, convertir et fidéliser avec du contenu, distribution, segmentation et automatisation. Cours, examen et certificat gratuits, valable 2 ans.",
    "descriptionEn": "Complete inbound method: attract, convert and delight with content, distribution, segmentation and automation. Free course, exam and certificate, valid 2 years.",
    "category": "Marketing",
-   "provider": "HubSpot Academy",
    "location": "Cambridge, États-Unis",
    "languages": [
     "Anglais",
@@ -880,7 +881,9 @@
    "validityEn": "Free, certificate valid 2 years, renewable for free",
    "deadline": null,
    "officialUrl": "https://academy.hubspot.com/courses/inbound-marketing",
-   "verified": true
+   "verified": true,
+   "issuer": "HubSpot Academy",
+   "discoveredAt": "2026-12-27T10:09:45Z"
   }
  ],
  "updatedAt": "2026-12-27T10:07:28Z"
