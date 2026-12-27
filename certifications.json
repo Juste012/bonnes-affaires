@@ -1118,7 +1118,7 @@
    "officialUrl": "https://huggingface.co/learn/agents-course",
    "verified": true,
    "discoveredAt": "2026-12-27T12:25:44Z",
-   "logoUrl": "https://icon.horse/icon/huggingface.co"
+   "logoUrl": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg"
   },
   {
    "id": "helsinki-full-stack-open",
@@ -1141,7 +1141,7 @@
    "officialUrl": "https://fullstackopen.com/en/part0/general_info/",
    "verified": true,
    "discoveredAt": "2026-12-27T12:25:44Z",
-   "logoUrl": "https://icon.horse/icon/helsinki.fi"
+   "logoUrl": "https://icon.horse/icon/fullstackopen.com"
   }
  ],
  "updatedAt": "2026-12-27T12:25:44Z"
