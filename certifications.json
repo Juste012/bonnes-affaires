@@ -1475,7 +1475,148 @@
    "verified": true,
    "discoveredAt": "2026-12-27T16:54:56Z",
    "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/United_Nations_University_logo.svg"
+  },
+  {
+   "id": "openai-academy-parcours",
+   "title": "Parcours gratuits avec certificat — OpenAI Academy",
+   "titleEn": "Free pathways with certificate — OpenAI Academy",
+   "description": "Cours gratuits OpenAI (AI Foundations environ 70 min, Applied AI Foundations, Agents and Workflows) : badge par cours avec 80 % à l'évaluation, certificat gratuit si tout un parcours est terminé. Compte ChatGPT requis. OpenAI précise que ce ne sont pas des certifications officielles.",
+   "descriptionEn": "Free OpenAI courses (AI Foundations about 70 min, Applied AI Foundations, Agents and Workflows): badge per course with 80% on the assessment, free certificate for completing a full pathway. ChatGPT account required. OpenAI states these are not official certifications.",
+   "category": "IA",
+   "issuer": "OpenAI Academy",
+   "location": "San Francisco, États-Unis",
+   "languages": [
+    "Anglais"
+   ],
+   "duration": "Environ 1 à 2 h par cours",
+   "durationEn": "About 1 to 2 hours per course",
+   "durationHours": 2,
+   "officialUrl": "https://academy.openai.com",
+   "logoUrl": "https://icon.horse/icon/openai.com",
+   "validity": "Gratuit sans date limite publiée",
+   "validityEn": "Free with no published deadline",
+   "deadline": null,
+   "verified": true,
+   "discoveredAt": "2026-12-27T17:10:55Z"
+  },
+  {
+   "id": "acs-author-lab",
+   "title": "ACS Author Lab — préparation et publication de manuscrits scientifiques",
+   "titleEn": "ACS Author Lab — preparing and publishing scientific manuscripts",
+   "description": "Cours gratuit de l'American Chemical Society pour préparer et soumettre un manuscrit scientifique en évitant les erreurs qui retardent la publication. Certificat de fin gratuit.",
+   "descriptionEn": "Free American Chemical Society course on preparing and submitting a scientific manuscript while avoiding errors that delay publication. Free completion certificate.",
+   "category": "Recherche",
+   "issuer": "American Chemical Society (ACS Institute)",
+   "location": "Washington, États-Unis",
+   "languages": [
+    "Anglais"
+   ],
+   "duration": "1 à 2 h",
+   "durationEn": "1 to 2 hours",
+   "durationHours": 2,
+   "officialUrl": "https://institute.acs.org/acs-author-lab.html",
+   "logoUrl": "https://icon.horse/icon/acs.org",
+   "validity": "Gratuit sans date limite publiée",
+   "validityEn": "Free with no published deadline",
+   "deadline": null,
+   "verified": true,
+   "discoveredAt": "2026-12-27T17:10:55Z"
+  },
+  {
+   "id": "web-of-science-academy",
+   "title": "Cours gratuits d'intégrité de la recherche — Web of Science Academy",
+   "titleEn": "Free research integrity courses — Web of Science Academy",
+   "description": "Cours gratuits Clarivate sur l'intégrité de la recherche et l'évaluation par les pairs (introduction à l'évaluation, éthique de publication). Certificat téléchargeable gratuit pour chaque cours terminé, compte gratuit requis.",
+   "descriptionEn": "Free Clarivate courses on research integrity and peer review (introduction to peer review, publication ethics). Free downloadable certificate for each completed course, free account required.",
+   "category": "Recherche",
+   "issuer": "Clarivate (Web of Science Academy)",
+   "location": "Londres, Royaume-Uni",
+   "languages": [
+    "Anglais"
+   ],
+   "duration": "30 à 60 min par cours",
+   "durationEn": "30 to 60 minutes per course",
+   "durationHours": 1,
+   "officialUrl": "https://webofscienceacademy.clarivate.com/learn",
+   "logoUrl": "https://icon.horse/icon/clarivate.com",
+   "validity": "Gratuit sans date limite publiée",
+   "validityEn": "Free with no published deadline",
+   "deadline": null,
+   "verified": true,
+   "discoveredAt": "2026-12-27T17:10:55Z"
+  },
+  {
+   "id": "global-health-training-centre",
+   "title": "Cours gratuits de recherche en santé mondiale — Global Health Training Centre",
+   "titleEn": "Free global health research courses — Global Health Training Centre",
+   "description": "Plateforme The Global Health Network : cours gratuits de formation à la recherche en santé (bonnes pratiques cliniques, éthique, etc.), certificats entièrement gratuits avec au moins 80 % aux quiz. Compte gratuit requis.",
+   "descriptionEn": "The Global Health Network platform: free health research training courses (good clinical practice, ethics, etc.), completely free certificates with at least 80% on quizzes. Free account required.",
+   "category": "Santé",
+   "issuer": "The Global Health Network",
+   "location": "Oxford, Royaume-Uni",
+   "languages": [
+    "Anglais",
+    "Français",
+    "Espagnol",
+    "Portugais"
+   ],
+   "duration": "Variable, quelques heures par cours",
+   "durationEn": "Varies, a few hours per course",
+   "durationHours": 3,
+   "officialUrl": "https://globalhealthtrainingcentre.tghn.org/",
+   "logoUrl": "https://icon.horse/icon/globalhealthtrainingcentre.tghn.org",
+   "validity": "Gratuit sans date limite publiée",
+   "validityEn": "Free with no published deadline",
+   "deadline": null,
+   "verified": true,
+   "discoveredAt": "2026-12-27T17:10:55Z"
+  },
+  {
+   "id": "nature-masterclasses-gratuits",
+   "title": "Cours gratuits Focus on Peer Review et Research Integrity — Nature Masterclasses",
+   "titleEn": "Free Focus on Peer Review and Research Integrity courses — Nature Masterclasses",
+   "description": "Deux cours Nature Masterclasses accessibles gratuitement avec une inscription gratuite : Focus on Peer Review et Research Integrity: Publication Ethics, avec certificats. Le reste du catalogue est par abonnement institutionnel.",
+   "descriptionEn": "Two Nature Masterclasses courses available free with free registration: Focus on Peer Review and Research Integrity: Publication Ethics, with certificates. The rest of the catalogue is via institutional subscription.",
+   "category": "Recherche",
+   "issuer": "Nature Masterclasses (Springer Nature)",
+   "location": "Londres, Royaume-Uni",
+   "languages": [
+    "Anglais"
+   ],
+   "duration": "Quelques heures par cours",
+   "durationEn": "A few hours per course",
+   "durationHours": 3,
+   "officialUrl": "https://masterclasses.nature.com",
+   "logoUrl": "https://icon.horse/icon/nature.com",
+   "validity": "Gratuit sans date limite publiée",
+   "validityEn": "Free with no published deadline",
+   "deadline": null,
+   "verified": true,
+   "discoveredAt": "2026-12-27T17:10:55Z"
+  },
+  {
+   "id": "harvard-cs50-cybersecurity",
+   "title": "CS50's Introduction to Cybersecurity — Harvard",
+   "titleEn": "CS50's Introduction to Cybersecurity — Harvard",
+   "description": "Cours gratuit Harvard CS50 (5 semaines) sur la protection des données, appareils et systèmes. Certificat CS50 gratuit avec au moins 70 % à chaque problème et au projet final, à terminer avant le 30 juin 2027. Certificat vérifié edX optionnel et payant.",
+   "descriptionEn": "Free Harvard CS50 course (5 weeks) on protecting data, devices and systems. Free CS50 certificate with at least 70% on each problem and the final project, to complete by 30 June 2027. Optional paid edX verified certificate.",
+   "category": "Sécurité",
+   "issuer": "Harvard University (CS50)",
+   "location": "Cambridge, États-Unis",
+   "languages": [
+    "Anglais"
+   ],
+   "duration": "Environ 5 semaines",
+   "durationEn": "About 5 weeks",
+   "durationHours": 20,
+   "validity": "Gratuit, à terminer avant le 30 juin 2027",
+   "validityEn": "Free, complete by 30 June 2027",
+   "deadline": "2027-06-30T23:59:00Z",
+   "officialUrl": "https://cs50.harvard.edu/cybersecurity/",
+   "logoUrl": "https://icon.horse/icon/harvard.edu",
+   "verified": true,
+   "discoveredAt": "2026-12-27T17:10:55Z"
   }
  ],
- "updatedAt": "2026-12-27T16:54:56Z"
+ "updatedAt": "2026-12-27T17:10:55Z"
 }
