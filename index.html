@@ -143,7 +143,7 @@ document.getElementById("privacy-link").onclick=e=>{e.preventDefault();privacyDi
 document.getElementById("cookies-link").onclick=e=>{e.preventDefault();banner.hidden=false};
 document.getElementById("privacy-close").onclick=()=>privacyDialog.close();
 function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
-function yn(v){return v==="yes"?"Oui":v==="no"?"Non":"Non précisé"}
+function yn(v){return LANG==="en"?(v==="yes"?"Yes":v==="no"?"No":"Not specified"):(v==="yes"?"Oui":v==="no"?"Non":"Non précisé")}
 function countdown(d){const ms=new Date(d)-Date.now();if(ms<=0)return"Expirée";const h=Math.floor(ms/3.6e6),m=Math.floor(ms%3.6e6/6e4),days=Math.floor(h/24);return days>0?`Plus que ${days} j ${h%24} h`:`Plus que ${h} h ${String(m).padStart(2,"0")} min`}
 function inTab(o,st){const now=Date.now();
  if(tab==="new")return now-new Date(o.discoveredAt)<36*3.6e6;
@@ -159,18 +159,18 @@ function render(){const st=store.k,q=document.getElementById("q").value.toLowerC
  document.getElementById("empty").hidden=list.length>0;
  document.getElementById("grid").innerHTML=list.map(o=>`<article class="card">
   <div class="top"><span class="tier tier-${o.tier}">${o.tier}</span><span class="cat">${esc(CATS[o.category]||o.category)}</span>
-  <span class="badge ${o.verified?"verified":"unverified"}">${o.verified?T().verified:T().unverified}</span>${o.lifetimeFree?'<span class="badge">Gratuite à vie</span>':""}</div>
-  <h2>${esc(o.product)}</h2><h3>${esc(o.title)}</h3>
+  <span class="badge ${o.verified?"verified":"unverified"}">${o.verified?T().verified:T().unverified}</span>${o.lifetimeFree?`<span class="badge">${LANG==="en"?"Free for life":"Gratuite à vie"}</span>`:""}</div>
+  <h2>${esc(o.product)}</h2><h3>${esc(LANG==="en"&&o.titleEn?o.titleEn:o.title)}</h3>
   <p class="cond">${esc(LANG==="en"&&o.conditionsEn?o.conditionsEn:o.conditions)}</p>
   <div class="meta">
-   ${o.deadline?`⏳ <span class="countdown" data-deadline="${o.deadline}">${countdown(o.deadline)}</span> · jusqu'au ${new Date(o.deadline).toLocaleString("fr-FR",{timeZone:"Africa/Abidjan"})} (Abidjan)<br>`:"⏳ Pas de date limite publiée<br>"}
-   💳 Carte bancaire : ${yn(o.cardRequired)} · 🪪 Vérification d'identité : ${yn(o.idVerification)}<br>
-   🔁 Renouvellement automatique : ${yn(o.autoRenew)} · 🌍 Restriction géographique : ${o.geoStatus==="restricted"?"Oui":o.geoStatus==="none"?"Non":"Non précisé"} · 🆕 Nouveaux utilisateurs seulement : ${yn(o.newUsersOnly)}
+   ${o.deadline?`⏳ <span class="countdown" data-deadline="${o.deadline}">${countdown(o.deadline)}</span> · ${LANG==="en"?"until":"jusqu'au"} ${new Date(o.deadline).toLocaleString(LANG==="en"?"en-GB":"fr-FR",{timeZone:"Africa/Abidjan"})} (Abidjan)<br>`:(LANG==="en"?"⏳ No published deadline<br>":"⏳ Pas de date limite publiée<br>")}
+   💳 ${LANG==="en"?"Credit card":"Carte bancaire"} : ${yn(o.cardRequired)} · 🪪 ${LANG==="en"?"ID verification":"Vérification d'identité"} : ${yn(o.idVerification)}<br>
+   🔁 ${LANG==="en"?"Auto-renewal":"Renouvellement automatique"} : ${yn(o.autoRenew)} · 🌍 ${LANG==="en"?"Geographic restriction":"Restriction géographique"} : ${yn(o.geoStatus==="restricted"?"yes":o.geoStatus==="none"?"no":"unknown")} · 🆕 ${LANG==="en"?"New users only":"Nouveaux utilisateurs seulement"} : ${yn(o.newUsersOnly)}
   </div>
   <div class="actions">
-   <a class="claim" href="${esc(o.officialUrl)}" target="_blank" rel="noopener noreferrer">Récupérer l'offre</a>
-   <button class="ghost ${st.fav?.[o.id]?"on":""}" data-fav="${o.id}">${st.fav?.[o.id]?"★ Favori":"☆ Favori"}</button>
-   <button class="ghost ${st.claimed?.[o.id]?"on":""}" data-claimed="${o.id}">${st.claimed?.[o.id]?"✓ Récupérée":"Marquer récupérée"}</button>
+   <a class="claim" href="${esc(o.officialUrl)}" target="_blank" rel="noopener noreferrer">${LANG==="en"?"Claim the deal":"Récupérer l'offre"}</a>
+   <button class="ghost ${st.fav?.[o.id]?"on":""}" data-fav="${o.id}">${st.fav?.[o.id]?"★ ":"☆ "}${LANG==="en"?"Favourite":"Favori"}</button>
+   <button class="ghost ${st.claimed?.[o.id]?"on":""}" data-claimed="${o.id}">${st.claimed?.[o.id]?(LANG==="en"?"✓ Claimed":"✓ Récupérée"):(LANG==="en"?"Mark as claimed":"Marquer récupérée")}</button>
   </div></article>`).join("");
  document.querySelectorAll("[data-fav]").forEach(b=>b.onclick=()=>{const s=store.k;s.fav=s.fav||{};s.fav[b.dataset.fav]=!s.fav[b.dataset.fav];store.k=s;render()});
  document.querySelectorAll("[data-claimed]").forEach(b=>b.onclick=()=>{const s=store.k;s.claimed=s.claimed||{};s.claimed[b.dataset.claimed]=!s.claimed[b.dataset.claimed];store.k=s;render()});
