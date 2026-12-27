@@ -884,7 +884,81 @@
    "verified": true,
    "issuer": "HubSpot Academy",
    "discoveredAt": "2026-12-27T10:09:45Z"
+  },
+  {
+   "id": "unicef-agora",
+   "title": "Cours UNICEF Agora (protection de l'enfance, VBG, santé, nutrition)",
+   "titleEn": "UNICEF Agora courses (child protection, GBV, health, nutrition)",
+   "description": "Plateforme d'apprentissage de l'UNICEF : plus de 120 cours gratuits ouverts à tous (compte invité), protection de l'enfance, VBG, santé et nutrition, avec certificat gratuit après l'évaluation finale.",
+   "descriptionEn": "UNICEF learning platform: 120+ free courses open to everyone (guest account), child protection, GBV, health and nutrition, with a free certificate after the final assessment.",
+   "category": "Humanitaire",
+   "issuer": "UNICEF",
+   "location": "New York, États-Unis",
+   "languages": [
+    "Français",
+    "Anglais",
+    "Espagnol"
+   ],
+   "duration": "Variable, de 30 minutes à quelques heures par cours",
+   "durationEn": "Varies, from 30 minutes to a few hours per course",
+   "durationHours": 3,
+   "validity": "Gratuit, sans date limite",
+   "validityEn": "Free, no deadline",
+   "deadline": null,
+   "officialUrl": "https://agora.unicef.org",
+   "verified": true,
+   "discoveredAt": "2026-12-27T10:10:26Z"
+  },
+  {
+   "id": "kaya-humanitarian",
+   "title": "Cours Kaya (MEAL, WASH, protection, gestion de projet)",
+   "titleEn": "Kaya courses (MEAL, WASH, protection, project management)",
+   "description": "Plateforme de la Humanitarian Leadership Academy (Save the Children) : des centaines de cours humanitaires gratuits à son rythme, dont MEAL DPro et WASH, avec certificats et badges.",
+   "descriptionEn": "Humanitarian Leadership Academy (Save the Children) platform: hundreds of free self-paced humanitarian courses, including MEAL DPro and WASH, with certificates and badges.",
+   "category": "Humanitaire",
+   "issuer": "Humanitarian Leadership Academy (Save the Children)",
+   "location": "Londres, Royaume-Uni",
+   "languages": [
+    "Français",
+    "Anglais",
+    "Espagnol",
+    "Arabe"
+   ],
+   "duration": "Variable, quelques heures par cours",
+   "durationEn": "Varies, a few hours per course",
+   "durationHours": 5,
+   "validity": "Gratuit, sans date limite",
+   "validityEn": "Free, no deadline",
+   "deadline": null,
+   "officialUrl": "https://kayaconnect.org",
+   "verified": true,
+   "discoveredAt": "2026-12-27T10:10:26Z"
+  },
+  {
+   "id": "ifrc-learning",
+   "title": "Cours IFRC Learning Platform (Croix-Rouge, WASH, premiers secours)",
+   "titleEn": "IFRC Learning Platform courses (Red Cross, WASH, first aid)",
+   "description": "Plateforme d'apprentissage de la Fédération internationale de la Croix-Rouge : inscription ouverte et gratuite, cours multilingues (premiers secours, WASH, droit des catastrophes), certificats de complétion sur de nombreux cours.",
+   "descriptionEn": "International Federation of Red Cross and Red Crescent learning platform: open and free registration, multilingual courses (first aid, WASH, disaster law), completion certificates on many courses.",
+   "category": "Humanitaire",
+   "issuer": "Fédération internationale de la Croix-Rouge (IFRC)",
+   "location": "Genève, Suisse",
+   "languages": [
+    "Français",
+    "Anglais",
+    "Espagnol",
+    "Arabe"
+   ],
+   "duration": "Variable, 1 à 2 heures par cours en général",
+   "durationEn": "Varies, usually 1 to 2 hours per course",
+   "durationHours": 2,
+   "validity": "Gratuit, sans date limite",
+   "validityEn": "Free, no deadline",
+   "deadline": null,
+   "officialUrl": "https://www.ifrc.org/learn-us",
+   "verified": true,
+   "discoveredAt": "2026-12-27T10:10:26Z"
   }
  ],
- "updatedAt": "2026-12-27T10:07:28Z"
+ "updatedAt": "2026-12-27T10:10:26Z"
 }
