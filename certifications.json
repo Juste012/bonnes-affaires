@@ -958,7 +958,55 @@
    "officialUrl": "https://www.ifrc.org/learn-us",
    "verified": true,
    "discoveredAt": "2026-12-27T10:10:26Z"
+  },
+  {
+   "id": "logistics-cluster-elearning",
+   "title": "Logistics Cluster E-Learning (logistique humanitaire)",
+   "titleEn": "Logistics Cluster E-Learning (humanitarian logistics)",
+   "description": "Plateforme e-learning du Logistics Cluster (coordonnée par le PAM) : cours gratuits à son rythme sur la logistique humanitaire et la coordination, en plusieurs langues dont le français, avec certificats de complétion.",
+   "descriptionEn": "Logistics Cluster e-learning platform (led by WFP): free self-paced courses on humanitarian logistics and coordination, in several languages including French, with completion certificates.",
+   "category": "Humanitaire",
+   "issuer": "Logistics Cluster (PAM / WFP)",
+   "location": "Rome, Italie",
+   "languages": [
+    "Français",
+    "Anglais",
+    "Espagnol",
+    "Arabe"
+   ],
+   "duration": "Variable selon le cours",
+   "durationEn": "Varies by course",
+   "durationHours": 5,
+   "validity": "Gratuit, sans date limite",
+   "validityEn": "Free, no deadline",
+   "deadline": null,
+   "officialUrl": "https://logcluster.org",
+   "verified": true,
+   "discoveredAt": "2026-12-27T10:11:00Z"
+  },
+  {
+   "id": "inee-education-urgence",
+   "title": "Éducation en situations d'urgence (INEE, via Kaya)",
+   "titleEn": "Education in Emergencies (INEE, via Kaya)",
+   "description": "Cours en ligne gratuit sur l'éducation en situations d'urgence, aligné sur les Normes minimales de l'INEE : 6 modules, badges numériques par unité et par module, hébergé sur Kaya.",
+   "descriptionEn": "Free online course on education in emergencies, aligned with the INEE Minimum Standards: 6 modules, digital badges per unit and module, hosted on Kaya.",
+   "category": "Humanitaire",
+   "issuer": "INEE (Réseau inter-agences pour l'éducation en situations d'urgence)",
+   "location": "New York, États-Unis",
+   "languages": [
+    "Français",
+    "Anglais"
+   ],
+   "duration": "Environ 200 heures pour le cours complet, unités suivies séparément possibles",
+   "durationEn": "About 200 hours for the full course, units can be taken separately",
+   "durationHours": 200,
+   "validity": "Gratuit, sans date limite",
+   "validityEn": "Free, no deadline",
+   "deadline": null,
+   "officialUrl": "https://inee.org/learning",
+   "verified": true,
+   "discoveredAt": "2026-12-27T10:11:00Z"
   }
  ],
- "updatedAt": "2026-12-27T10:10:26Z"
+ "updatedAt": "2026-12-27T10:11:00Z"
 }
