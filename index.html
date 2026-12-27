@@ -21,6 +21,7 @@ input[type=search]{flex:1 1 220px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:8px}
 .top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .tier{font-weight:800;border-radius:8px;padding:2px 9px;color:#fff}.tier-S{background:var(--accent)}.tier-A{background:var(--ok)}.tier-B{background:#8a6d1d}.tier-C{background:#777}
+.issuer-logo{width:42px;height:42px;border-radius:10px;background:#fff;border:1px solid var(--line);padding:5px;object-fit:contain;flex:none}
 .cat{color:var(--muted);font-size:13px}.badge{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:2px 8px}
 .badge.unverified{color:var(--warn);border-color:var(--warn)}.badge.verified{color:var(--ok);border-color:var(--ok)}
 h2{margin:0;font-size:18px}h3{margin:0;font-size:15px;font-weight:600;color:var(--ink)}
@@ -106,7 +107,7 @@ dialog .close{margin-top:16px;background:var(--ink);color:#f7f2e7;border:none;pa
 <h3>Cookies et stockage local</h3>
 <p>Le site n’utilise aucun cookie de suivi ou publicitaire. Avec votre consentement, il conserve dans le stockage local de votre navigateur (localStorage) vos favoris et les offres que vous marquez « récupérées », ainsi que votre choix de consentement. Ces informations restent sur votre appareil, ne sont transmises à aucun serveur et peuvent être effacées à tout moment en vidant les données du site dans votre navigateur. Si vous refusez, rien n’est conservé après la fermeture de la page.</p>
 <h3>Liens vers des sites tiers</h3>
-<p>Chaque offre renvoie vers la page officielle du produit concerné. Une fois sur ces sites, leurs propres politiques de confidentialité s’appliquent. Ce site ne reçoit aucune information sur ce que vous y faites, et ne récupère aucune offre à votre place.</p>
+<p>Chaque offre renvoie vers la page officielle du produit concerné. Une fois sur ces sites, leurs propres politiques de confidentialité s’appliquent. Ce site ne reçoit aucune information sur ce que vous y faites, et ne récupère aucune offre à votre place. Les logos des entreprises délivrant les certifications sont chargés depuis le service d’icônes de Google, qui peut recevoir des données techniques de connexion (adresse IP) lors de ce chargement.</p>
 <h3>Hébergement</h3>
 <p>Le site est hébergé sur Render. Comme tout hébergeur, Render peut traiter des données techniques de connexion (adresse IP, journaux serveur) pour fournir le service et assurer sa sécurité, selon sa propre politique de confidentialité.</p>
 <h3>Vos droits</h3>
@@ -204,7 +205,7 @@ function renderCerts(){
     .sort((a,b)=>new Date(b.discoveredAt||0)-new Date(a.discoveredAt||0));
   document.getElementById("certs-empty").hidden=list.length>0;
   document.getElementById("certs-grid").innerHTML=list.map(c=>`<article class="card">
-   <div class="top"><span class="tier tier-A">🎓</span><span class="cat">${esc(catLabel(c.category))}</span>
+   <div class="top">${c.logoUrl?`<img class="issuer-logo" src="${esc(c.logoUrl)}" alt="${esc(c.issuer)}" loading="lazy" onerror="this.style.display='none'">`:`<span class="tier tier-A">🎓</span>`}<span class="cat">${esc(catLabel(c.category))}</span>
    <span class="badge ${c.verified?"verified":"unverified"}">${c.verified?T().verified:T().unverified}</span></div>
    <h2>${esc(LANG==="en"&&c.titleEn?c.titleEn:c.title)}</h2>
    <p class="cond">${esc(LANG==="en"&&c.descriptionEn?c.descriptionEn:c.description)}</p>
