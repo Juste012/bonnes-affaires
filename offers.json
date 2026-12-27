@@ -650,7 +650,49 @@
       "newUsersOnly": "no",
       "discoveredAt": "2026-12-27T20:16:38Z",
       "logoUrl": "https://icon.horse/icon/leonardo.ai"
+    },
+    {
+      "id": "inferaft",
+      "product": "Inferaft",
+      "title": "Inferaft : jusqu’à 10 millions de jetons DeepSeek V4.1 Flash par jour sans carte jusqu’au 8 janvier 2027",
+      "titleEn": "Inferaft: up to 10 million DeepSeek V4.1 Flash tokens per day, no card, until 8 January 2027",
+      "tier": "A",
+      "category": "api_tokens",
+      "conditions": "Connectez-vous avec Google, sans plan ni carte, puis créez une clé pour appeler DeepSeek V4.1 Flash dans la limite de 4 millions de jetons par tranche de 5 heures. Offre limitée aux 25 000 premiers espaces de travail et à la capacité disponible.",
+      "conditionsEn": "Sign in with Google, with no plan and no card, then create a key to call DeepSeek V4.1 Flash within a limit of 4 million tokens per 5-hour window. Limited to the first 25,000 workspaces and available capacity.",
+      "deadline": "2027-01-09T00:00:00.000Z",
+      "officialUrl": "https://inferaft.com/pricing",
+      "verified": true,
+      "lifetimeFree": false,
+      "cardRequired": "no",
+      "idVerification": "unknown",
+      "autoRenew": "no",
+      "geoStatus": "unknown",
+      "newUsersOnly": "unknown",
+      "discoveredAt": "2026-12-27T20:02:41.204Z",
+      "logoUrl": "https://icon.horse/icon/inferaft.com"
+    },
+    {
+      "id": "dl-new-free",
+      "product": "dl.new",
+      "title": "dl.new Free : environ 10 millions de jetons DeepSeek V4.1 Flash par semaine sans carte, avec connexion GitHub",
+      "titleEn": "dl.new Free: around 10 million DeepSeek V4.1 Flash tokens per week, no card, with GitHub sign-in",
+      "tier": "A",
+      "category": "api_tokens",
+      "conditions": "Connectez-vous avec un compte GitHub (ancienneté vérifiée, un compte gratuit par personne), puis utilisez le plan dans un agent de code ou créez une clé API. Le quota se réinitialise chaque lundi à 0 h UTC et les requêtes se mettent en pause sans surcoût.",
+      "conditionsEn": "Sign in with a GitHub account (account age is checked, one free account per person), then use the plan in a coding agent or create an API key. The quota resets every Monday at 00:00 UTC and requests pause with no extra cost.",
+      "deadline": null,
+      "officialUrl": "https://dl.new/free",
+      "verified": true,
+      "lifetimeFree": true,
+      "cardRequired": "no",
+      "idVerification": "unknown",
+      "autoRenew": "no",
+      "geoStatus": "unknown",
+      "newUsersOnly": "unknown",
+      "discoveredAt": "2026-12-27T20:02:41.204Z",
+      "logoUrl": "https://icon.horse/icon/dl.new"
     }
   ],
-  "updatedAt": "2026-12-27T20:16:38Z"
+  "updatedAt": "2026-12-27T20:47:30Z"
 }
