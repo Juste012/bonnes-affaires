@@ -1073,7 +1073,76 @@
    "verified": true,
    "discoveredAt": "2026-12-27T12:15:11Z",
    "logoUrl": "https://icon.horse/icon/saylor.org"
+  },
+  {
+   "id": "anthropic-ai-fluency",
+   "title": "AI Fluency: Framework and foundations (badge d'achèvement)",
+   "titleEn": "AI Fluency: Framework and foundations (completion badge)",
+   "description": "Cours gratuit Claude Academy d'Anthropic (14 leçons, environ 4 h) sur la collaboration avec l'IA (cadre 4D). Badge d'achèvement gratuit après l'évaluation finale, téléchargeable en PDF et ajoutable à LinkedIn ; ce n'est pas une certification professionnelle surveillée.",
+   "descriptionEn": "Free Anthropic Claude Academy course (14 lessons, about 4 hours) on collaborating with AI (4D framework). Free completion badge after the final assessment, downloadable as PDF and addable to LinkedIn; not a proctored professional certification.",
+   "category": "IA",
+   "issuer": "Anthropic (Claude Academy)",
+   "location": "En ligne",
+   "languages": [
+    "Anglais"
+   ],
+   "duration": "Environ 4 heures, 14 leçons",
+   "durationEn": "About 4 hours, 14 lessons",
+   "durationHours": 4,
+   "validity": "Gratuit, sans date limite annoncée ; compte Claude gratuit pour le badge",
+   "validityEn": "Free, no announced deadline; free Claude account for the badge",
+   "deadline": null,
+   "officialUrl": "https://academy.claude.com/courses/ai-fluency-framework-foundations",
+   "verified": true,
+   "discoveredAt": "2026-12-27T12:25:44Z",
+   "logoUrl": "https://icon.horse/icon/anthropic.com"
+  },
+  {
+   "id": "huggingface-agents-course",
+   "title": "AI Agents Course — certificats gratuits (fondamentaux et achèvement)",
+   "titleEn": "AI Agents Course — free certificates (fundamentals and completion)",
+   "description": "Cours gratuit Hugging Face sur les agents IA (smolagents, LlamaIndex, LangGraph). Certification entièrement gratuite et sans date limite : certificat de fondamentaux après l'unité 1, certificat d'achèvement après l'unité 1, un cas d'usage et le défi final. Python de base recommandé, compte Hugging Face gratuit.",
+   "descriptionEn": "Free Hugging Face course on AI agents (smolagents, LlamaIndex, LangGraph). Certification is completely free with no deadline: fundamentals certificate after Unit 1, completion certificate after Unit 1, a use-case assignment and the final challenge. Basic Python recommended, free Hugging Face account.",
+   "category": "IA",
+   "issuer": "Hugging Face",
+   "location": "En ligne",
+   "languages": [
+    "Anglais"
+   ],
+   "duration": "Environ 15 à 20 heures (3 à 4 h par semaine)",
+   "durationEn": "About 15 to 20 hours (3 to 4 hours per week)",
+   "durationHours": 18,
+   "validity": "Gratuit, aucune date limite de certification",
+   "validityEn": "Free, no certification deadline",
+   "deadline": null,
+   "officialUrl": "https://huggingface.co/learn/agents-course",
+   "verified": true,
+   "discoveredAt": "2026-12-27T12:25:44Z",
+   "logoUrl": "https://icon.horse/icon/huggingface.co"
+  },
+  {
+   "id": "helsinki-full-stack-open",
+   "title": "Full Stack Open — certificat gratuit de l'Université d'Helsinki",
+   "titleEn": "Full Stack Open — free University of Helsinki certificate",
+   "description": "Cours gratuit de développement web moderne (React, Node.js, GraphQL, TypeScript). Certificat téléchargeable gratuitement après assez d'exercices réussis, sans inscription à l'Open University ; crédits ECTS gratuits en option avec examen.",
+   "descriptionEn": "Free modern web development course (React, Node.js, GraphQL, TypeScript). Certificate downloadable for free after enough completed exercises, without Open University enrolment; optional free ECTS credits with an exam.",
+   "category": "Développement",
+   "issuer": "Université d'Helsinki",
+   "location": "Helsinki, Finlande (en ligne)",
+   "languages": [
+    "Anglais"
+   ],
+   "duration": "Environ 90 heures pour le cœur du cours (5 crédits)",
+   "durationEn": "About 90 hours for the core course (5 credits)",
+   "durationHours": 90,
+   "validity": "Gratuit, sans date limite annoncée",
+   "validityEn": "Free, no announced deadline",
+   "deadline": null,
+   "officialUrl": "https://fullstackopen.com/en/part0/general_info/",
+   "verified": true,
+   "discoveredAt": "2026-12-27T12:25:44Z",
+   "logoUrl": "https://icon.horse/icon/helsinki.fi"
   }
  ],
- "updatedAt": "2026-12-27T12:15:11Z"
+ "updatedAt": "2026-12-27T12:25:44Z"
 }
