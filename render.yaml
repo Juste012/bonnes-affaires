@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: bonnes-affaires
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
+    headers:
+      - path: /offers.json
+        name: Cache-Control
+        value: no-cache

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Service de renseignement sur les bonnes affaires</title>
+<meta name="description" content="Offres gratuites vérifiées : abonnements IA, API gratuites, serveurs, domaines, licences et jeux gratuits, classées par niveau S/A/B/C.">
+<style>
+:root{--bg:#f7f2e7;--card:#fffdf7;--ink:#191713;--muted:#6f6a5e;--accent:#e86a17;--line:#e5dcc8;--ok:#177245;--warn:#b3261e}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:#191713;color:#f7f2e7;padding:28px 18px 20px}header h1{margin:0 0 6px;font-size:clamp(22px,5vw,34px);line-height:1.15}header p{margin:0;color:#cfc7b4;max-width:720px}
+main{max-width:1100px;margin:0 auto;padding:16px 14px 48px}
+.controls{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+input,select{padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:15px}
+input[type=search]{flex:1 1 220px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px;-webkit-overflow-scrolling:touch}
+.tabs button{white-space:nowrap;padding:9px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:14px}
+.tabs button.active{background:var(--ink);color:#f7f2e7;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.tier{font-weight:800;border-radius:8px;padding:2px 9px;color:#fff}.tier-S{background:var(--accent)}.tier-A{background:var(--ok)}.tier-B{background:#8a6d1d}.tier-C{background:#777}
+.cat{color:var(--muted);font-size:13px}.badge{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:2px 8px}
+.badge.unverified{color:var(--warn);border-color:var(--warn)}.badge.verified{color:var(--ok);border-color:var(--ok)}
+h2{margin:0;font-size:18px}h3{margin:0;font-size:15px;font-weight:600;color:#3d392f}
+.cond{font-size:14px;color:#3d392f;line-height:1.45}
+.meta{font-size:13px;color:var(--muted);line-height:1.7}
+.countdown{font-weight:700;color:var(--accent)}
+.actions{margin-top:auto;display:flex;gap:8px;flex-wrap:wrap}
+.claim{background:var(--accent);color:#fff;text-decoration:none;padding:10px 16px;border-radius:10px;font-weight:700}
+.ghost{background:none;border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer}
+.ghost.on{background:#191713;color:#f7f2e7}
+.empty{color:var(--muted);padding:32px 0;text-align:center}
+footer{color:var(--muted);font-size:13px;max-width:1100px;margin:0 auto;padding:0 14px 32px;line-height:1.6}
+footer a{color:var(--accent)}
+.creator{border-top:1px solid var(--line);padding-top:14px;font-size:14px;color:var(--ink)}
+#cookie-banner{position:fixed;left:12px;right:12px;bottom:12px;max-width:640px;margin:0 auto;background:#191713;color:#f7f2e7;border-radius:16px;padding:16px;box-shadow:0 8px 32px rgba(0,0,0,.35);z-index:50}
+#cookie-banner p{margin:0 0 12px;font-size:14px;line-height:1.5}
+#cookie-banner .row{display:flex;gap:8px;flex-wrap:wrap}
+#cookie-banner button{padding:10px 16px;border-radius:10px;border:1px solid #f7f2e7;background:none;color:#f7f2e7;cursor:pointer;font-weight:600}
+#cookie-banner button.accept{background:var(--accent);border-color:var(--accent);color:#fff}
+dialog{border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);max-width:680px;width:calc(100% - 28px);max-height:85vh;overflow:auto;padding:22px}
+dialog h2{margin-bottom:10px}dialog h3{margin:16px 0 6px}dialog p,dialog li{font-size:14px;line-height:1.55;color:#3d392f}
+dialog .close{margin-top:16px;background:var(--ink);color:#f7f2e7;border:none;padding:10px 18px;border-radius:10px;cursor:pointer;font-weight:700}
+</style>
+</head>
+<body>
+<header>
+<h1>🎁 Service de renseignement sur les bonnes affaires</h1>
+<p>Offres gratuites vérifiées sur les pages officielles, classées S/A/B/C. Mis à jour automatiquement trois fois par jour. <span id="updated"></span></p>
+</header>
+<main>
+<div class="controls">
+<input type="search" id="q" placeholder="Rechercher une offre…" aria-label="Rechercher">
+<select id="cat" aria-label="Catégorie"><option value="">Toutes catégories</option></select>
+<select id="tier" aria-label="Niveau"><option value="">Tous niveaux</option><option>S</option><option>A</option><option>B</option><option>C</option></select>
+<label class="badge" style="align-self:center"><input type="checkbox" id="nocard"> Sans carte</label>
+<label class="badge" style="align-self:center"><input type="checkbox" id="verified"> Vérifiées seulement</label>
+</div>
+<nav class="tabs" id="tabs"></nav>
+<section class="grid" id="grid"></section>
+<p class="empty" id="empty" hidden>Aucune offre dans cette rubrique pour le moment.</p>
+</main>
+<footer>
+<p>Les favoris et les offres marquées « récupérées » sont conservés sur cet appareil uniquement. Vérifiez toujours le prix affiché (0 $) et les conditions sur la page officielle avant de valider une offre. Les informations non vérifiées sont signalées en rouge.</p>
+<p><a href="#" id="privacy-link">Politique de confidentialité</a> · <a href="#" id="cookies-link">Cookies et stockage local</a></p>
+<p class="creator">Créé par <strong>Sikaphouet Emmanuel Juste Kouame</strong> · GitHub : <a href="https://github.com/Juste012" target="_blank" rel="noopener noreferrer">github.com/Juste012</a> · X : <a href="https://x.com/actuaioff" target="_blank" rel="noopener noreferrer">@actuaioff</a></p>
+</footer>
+
+<div id="cookie-banner" hidden role="dialog" aria-label="Consentement aux cookies">
+<p>🍪 Ce site utilise uniquement le stockage local de votre navigateur pour conserver vos favoris et vos offres récupérées. Aucun cookie publicitaire, aucun suivi, aucune donnée envoyée à un serveur. Vous pouvez accepter ou refuser ; en cas de refus, vos favoris ne seront pas conservés après la fermeture de la page.</p>
+<div class="row">
+<button class="accept" id="cookie-accept">Accepter</button>
+<button id="cookie-refuse">Refuser</button>
+<button id="cookie-more">En savoir plus</button>
+</div>
+</div>
+
+<dialog id="privacy-dialog">
+<h2>Politique de confidentialité</h2>
+<p><strong>Responsable du site :</strong> Sikaphouet Emmanuel Juste Kouame — GitHub : <a href="https://github.com/Juste012" target="_blank" rel="noopener noreferrer">github.com/Juste012</a> — X : <a href="https://x.com/actuaioff" target="_blank" rel="noopener noreferrer">@actuaioff</a>.</p>
+<h3>Données collectées</h3>
+<p>Ce site ne collecte aucune donnée personnelle : pas de compte, pas de formulaire, pas d’outil d’analyse d’audience, pas de publicité. La consultation des offres ne demande ni nom, ni e-mail, ni moyen de paiement.</p>
+<h3>Cookies et stockage local</h3>
+<p>Le site n’utilise aucun cookie de suivi ou publicitaire. Avec votre consentement, il conserve dans le stockage local de votre navigateur (localStorage) vos favoris et les offres que vous marquez « récupérées », ainsi que votre choix de consentement. Ces informations restent sur votre appareil, ne sont transmises à aucun serveur et peuvent être effacées à tout moment en vidant les données du site dans votre navigateur. Si vous refusez, rien n’est conservé après la fermeture de la page.</p>
+<h3>Liens vers des sites tiers</h3>
+<p>Chaque offre renvoie vers la page officielle du produit concerné. Une fois sur ces sites, leurs propres politiques de confidentialité s’appliquent. Ce site ne reçoit aucune information sur ce que vous y faites, et ne récupère aucune offre à votre place.</p>
+<h3>Hébergement</h3>
+<p>Le site est hébergé sur Render. Comme tout hébergeur, Render peut traiter des données techniques de connexion (adresse IP, journaux serveur) pour fournir le service et assurer sa sécurité, selon sa propre politique de confidentialité.</p>
+<h3>Vos droits</h3>
+<p>Comme aucune donnée personnelle n’est collectée ni conservée par ce site, il n’y a rien à consulter, corriger ou supprimer côté serveur. Pour toute question, contactez le créateur via <a href="https://github.com/Juste012" target="_blank" rel="noopener noreferrer">GitHub</a> ou <a href="https://x.com/actuaioff" target="_blank" rel="noopener noreferrer">X (@actuaioff)</a>.</p>
+<p>Dernière mise à jour : 27 décembre 2026.</p>
+<button class="close" id="privacy-close">Fermer</button>
+</dialog>
+<script>
+const CATS={ia_abonnements:"Abonnements IA",api_tokens:"API / jetons gratuits",serveurs:"Serveurs gratuits",domaine_hebergement:"Domaine / hébergement gratuits",licences:"Licences logicielles",plateformes_limite:"Plateformes en accès limité",jeux:"Jeux gratuits Steam/Epic",codes:"Codes d'échange"};
+const TABS=[["new","Nouveautés du jour"],["major","Offres majeures"],["expiring","Bientôt expirées"],["lifetime","Gratuites à vie"],["claimed","Déjà récupérées"],["fav","Mes favoris"]];
+let offers=[],tab="new";
+let consent=null;try{consent=localStorage.getItem("ba-consent")}catch(e){}
+let memoryState={};
+const store={get k(){if(consent!=="yes")return memoryState;try{return JSON.parse(localStorage.getItem("ba-state")||"{}")}catch(e){return{}}},
+ set k(v){memoryState=v;if(consent==="yes"){try{localStorage.setItem("ba-state",JSON.stringify(v))}catch(e){}}}};
+const banner=document.getElementById("cookie-banner");
+if(!consent)banner.hidden=false;
+function setConsent(v){consent=v;try{localStorage.setItem("ba-consent",v);if(v!=="yes")localStorage.removeItem("ba-state")}catch(e){}banner.hidden=true;render()}
+document.getElementById("cookie-accept").onclick=()=>setConsent("yes");
+document.getElementById("cookie-refuse").onclick=()=>setConsent("no");
+const privacyDialog=document.getElementById("privacy-dialog");
+document.getElementById("cookie-more").onclick=()=>privacyDialog.showModal();
+document.getElementById("privacy-link").onclick=e=>{e.preventDefault();privacyDialog.showModal()};
+document.getElementById("cookies-link").onclick=e=>{e.preventDefault();banner.hidden=false};
+document.getElementById("privacy-close").onclick=()=>privacyDialog.close();
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function yn(v){return v==="yes"?"Oui":v==="no"?"Non":"Non précisé"}
+function countdown(d){const ms=new Date(d)-Date.now();if(ms<=0)return"Expirée";const h=Math.floor(ms/3.6e6),m=Math.floor(ms%3.6e6/6e4),days=Math.floor(h/24);return days>0?`Plus que ${days} j ${h%24} h`:`Plus que ${h} h ${String(m).padStart(2,"0")} min`}
+function inTab(o,st){const now=Date.now();
+ if(tab==="new")return now-new Date(o.discoveredAt)<36*3.6e6;
+ if(tab==="major")return o.tier==="S"||o.tier==="A";
+ if(tab==="expiring")return o.deadline&&new Date(o.deadline)-now<7*864e5&&new Date(o.deadline)>now;
+ if(tab==="lifetime")return o.lifetimeFree;
+ if(tab==="claimed")return !!st.claimed?.[o.id];
+ if(tab==="fav")return !!st.fav?.[o.id];
+ return true}
+function render(){const st=store.k,q=document.getElementById("q").value.toLowerCase(),cat=document.getElementById("cat").value,tier=document.getElementById("tier").value,nocard=document.getElementById("nocard").checked,ver=document.getElementById("verified").checked;
+ const list=offers.filter(o=>inTab(o,st)&&(!cat||o.category===cat)&&(!tier||o.tier===tier)&&(!nocard||o.cardRequired==="no")&&(!ver||o.verified)&&(!q||(o.product+" "+o.title+" "+o.conditions).toLowerCase().includes(q)))
+  .sort((a,b)=>"SABC".indexOf(a.tier)-"SABC".indexOf(b.tier)||new Date(a.deadline||"2999")-new Date(b.deadline||"2999"));
+ document.getElementById("empty").hidden=list.length>0;
+ document.getElementById("grid").innerHTML=list.map(o=>`<article class="card">
+  <div class="top"><span class="tier tier-${o.tier}">${o.tier}</span><span class="cat">${esc(CATS[o.category]||o.category)}</span>
+  <span class="badge ${o.verified?"verified":"unverified"}">${o.verified?"Vérifiée":"Non vérifiée"}</span>${o.lifetimeFree?'<span class="badge">Gratuite à vie</span>':""}</div>
+  <h2>${esc(o.product)}</h2><h3>${esc(o.title)}</h3>
+  <p class="cond">${esc(o.conditions)}</p>
+  <div class="meta">
+   ${o.deadline?`⏳ <span class="countdown" data-deadline="${o.deadline}">${countdown(o.deadline)}</span> · jusqu'au ${new Date(o.deadline).toLocaleString("fr-FR",{timeZone:"Africa/Abidjan"})} (Abidjan)<br>`:"⏳ Pas de date limite publiée<br>"}
+   💳 Carte bancaire : ${yn(o.cardRequired)} · 🪪 Vérification d'identité : ${yn(o.idVerification)}<br>
+   🔁 Renouvellement automatique : ${yn(o.autoRenew)} · 🌍 Restriction géographique : ${o.geoStatus==="restricted"?"Oui":o.geoStatus==="none"?"Non":"Non précisé"} · 🆕 Nouveaux utilisateurs seulement : ${yn(o.newUsersOnly)}
+  </div>
+  <div class="actions">
+   <a class="claim" href="${esc(o.officialUrl)}" target="_blank" rel="noopener noreferrer">Récupérer l'offre</a>
+   <button class="ghost ${st.fav?.[o.id]?"on":""}" data-fav="${o.id}">${st.fav?.[o.id]?"★ Favori":"☆ Favori"}</button>
+   <button class="ghost ${st.claimed?.[o.id]?"on":""}" data-claimed="${o.id}">${st.claimed?.[o.id]?"✓ Récupérée":"Marquer récupérée"}</button>
+  </div></article>`).join("");
+ document.querySelectorAll("[data-fav]").forEach(b=>b.onclick=()=>{const s=store.k;s.fav=s.fav||{};s.fav[b.dataset.fav]=!s.fav[b.dataset.fav];store.k=s;render()});
+ document.querySelectorAll("[data-claimed]").forEach(b=>b.onclick=()=>{const s=store.k;s.claimed=s.claimed||{};s.claimed[b.dataset.claimed]=!s.claimed[b.dataset.claimed];store.k=s;render()});
+}
+const tabsEl=document.getElementById("tabs");
+tabsEl.innerHTML=TABS.map(([k,l])=>`<button data-tab="${k}" class="${k===tab?"active":""}">${l}</button>`).join("");
+tabsEl.querySelectorAll("button").forEach(b=>b.onclick=()=>{tab=b.dataset.tab;tabsEl.querySelectorAll("button").forEach(x=>x.classList.toggle("active",x===b));render()});
+const catEl=document.getElementById("cat");
+Object.entries(CATS).forEach(([k,l])=>{const o=document.createElement("option");o.value=k;o.textContent=l;catEl.appendChild(o)});
+["q","cat","tier","nocard","verified"].forEach(id=>document.getElementById(id).addEventListener("input",render));
+setInterval(()=>document.querySelectorAll("[data-deadline]").forEach(el=>el.textContent=countdown(el.dataset.deadline)),30000);
+fetch("offers.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{offers=d.offers||[];
+ document.getElementById("updated").textContent="Dernière mise à jour : "+new Date(d.updatedAt).toLocaleString("fr-FR",{timeZone:"Africa/Abidjan"})+" (Abidjan).";
+ render()}).catch(()=>{document.getElementById("empty").hidden=false;document.getElementById("empty").textContent="Impossible de charger les offres pour le moment."});
+</script>
+</body>
+</html>
