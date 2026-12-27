@@ -65,8 +65,6 @@ dialog .close{margin-top:16px;background:var(--ink);color:#f7f2e7;border:none;pa
 <p class="empty" id="empty" hidden>Aucune offre dans cette rubrique pour le moment.</p>
 </section>
 <section id="certs-section" hidden>
-<h2 style="margin:8px 0 4px">🎓 Certifications obtenables gratuitement</h2>
-<p style="color:var(--muted);margin:0 0 10px">Recherche avancée par catégorie, localisation de l’entreprise délivrante, langue et durée. <span id="certs-updated"></span></p>
 <div class="controls">
 <input type="search" id="cq" placeholder="Rechercher un certificat, une entreprise…" aria-label="Rechercher une certification">
 <select id="ccat" aria-label="Catégorie du certificat"><option value="">Toutes catégories</option></select>
@@ -92,10 +90,10 @@ dialog .close{margin-top:16px;background:var(--ink);color:#f7f2e7;border:none;pa
 </footer>
 
 <div id="cookie-banner" hidden role="dialog" aria-label="Consentement aux cookies">
-<p>🍪 Ce site utilise uniquement le stockage local de votre navigateur pour conserver vos favoris et vos offres récupérées. Aucun cookie publicitaire, aucun suivi, aucune donnée envoyée à un serveur. Vous pouvez accepter ou refuser ; en cas de refus, vos favoris ne seront pas conservés après la fermeture de la page.</p>
+<p>🍪 Ce site utilise des cookies essentiels, obligatoires pour son fonctionnement (mémorisation de votre choix et de la langue). Ils ne servent ni au suivi ni à la publicité et aucune donnée n’est envoyée à un serveur. Vous pouvez accepter uniquement ces cookies essentiels, ou tout accepter pour conserver aussi vos favoris et offres récupérées sur cet appareil.</p>
 <div class="row">
-<button class="accept" id="cookie-accept">Accepter</button>
-<button id="cookie-refuse">Refuser</button>
+<button class="accept" id="cookie-accept">Tout accepter</button>
+<button id="cookie-essential">Accepter les cookies essentiels</button>
 <button id="cookie-more">En savoir plus</button>
 </div>
 </div>
@@ -134,10 +132,10 @@ let memoryState={};
 const store={get k(){if(consent!=="yes")return memoryState;try{return JSON.parse(localStorage.getItem("ba-state")||"{}")}catch(e){return{}}},
  set k(v){memoryState=v;if(consent==="yes"){try{localStorage.setItem("ba-state",JSON.stringify(v))}catch(e){}}}};
 const banner=document.getElementById("cookie-banner");
-if(!consent)banner.hidden=false;
+if(consent!=="yes"&&consent!=="essential")banner.hidden=false;
 function setConsent(v){consent=v;try{localStorage.setItem("ba-consent",v);if(v!=="yes")localStorage.removeItem("ba-state")}catch(e){}banner.hidden=true;render()}
 document.getElementById("cookie-accept").onclick=()=>setConsent("yes");
-document.getElementById("cookie-refuse").onclick=()=>setConsent("no");
+document.getElementById("cookie-essential").onclick=()=>setConsent("essential");
 const privacyDialog=document.getElementById("privacy-dialog");
 document.getElementById("cookie-more").onclick=()=>privacyDialog.showModal();
 document.getElementById("privacy-link").onclick=e=>{e.preventDefault();privacyDialog.showModal()};
@@ -223,7 +221,7 @@ function renderCerts(){
 ["cq","ccat","cloc","clang","cdur","cverified"].forEach(id=>document.getElementById(id).addEventListener("input",renderCerts));
 fetch("certifications.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
   certifications=d.certifications||[];
-  window.__certsUpdatedAt=d.updatedAt;document.getElementById("certs-updated").textContent=T().certUpdated(new Date(d.updatedAt).toLocaleString(LANG==="en"?"en-GB":"fr-FR",{timeZone:"Africa/Abidjan"}));
+  window.__certsUpdatedAt=d.updatedAt;
   fillSelect("ccat",certifications.map(c=>c.category));
   fillSelect("cloc",certifications.map(c=>c.location));
   fillSelect("clang",certifications.flatMap(c=>c.languages||[]));
@@ -245,18 +243,15 @@ function applyLang(){
   [...document.getElementById("cat").options].slice(1).forEach(o=>o.textContent=(LANG==="en"?CATS_EN:CATS)[o.value]||o.value);
   document.querySelectorAll("#tabs button").forEach(b=>b.textContent=T().tabs[b.dataset.tab]);
   document.getElementById("empty").textContent=T().empty;
-  document.querySelector("#certs-section h2").textContent=T().certTitle;
-  document.querySelector("#certs-section p").firstChild.textContent=T().certIntro;
   document.getElementById("cq").placeholder=T().certSearch;
   document.getElementById("ccat").options[0].textContent=T().allCats;
   document.getElementById("cloc").options[0].textContent=T().allLoc;
   document.getElementById("clang").options[0].textContent=T().allLang;
   const cd=document.getElementById("cdur");cd.options[0].textContent=T().allDur;
   [...cd.options].slice(1).forEach(o=>o.textContent=T().durMax(o.value));
-  if(window.__certsUpdatedAt)document.getElementById("certs-updated").textContent=T().certUpdated(new Date(window.__certsUpdatedAt).toLocaleString(LANG==="en"?"en-GB":"fr-FR",{timeZone:"Africa/Abidjan"}));
   render();renderCerts();
 }
-function setLang(l){LANG=l;try{if(consent==="yes")localStorage.setItem("ba-lang",l)}catch(e){}applyLang()}
+function setLang(l){LANG=l;try{if(consent==="yes"||consent==="essential")localStorage.setItem("ba-lang",l)}catch(e){}applyLang()}
 document.getElementById("lang-toggle").onclick=()=>setLang(LANG==="fr"?"en":"fr");
 try{const saved=localStorage.getItem("ba-lang");if(saved==="en"||saved==="fr")LANG=saved}catch(e){}
 applyLang();
