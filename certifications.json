@@ -1050,7 +1050,30 @@
    "verified": true,
    "discoveredAt": "2026-12-27T10:11:00Z",
    "logoUrl": "https://www.google.com/s2/favicons?domain=inee.org&sz=128"
+  },
+  {
+   "id": "saylor-academy-cours",
+   "title": "Cours universitaires gratuits avec certificat — Saylor Academy",
+   "titleEn": "Free college-level courses with certificate — Saylor Academy",
+   "description": "Environ 164 cours universitaires gratuits à son rythme (business, informatique, mathématiques, sciences, développement professionnel) : examen final gratuit et certificat de complétion gratuit et vérifiable à partir de 70 %. Seul l'examen surveillé optionnel pour crédits universitaires coûte 5 $.",
+   "descriptionEn": "Around 164 free self-paced college-level courses (business, computer science, mathematics, science, professional development): free final exam and free verifiable completion certificate from 70%. Only the optional proctored exam for college credit costs $5.",
+   "category": "Éducation",
+   "issuer": "Saylor Academy",
+   "location": "Washington, États-Unis",
+   "languages": [
+    "Anglais"
+   ],
+   "duration": "Variable selon le cours, souvent 40 à 80 h",
+   "durationEn": "Varies by course, often 40 to 80 hours",
+   "durationHours": 60,
+   "validity": "Gratuit sans date limite publiée",
+   "validityEn": "Free with no published deadline",
+   "deadline": null,
+   "officialUrl": "https://www.saylor.org/",
+   "verified": true,
+   "discoveredAt": "2026-12-27T12:15:11Z",
+   "logoUrl": "https://icon.horse/icon/saylor.org"
   }
  ],
- "updatedAt": "2026-12-27T10:11:00Z"
+ "updatedAt": "2026-12-27T12:15:11Z"
 }
