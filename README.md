@@ -5,6 +5,7 @@ Site personnel d’offres gratuites vérifiées, consultable depuis n’importe 
 ## Fonctionnement
 
 - Six rubriques : Nouveautés du jour, Offres majeures, Bientôt expirées, Gratuites à vie, Déjà récupérées, Mes favoris.
+- **Choix de langue FR / EN** en haut de page : interface, rubriques, filtres et fiches traduits en anglais.
 - Chaque offre est classée par niveau (S/A/B/C) et indique si une carte bancaire est requise, si une vérification d’identité est nécessaire, si le renouvellement est automatique, s’il existe une restriction géographique et si elle est réservée aux nouveaux utilisateurs.
 - Les informations non vérifiées sont signalées en rouge ; vérifiez toujours le prix affiché (0 $) sur la page officielle avant de valider une offre.
 - Les favoris et les offres marquées « récupérées » sont conservés sur l’appareil de chaque visiteur uniquement.

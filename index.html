@@ -153,9 +153,9 @@ function render(){const st=store.k,q=document.getElementById("q").value.toLowerC
  document.getElementById("empty").hidden=list.length>0;
  document.getElementById("grid").innerHTML=list.map(o=>`<article class="card">
   <div class="top"><span class="tier tier-${o.tier}">${o.tier}</span><span class="cat">${esc(CATS[o.category]||o.category)}</span>
-  <span class="badge ${o.verified?"verified":"unverified"}">${o.verified?"Vérifiée":"Non vérifiée"}</span>${o.lifetimeFree?'<span class="badge">Gratuite à vie</span>':""}</div>
+  <span class="badge ${o.verified?"verified":"unverified"}">${o.verified?T().verified:T().unverified}</span>${o.lifetimeFree?'<span class="badge">Gratuite à vie</span>':""}</div>
   <h2>${esc(o.product)}</h2><h3>${esc(o.title)}</h3>
-  <p class="cond">${esc(o.conditions)}</p>
+  <p class="cond">${esc(LANG==="en"&&o.conditionsEn?o.conditionsEn:o.conditions)}</p>
   <div class="meta">
    ${o.deadline?`⏳ <span class="countdown" data-deadline="${o.deadline}">${countdown(o.deadline)}</span> · jusqu'au ${new Date(o.deadline).toLocaleString("fr-FR",{timeZone:"Africa/Abidjan"})} (Abidjan)<br>`:"⏳ Pas de date limite publiée<br>"}
    💳 Carte bancaire : ${yn(o.cardRequired)} · 🪪 Vérification d'identité : ${yn(o.idVerification)}<br>
@@ -199,29 +199,61 @@ function renderCerts(){
     .sort((a,b)=>new Date(b.discoveredAt||0)-new Date(a.discoveredAt||0));
   document.getElementById("certs-empty").hidden=list.length>0;
   document.getElementById("certs-grid").innerHTML=list.map(c=>`<article class="card">
-   <div class="top"><span class="tier tier-A">🎓</span><span class="cat">${esc(c.category)}</span>
-   <span class="badge ${c.verified?"verified":"unverified"}">${c.verified?"Vérifiée":"Non vérifiée"}</span></div>
-   <h2>${esc(c.title)}</h2>
-   <p class="cond">${esc(c.description)}</p>
+   <div class="top"><span class="tier tier-A">🎓</span><span class="cat">${esc(catLabel(c.category))}</span>
+   <span class="badge ${c.verified?"verified":"unverified"}">${c.verified?T().verified:T().unverified}</span></div>
+   <h2>${esc(LANG==="en"&&c.titleEn?c.titleEn:c.title)}</h2>
+   <p class="cond">${esc(LANG==="en"&&c.descriptionEn?c.descriptionEn:c.description)}</p>
    <div class="meta">
-    🏢 Délivrée par : <strong>${esc(c.issuer)}</strong><br>
-    📍 Localisation : ${esc(c.location)}<br>
-    🗣️ Langues : ${esc((c.languages||[]).join(", "))}<br>
-    ⏱️ Durée moyenne d’obtention : ${esc(c.duration)}<br>
-    📅 Validité de l’offre : ${esc(c.validity)}${c.deadline?` · <span class="countdown" data-deadline="${c.deadline}">${countdown(c.deadline)}</span>`:""}
+    🏢 ${T().issuer} : <strong>${esc(c.issuer)}</strong><br>
+    📍 ${T().location} : ${esc(c.location)}<br>
+    🗣️ ${T().languages} : ${esc((c.languages||[]).map(langLabel).join(", "))}<br>
+    ⏱️ ${T().duration} : ${esc(LANG==="en"&&c.durationEn?c.durationEn:c.duration)}<br>
+    📅 ${T().validity} : ${esc(LANG==="en"&&c.validityEn?c.validityEn:c.validity)}${c.deadline?` · <span class="countdown" data-deadline="${c.deadline}">${countdown(c.deadline)}</span>`:""}
    </div>
-   <div class="actions"><a class="claim" href="${esc(c.officialUrl)}" target="_blank" rel="noopener noreferrer">Obtenir le certificat</a></div>
+   <div class="actions"><a class="claim" href="${esc(c.officialUrl)}" target="_blank" rel="noopener noreferrer">${T().getCert}</a></div>
   </article>`).join("");
 }
 ["cq","ccat","cloc","clang","cdur","cverified"].forEach(id=>document.getElementById(id).addEventListener("input",renderCerts));
 fetch("certifications.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
   certifications=d.certifications||[];
-  document.getElementById("certs-updated").textContent="Dernière mise à jour : "+new Date(d.updatedAt).toLocaleString("fr-FR",{timeZone:"Africa/Abidjan"})+" (Abidjan), en même temps que les bonnes affaires.";
+  window.__certsUpdatedAt=d.updatedAt;document.getElementById("certs-updated").textContent=T().certUpdated(new Date(d.updatedAt).toLocaleString(LANG==="en"?"en-GB":"fr-FR",{timeZone:"Africa/Abidjan"}));
   fillSelect("ccat",certifications.map(c=>c.category));
   fillSelect("cloc",certifications.map(c=>c.location));
   fillSelect("clang",certifications.flatMap(c=>c.languages||[]));
   renderCerts();
-}).catch(()=>{document.getElementById("certs-empty").hidden=false;document.getElementById("certs-empty").textContent="Impossible de charger les certifications pour le moment."});
+}).catch(()=>{document.getElementById("certs-empty").hidden=false;document.getElementById("certs-empty").textContent=T().certLoadErr});
+
+function applyLang(){
+  document.documentElement.lang=LANG;
+  document.title=T().title;
+  document.querySelector("header h1").textContent=T().title;
+  document.querySelector("header p").textContent=T().subtitle;
+  document.getElementById("lang-fr").classList.toggle("active",LANG==="fr");
+  document.getElementById("lang-en").classList.toggle("active",LANG==="en");
+  document.querySelector('[data-section="offers"]').textContent=T().deals;
+  document.querySelector('[data-section="certs"]').textContent=T().certs;
+  document.getElementById("q").placeholder=T().search;
+  document.getElementById("cat").options[0].textContent=T().allCats;
+  document.getElementById("tier").options[0].textContent=T().allTiers;
+  document.querySelectorAll("#tabs button").forEach(b=>b.textContent=T().tabs[b.dataset.tab]);
+  document.getElementById("empty").textContent=T().empty;
+  document.querySelector("#certs-section h2").textContent=T().certTitle;
+  document.querySelector("#certs-section p").firstChild.textContent=T().certIntro;
+  document.getElementById("cq").placeholder=T().certSearch;
+  document.getElementById("ccat").options[0].textContent=T().allCats;
+  document.getElementById("cloc").options[0].textContent=T().allLoc;
+  document.getElementById("clang").options[0].textContent=T().allLang;
+  const cd=document.getElementById("cdur");cd.options[0].textContent=T().allDur;
+  [...cd.options].slice(1).forEach(o=>o.textContent=T().durMax(o.value));
+  if(window.__offersUpdatedAt)document.getElementById("updated").textContent=T().updated(new Date(window.__offersUpdatedAt).toLocaleString(LANG==="en"?"en-GB":"fr-FR",{timeZone:"Africa/Abidjan"}),offers.length);
+  if(window.__certsUpdatedAt)document.getElementById("certs-updated").textContent=T().certUpdated(new Date(window.__certsUpdatedAt).toLocaleString(LANG==="en"?"en-GB":"fr-FR",{timeZone:"Africa/Abidjan"}));
+  render();renderCerts();
+}
+function setLang(l){LANG=l;try{if(consent==="accepted")localStorage.setItem("ba-lang",l)}catch(e){}applyLang()}
+document.getElementById("lang-fr").onclick=()=>setLang("fr");
+document.getElementById("lang-en").onclick=()=>setLang("en");
+try{const saved=localStorage.getItem("ba-lang");if(saved==="en"||saved==="fr")LANG=saved}catch(e){}
+applyLang();
 </script>
 </body>
 </html>
