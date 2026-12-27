@@ -163,9 +163,9 @@ function render(){const st=store.k,q=document.getElementById("q").value.toLowerC
   <h2>${esc(o.product)}</h2><h3>${esc(LANG==="en"&&o.titleEn?o.titleEn:o.title)}</h3>
   <p class="cond">${esc(LANG==="en"&&o.conditionsEn?o.conditionsEn:o.conditions)}</p>
   <div class="meta">
-   ${o.deadline?`⏳ <span class="countdown" data-deadline="${o.deadline}">${countdown(o.deadline)}</span> · ${LANG==="en"?"until":"jusqu'au"} ${new Date(o.deadline).toLocaleString(LANG==="en"?"en-GB":"fr-FR",{timeZone:"Africa/Abidjan"})} (Abidjan)<br>`:(LANG==="en"?"⏳ No published deadline<br>":"⏳ Pas de date limite publiée<br>")}
-   💳 ${LANG==="en"?"Credit card":"Carte bancaire"} : ${yn(o.cardRequired)} · 🪪 ${LANG==="en"?"ID verification":"Vérification d'identité"} : ${yn(o.idVerification)}<br>
-   🔁 ${LANG==="en"?"Auto-renewal":"Renouvellement automatique"} : ${yn(o.autoRenew)} · 🌍 ${LANG==="en"?"Geographic restriction":"Restriction géographique"} : ${yn(o.geoStatus==="restricted"?"yes":o.geoStatus==="none"?"no":"unknown")} · 🆕 ${LANG==="en"?"New users only":"Nouveaux utilisateurs seulement"} : ${yn(o.newUsersOnly)}
+   ${o.deadline?`<span class="countdown" data-deadline="${o.deadline}">${countdown(o.deadline)}</span> · ${LANG==="en"?"until":"jusqu'au"} ${new Date(o.deadline).toLocaleString(LANG==="en"?"en-GB":"fr-FR",{timeZone:"Africa/Abidjan"})} (Abidjan)<br>`:(LANG==="en"?"No published deadline<br>":"Pas de date limite publiée<br>")}
+   ${LANG==="en"?"Credit card":"Carte bancaire"} : ${yn(o.cardRequired)} · ${LANG==="en"?"ID verification":"Vérification d'identité"} : ${yn(o.idVerification)}<br>
+   ${LANG==="en"?"Auto-renewal":"Renouvellement automatique"} : ${yn(o.autoRenew)} · ${LANG==="en"?"Geographic restriction":"Restriction géographique"} : ${yn(o.geoStatus==="restricted"?"yes":o.geoStatus==="none"?"no":"unknown")} · ${LANG==="en"?"New users only":"Nouveaux utilisateurs seulement"} : ${yn(o.newUsersOnly)}
   </div>
   <div class="actions">
    <a class="claim" href="${esc(o.officialUrl)}" target="_blank" rel="noopener noreferrer">${LANG==="en"?"Claim the deal":"Récupérer l'offre"}</a>
@@ -210,11 +210,11 @@ function renderCerts(){
    <h2>${esc(LANG==="en"&&c.titleEn?c.titleEn:c.title)}</h2>
    <p class="cond">${esc(LANG==="en"&&c.descriptionEn?c.descriptionEn:c.description)}</p>
    <div class="meta">
-    🏢 ${T().issuer} : <strong>${esc(c.issuer)}</strong><br>
-    📍 ${T().location} : ${esc(c.location)}<br>
-    🗣️ ${T().languages} : ${esc((c.languages||[]).map(langLabel).join(", "))}<br>
-    ⏱️ ${T().duration} : ${esc(LANG==="en"&&c.durationEn?c.durationEn:c.duration)}<br>
-    📅 ${T().validity} : ${esc(LANG==="en"&&c.validityEn?c.validityEn:c.validity)}${c.deadline?` · <span class="countdown" data-deadline="${c.deadline}">${countdown(c.deadline)}</span>`:""}
+    ${T().issuer} : <strong>${esc(c.issuer)}</strong><br>
+    ${T().location} : ${esc(c.location)}<br>
+    ${T().languages} : ${esc((c.languages||[]).map(langLabel).join(", "))}<br>
+    ${T().duration} : ${esc(LANG==="en"&&c.durationEn?c.durationEn:c.duration)}<br>
+    ${T().validity} : ${esc(LANG==="en"&&c.validityEn?c.validityEn:c.validity)}${c.deadline?` · <span class="countdown" data-deadline="${c.deadline}">${countdown(c.deadline)}</span>`:""}
    </div>
    <div class="actions"><a class="claim" href="${esc(c.officialUrl)}" target="_blank" rel="noopener noreferrer">${T().getCert}</a></div>
   </article>`).join("");
