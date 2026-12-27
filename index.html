@@ -6,7 +6,8 @@
 <title>Service de renseignement sur les bonnes affaires</title>
 <meta name="description" content="Offres gratuites vérifiées : abonnements IA, API gratuites, serveurs, domaines, licences et jeux gratuits, classées par niveau S/A/B/C.">
 <style>
-:root{--bg:#f7f2e7;--card:#fffdf7;--ink:#191713;--muted:#6f6a5e;--accent:#e86a17;--line:#e5dcc8;--ok:#177245;--warn:#b3261e}
+:root{color-scheme:light dark;--bg:#f7f2e7;--card:#fffdf7;--ink:#191713;--muted:#6f6a5e;--accent:#e86a17;--line:#e5dcc8;--ok:#177245;--warn:#b3261e}
+@media (prefers-color-scheme:dark){:root{--bg:#171512;--card:#221f1a;--ink:#f2ecdf;--muted:#b3ab99;--accent:#f07d2a;--line:#3a352c;--ok:#4cc38a;--warn:#ff8a80}}
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
 header{background:#191713;color:#f7f2e7;padding:28px 18px 20px}header h1{margin:0 0 6px;font-size:clamp(22px,5vw,34px);line-height:1.15}header p{margin:0;color:#cfc7b4;max-width:720px}
 main{max-width:1100px;margin:0 auto;padding:16px 14px 48px}
@@ -15,21 +16,21 @@ input,select{padding:10px 12px;border:1px solid var(--line);border-radius:10px;b
 input[type=search]{flex:1 1 220px}
 .tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px;-webkit-overflow-scrolling:touch}
 .tabs button{white-space:nowrap;padding:9px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:14px}
-.tabs button.active{background:var(--ink);color:#f7f2e7;border-color:var(--ink)}
+.tabs button.active{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:8px}
 .top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .tier{font-weight:800;border-radius:8px;padding:2px 9px;color:#fff}.tier-S{background:var(--accent)}.tier-A{background:var(--ok)}.tier-B{background:#8a6d1d}.tier-C{background:#777}
 .cat{color:var(--muted);font-size:13px}.badge{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:2px 8px}
 .badge.unverified{color:var(--warn);border-color:var(--warn)}.badge.verified{color:var(--ok);border-color:var(--ok)}
-h2{margin:0;font-size:18px}h3{margin:0;font-size:15px;font-weight:600;color:#3d392f}
-.cond{font-size:14px;color:#3d392f;line-height:1.45}
+h2{margin:0;font-size:18px}h3{margin:0;font-size:15px;font-weight:600;color:var(--ink)}
+.cond{font-size:14px;color:var(--ink);line-height:1.45}
 .meta{font-size:13px;color:var(--muted);line-height:1.7}
 .countdown{font-weight:700;color:var(--accent)}
 .actions{margin-top:auto;display:flex;gap:8px;flex-wrap:wrap}
 .claim{background:var(--accent);color:#fff;text-decoration:none;padding:10px 16px;border-radius:10px;font-weight:700}
 .ghost{background:none;border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer}
-.ghost.on{background:#191713;color:#f7f2e7}
+.ghost.on{background:var(--ink);color:var(--bg)}
 .empty{color:var(--muted);padding:32px 0;text-align:center}
 footer{color:var(--muted);font-size:13px;max-width:1100px;margin:0 auto;padding:0 14px 32px;line-height:1.6}
 footer a{color:var(--accent)}
@@ -40,13 +41,13 @@ footer a{color:var(--accent)}
 #cookie-banner button{padding:10px 16px;border-radius:10px;border:1px solid #f7f2e7;background:none;color:#f7f2e7;cursor:pointer;font-weight:600}
 #cookie-banner button.accept{background:var(--accent);border-color:var(--accent);color:#fff}
 dialog{border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);max-width:680px;width:calc(100% - 28px);max-height:85vh;overflow:auto;padding:22px}
-dialog h2{margin-bottom:10px}dialog h3{margin:16px 0 6px}dialog p,dialog li{font-size:14px;line-height:1.55;color:#3d392f}
+dialog h2{margin-bottom:10px}dialog h3{margin:16px 0 6px}dialog p,dialog li{font-size:14px;line-height:1.55;color:var(--ink)}
 dialog .close{margin-top:16px;background:var(--ink);color:#f7f2e7;border:none;padding:10px 18px;border-radius:10px;cursor:pointer;font-weight:700}
 </style>
 </head>
 <body>
 <main>
-<div style="display:flex;justify-content:flex-end;gap:6px;padding-top:10px"><button id="lang-fr" class="ghost on">FR</button><button id="lang-en" class="ghost">EN</button></div>
+<div style="display:flex;justify-content:flex-end;padding-top:10px"><button id="lang-toggle" class="ghost" aria-label="Changer de langue / Switch language">🌐 FR</button></div>
 <nav class="tabs" id="sections">
 <button data-section="offers" class="active">🎁 Bonnes affaires</button>
 <button data-section="certs">🎓 Certifications gratuites</button>
@@ -56,8 +57,8 @@ dialog .close{margin-top:16px;background:var(--ink);color:#f7f2e7;border:none;pa
 <input type="search" id="q" placeholder="Rechercher une offre…" aria-label="Rechercher">
 <select id="cat" aria-label="Catégorie"><option value="">Toutes catégories</option></select>
 <select id="tier" aria-label="Niveau"><option value="">Tous niveaux</option><option>S</option><option>A</option><option>B</option><option>C</option></select>
-<label class="badge" style="align-self:center"><input type="checkbox" id="nocard"> Sans carte</label>
-<label class="badge" style="align-self:center"><input type="checkbox" id="verified"> Vérifiées seulement</label>
+<label class="badge" style="align-self:center"><input type="checkbox" id="nocard"> <span id="nocard-label">Sans carte</span></label>
+<label class="badge" style="align-self:center"><input type="checkbox" id="verified"> <span id="verified-label">Vérifiées seulement</span></label>
 </div>
 <nav class="tabs" id="tabs"></nav>
 <section class="grid" id="grid"></section>
@@ -78,7 +79,7 @@ dialog .close{margin-top:16px;background:var(--ink);color:#f7f2e7;border:none;pa
 <option value="30">30 h maximum</option>
 <option value="100">100 h maximum</option>
 </select>
-<label class="badge" style="align-self:center"><input type="checkbox" id="cverified"> Vérifiées seulement</label>
+<label class="badge" style="align-self:center"><input type="checkbox" id="cverified"> <span id="cverified-label">Vérifiées seulement</span></label>
 </div>
 <section class="grid" id="certs-grid"></section>
 <p class="empty" id="certs-empty" hidden>Aucune certification ne correspond à ces critères.</p>
@@ -117,8 +118,8 @@ dialog .close{margin-top:16px;background:var(--ink);color:#f7f2e7;border:none;pa
 </dialog>
 <script>
 let LANG="fr";
-const I18N={fr:{title:"Service de renseignement sur les bonnes affaires",deals:"🎁 Bonnes affaires",certs:"🎓 Certifications gratuites",search:"Rechercher une offre…",allCats:"Toutes catégories",allTiers:"Tous niveaux",tabs:{new:"Nouveautés du jour",major:"Offres majeures",expiring:"Bientôt expirées",lifetime:"Gratuites à vie",claimed:"Déjà récupérées",fav:"Mes favoris"},empty:"Aucune offre dans cette rubrique pour le moment.",verified:"Vérifiée",unverified:"Non vérifiée",certTitle:"🎓 Certifications obtenables gratuitement",certIntro:"Recherche avancée par catégorie, localisation de l’entreprise délivrante, langue et durée. ",certSearch:"Rechercher un certificat, une entreprise…",allLoc:"Toutes localisations",allLang:"Toutes langues",allDur:"Toutes durées",durMax:v=>v+" h maximum",issuer:"Entreprise",location:"Localisation",languages:"Langues",duration:"Durée moyenne",validity:"Validité",getCert:"Obtenir le certificat",certUpdated:d=>"Dernière mise à jour : "+d+" (Abidjan).",certLoadErr:"Impossible de charger les certifications pour le moment.",updated:(d,n)=>"Dernière mise à jour : "+d+" (Abidjan)."},
-en:{title:"Free Deals Intelligence Service",deals:"🎁 Free deals",certs:"🎓 Free certifications",search:"Search a deal…",allCats:"All categories",allTiers:"All tiers",tabs:{new:"New today",major:"Major deals",expiring:"Expiring soon",lifetime:"Free for life",claimed:"Already claimed",fav:"My favourites"},empty:"No deal in this section yet.",verified:"Verified",unverified:"Unverified",certTitle:"🎓 Free certifications",certIntro:"Advanced search by category, issuer location, language and duration. ",certSearch:"Search a certificate, an organisation…",allLoc:"All locations",allLang:"All languages",allDur:"All durations",durMax:v=>"Up to "+v+" h",issuer:"Issuer",location:"Location",languages:"Languages",duration:"Average duration",validity:"Validity",getCert:"Get the certificate",certUpdated:d=>"Last updated: "+d+" (Abidjan).",certLoadErr:"Unable to load certifications right now.",updated:(d,n)=>"Last updated: "+d+" (Abidjan)."}};
+const I18N={fr:{title:"Service de renseignement sur les bonnes affaires",deals:"🎁 Bonnes affaires",certs:"🎓 Certifications gratuites",search:"Rechercher une offre…",allCats:"Toutes catégories",allTiers:"Tous niveaux",tabs:{new:"Nouveautés du jour",major:"Offres majeures",expiring:"Bientôt expirées",lifetime:"Gratuites à vie",claimed:"Déjà récupérées",fav:"Mes favoris"},nocard:"Sans carte",verifiedOnly:"Vérifiées seulement",empty:"Aucune offre dans cette rubrique pour le moment.",verified:"Vérifiée",unverified:"Non vérifiée",certTitle:"🎓 Certifications obtenables gratuitement",certIntro:"Recherche avancée par catégorie, localisation de l’entreprise délivrante, langue et durée. ",certSearch:"Rechercher un certificat, une entreprise…",allLoc:"Toutes localisations",allLang:"Toutes langues",allDur:"Toutes durées",durMax:v=>v+" h maximum",issuer:"Entreprise",location:"Localisation",languages:"Langues",duration:"Durée moyenne",validity:"Validité",getCert:"Obtenir le certificat",certUpdated:d=>"Dernière mise à jour : "+d+" (Abidjan).",certLoadErr:"Impossible de charger les certifications pour le moment.",updated:(d,n)=>"Dernière mise à jour : "+d+" (Abidjan)."},
+en:{title:"Free Deals Intelligence Service",deals:"🎁 Free deals",certs:"🎓 Free certifications",search:"Search a deal…",allCats:"All categories",allTiers:"All tiers",tabs:{new:"New today",major:"Major deals",expiring:"Expiring soon",lifetime:"Free for life",claimed:"Already claimed",fav:"My favourites"},nocard:"No card",verifiedOnly:"Verified only",empty:"No deal in this section yet.",verified:"Verified",unverified:"Unverified",certTitle:"🎓 Free certifications",certIntro:"Advanced search by category, issuer location, language and duration. ",certSearch:"Search a certificate, an organisation…",allLoc:"All locations",allLang:"All languages",allDur:"All durations",durMax:v=>"Up to "+v+" h",issuer:"Issuer",location:"Location",languages:"Languages",duration:"Average duration",validity:"Validity",getCert:"Get the certificate",certUpdated:d=>"Last updated: "+d+" (Abidjan).",certLoadErr:"Unable to load certifications right now.",updated:(d,n)=>"Last updated: "+d+" (Abidjan)."}};
 function T(){return I18N[LANG]}
 const CATEN={"IA":"AI","Sécurité":"Security","Infographie":"Graphic design","Humanitaire":"Humanitarian","Marketing":"Marketing","Data":"Data","Santé":"Health","Développement":"Development","Médias":"Media","Recherche":"Research","Éducation":"Education","Business":"Business"};
 function catLabel(c){return LANG==="en"?(CATEN[c]||c):c}
@@ -231,11 +232,13 @@ fetch("certifications.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
 function applyLang(){
   document.documentElement.lang=LANG;
   document.title=T().title;
-  document.getElementById("lang-fr").classList.toggle("on",LANG==="fr");
-  document.getElementById("lang-en").classList.toggle("on",LANG==="en");
+  document.getElementById("lang-toggle").textContent="🌐 "+(LANG==="fr"?"FR":"EN");
   document.querySelector('[data-section="offers"]').textContent=T().deals;
   document.querySelector('[data-section="certs"]').textContent=T().certs;
   document.getElementById("q").placeholder=T().search;
+  document.getElementById("nocard-label").textContent=T().nocard;
+  document.getElementById("verified-label").textContent=T().verifiedOnly;
+  document.getElementById("cverified-label").textContent=T().verifiedOnly;
   document.getElementById("cat").options[0].textContent=T().allCats;
   document.getElementById("tier").options[0].textContent=T().allTiers;
   document.querySelectorAll("#tabs button").forEach(b=>b.textContent=T().tabs[b.dataset.tab]);
@@ -252,8 +255,7 @@ function applyLang(){
   render();renderCerts();
 }
 function setLang(l){LANG=l;try{if(consent==="yes")localStorage.setItem("ba-lang",l)}catch(e){}applyLang()}
-document.getElementById("lang-fr").onclick=()=>setLang("fr");
-document.getElementById("lang-en").onclick=()=>setLang("en");
+document.getElementById("lang-toggle").onclick=()=>setLang(LANG==="fr"?"en":"fr");
 try{const saved=localStorage.getItem("ba-lang");if(saved==="en"||saved==="fr")LANG=saved}catch(e){}
 applyLang();
 </script>
