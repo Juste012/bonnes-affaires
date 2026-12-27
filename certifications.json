@@ -21,7 +21,7 @@
    "descriptionEn": "5-week online course on AI fundamentals, industrial uses and societal impacts. Certificate and digital badge with a score of at least 60% on quizzes and the final assignment.",
    "durationEn": "5 weeks, about 2 to 3 hours per week",
    "validityEn": "Enrolment open, course accessible until March 30, 2027",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=tohoku.ac.jp&sz=128"
+   "logoUrl": "https://www.tohoku.ac.jp/assets/img/svgs/logo.svg"
   },
   {
    "category": "IA",
@@ -139,7 +139,7 @@
    "descriptionEn": "Introductory cybersecurity course: threats, data protection and security careers. Free digital badge after the final exam.",
    "durationEn": "About 6 hours",
    "validityEn": "No published deadline",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=cisco.com&sz=128"
+   "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cisco_logo_blue_2016.svg"
   },
   {
    "category": "Infographie",
@@ -445,7 +445,7 @@
    "officialUrl": "https://event.unitar.org/print/pdf/commerce_product/6028",
    "verified": true,
    "discoveredAt": "2026-12-27T09:25:00Z",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=unitar.org&sz=128"
+   "logoUrl": "https://unitar.org/themes/custom/unitar_2018/logo.png"
   },
   {
    "id": "fifa-football-medicine",
@@ -496,7 +496,7 @@
    "officialUrl": "https://digitalcourses.afp.com/",
    "verified": false,
    "discoveredAt": "2026-12-27T09:25:00Z",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=afp.com&sz=128"
+   "logoUrl": "https://icon.horse/icon/afp.com"
   },
   {
    "id": "openhpi-certificats",
@@ -662,7 +662,7 @@
    "validity": "Gratuit, sans date limite publiée",
    "validityEn": "Free, no published deadline",
    "verified": true,
-   "logoUrl": "https://www.google.com/s2/favicons?domain=fao.org&sz=128"
+   "logoUrl": "https://www.fao.org/media/images/corporatelibraries/logos/fao-logo-en.svg"
   },
   {
    "category": "Santé",
@@ -687,7 +687,7 @@
    "validity": "Gratuit, sans date limite publiée",
    "validityEn": "Free, no published deadline",
    "verified": true,
-   "logoUrl": "https://www.google.com/s2/favicons?domain=fao.org&sz=128"
+   "logoUrl": "https://www.fao.org/media/images/corporatelibraries/logos/fao-logo-en.svg"
   },
   {
    "category": "Éducation",
@@ -712,7 +712,7 @@
    "validity": "Gratuit, sans date limite publiée",
    "validityEn": "Free, no published deadline",
    "verified": true,
-   "logoUrl": "https://www.google.com/s2/favicons?domain=unesco.org&sz=128"
+   "logoUrl": "https://static.openlearning.unesco.org/static/unesco_2026/images/UNESCO_logo_hor_blue.5f198586278e.png"
   },
   {
    "category": "Recherche",
