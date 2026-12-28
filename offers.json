@@ -192,27 +192,6 @@
     {
       "autoRenew": "unknown",
       "cardRequired": "unknown",
-      "category": "jeux",
-      "conditions": "Connectez-vous à un compte Epic Games avec l'authentification à deux facteurs activée, puis validez la commande à 0,00 $ avant 16 h UTC aujourd'hui. Information non confirmée sur la page officielle Epic : vérifiez le prix 0 $ avant de valider.",
-      "deadline": "2026-12-27T16:00:00Z",
-      "discoveredAt": "2026-12-27T08:41:36Z",
-      "geoStatus": "unknown",
-      "id": "epic-unbeatable",
-      "idVerification": "unknown",
-      "lifetimeFree": true,
-      "newUsersOnly": "unknown",
-      "officialUrl": "https://gamegeeks.net/news/unbeatable-free-epic-games-store-how-to-claim/",
-      "product": "Epic Games Store — UNBEATABLE",
-      "tier": "B",
-      "title": "Jeu UNBEATABLE gratuit à conserver, à réclamer avant le 27 décembre à 16 h UTC",
-      "verified": false,
-      "titleEn": "UNBEATABLE game free to keep, claim before December 27 at 16:00 UTC",
-      "conditionsEn": "Sign in to an Epic Games account with two-factor authentication enabled, then complete the $0.00 checkout before 16:00 UTC today. Not confirmed on Epic's official page: check the $0 price before confirming.",
-      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Epic_Games_logo.svg"
-    },
-    {
-      "autoRenew": "unknown",
-      "cardRequired": "unknown",
       "category": "api_tokens",
       "conditions": "Déposez une candidature sur la page officielle. Attention : vos données d'interaction avec l'agent sont partagées avec micro1 pour l'entraînement de modèles, à réserver à des projets non sensibles.",
       "deadline": null,
@@ -841,5 +820,5 @@
       "logoUrl": "https://icon.horse/icon/proton.me"
     }
   ],
-  "updatedAt": "2026-12-28T05:37:40Z"
+  "updatedAt": "2026-12-28T05:56:20Z"
 }
