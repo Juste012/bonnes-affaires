@@ -210,10 +210,10 @@ function renderCerts(){
         loc=document.getElementById("cloc").value,lang=document.getElementById("clang").value,
         dur=document.getElementById("cdur").value,ver=document.getElementById("cverified").checked;
   const st=store.k,now=Date.now();
-  const list=certifications.filter(c=>{const dl=c.deadline?new Date(c.deadline).getTime():null;if(certTab==="expiring"&&!(dl&&dl>now&&dl-now<30*864e5))return false;if(certTab==="period"&&!dl)return false;if(certTab==="indefinite"&&dl)return false;if(certTab==="claimed"&&!st.certClaimed?.[c.id])return false;if(certTab==="fav"&&!st.certFav?.[c.id])return false;return true}).filter(c=>(!cat||c.category===cat)&&(!loc||c.location===loc)&&
+  const list=certifications.filter(c=>{const dl=c.deadline?new Date(c.deadline).getTime():null;if(certTab==="expiring"&&!(dl&&dl>now&&dl-now<30*864e5))return false;if(certTab==="period"&&c.validityType!=="period")return false;if(certTab==="indefinite"&&c.validityType==="period")return false;if(certTab==="claimed"&&!st.certClaimed?.[c.id])return false;if(certTab==="fav"&&!st.certFav?.[c.id])return false;return true}).filter(c=>(!cat||c.category===cat)&&(!loc||c.location===loc)&&
     (!lang||(c.languages||[]).includes(lang))&&(!dur||(c.durationHours??999)<=Number(dur))&&
     (!ver||c.verified)&&(!q||(c.title+" "+c.description+" "+c.issuer+" "+c.category+" "+c.location).toLowerCase().includes(q)))
-    .sort((a,b)=>new Date(b.discoveredAt||0)-new Date(a.discoveredAt||0));
+    .sort((a,b)=>certTab==="expiring"?new Date(a.deadline)-new Date(b.deadline):new Date(b.discoveredAt||0)-new Date(a.discoveredAt||0));
   document.getElementById("certs-empty").hidden=list.length>0;
   document.getElementById("certs-grid").innerHTML=list.map(c=>`<article class="card ${st.certClaimed?.[c.id]?"claimed":""}">
    <div class="top">${c.logoUrl?`<img class="issuer-logo" src="${esc(c.logoUrl)}" alt="${esc(c.issuer)}" loading="lazy" onerror="this.style.display='none'">`:`<span class="tier tier-A">🎓</span>`}<span class="cat">${esc(catLabel(c.category))}</span>

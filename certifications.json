@@ -21,7 +21,8 @@
    "descriptionEn": "5-week online course on AI fundamentals, industrial uses and societal impacts. Certificate and digital badge with a score of at least 60% on quizzes and the final assignment.",
    "durationEn": "5 weeks, about 2 to 3 hours per week",
    "validityEn": "Enrolment open, course accessible until March 30, 2027",
-   "logoUrl": "https://www.tohoku.ac.jp/assets/img/svgs/logo.svg"
+   "logoUrl": "https://www.tohoku.ac.jp/assets/img/svgs/logo.svg",
+   "validityType": "indefinite"
   },
   {
    "category": "IA",
@@ -44,7 +45,8 @@
    "descriptionEn": "Path of 6 short courses on generative AI, prompts, Microsoft 365 Copilot and ethics. Professional certificate after passing the final exam, to add to your LinkedIn profile.",
    "durationEn": "About 4 hours",
    "validityEn": "Free through 2027 according to LinkedIn",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=microsoft.com&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=microsoft.com&sz=128",
+   "validityType": "indefinite"
   },
   {
    "category": "IA",
@@ -69,7 +71,8 @@
    "descriptionEn": "University introduction to AI with no programming or complicated maths: what AI is, machine learning, neural networks and implications. Free digital certificate after the exercises.",
    "durationEn": "About 30 hours at your own pace",
    "validityEn": "No published deadline",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=elementsofai.com&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=elementsofai.com&sz=128",
+   "validityType": "indefinite"
   },
   {
    "category": "IA",
@@ -92,7 +95,8 @@
    "descriptionEn": "10-week guided artificial intelligence pathway for adults and students, with live sessions and up to 4 IBM digital certifications after completing the work.",
    "durationEn": "10 weeks",
    "validityEn": "Cohort from December 21, 2026 to February 28, 2027, check registration on the official page",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=ibm.com&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=ibm.com&sz=128",
+   "validityType": "indefinite"
   },
   {
    "category": "Sécurité",
@@ -115,7 +119,8 @@
    "descriptionEn": "10-week guided cybersecurity pathway, no prerequisites beyond basic computer skills, with up to 6 IBM digital certifications after completion.",
    "durationEn": "10 weeks",
    "validityEn": "Cohort from December 21, 2026 to February 28, 2027, check registration on the official page",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=ibm.com&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=ibm.com&sz=128",
+   "validityType": "indefinite"
   },
   {
    "category": "Sécurité",
@@ -139,7 +144,8 @@
    "descriptionEn": "Introductory cybersecurity course: threats, data protection and security careers. Free digital badge after the final exam.",
    "durationEn": "About 6 hours",
    "validityEn": "No published deadline",
-   "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cisco_logo_blue_2016.svg"
+   "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cisco_logo_blue_2016.svg",
+   "validityType": "indefinite"
   },
   {
    "category": "Infographie",
@@ -162,7 +168,8 @@
    "descriptionEn": "Graphic design fundamentals for freelancers: imagery, typography, colour and composition. Electronic certificate of completion for participants who meet the requirements.",
    "durationEn": "4 hours over 2 weeks",
    "validityEn": "Enrolment open, no published deadline",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=intracen.org&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=intracen.org&sz=128",
+   "validityType": "indefinite"
   },
   {
    "category": "Humanitaire",
@@ -188,7 +195,8 @@
    "descriptionEn": "Certification in humanitarian essentials for beginners and professionals: principles, legal framework, funding and project management. Preparatory training and test are 100% free.",
    "durationEn": "About 16 to 25 hours at your own pace",
    "validityEn": "No published deadline",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=disasterready.org&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=disasterready.org&sz=128",
+   "validityType": "indefinite"
   },
   {
    "category": "Marketing",
@@ -212,7 +220,8 @@
    "descriptionEn": "Digital marketing certification: inbound strategy, content, social media, email and advertising. Online exam, certificate and badge to share on LinkedIn.",
    "durationEn": "About 3.5 hours",
    "validityEn": "Certificate valid for 2 years, renewable by retaking the exam",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=hubspot.com&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=hubspot.com&sz=128",
+   "validityType": "period"
   },
   {
    "category": "Marketing",
@@ -236,7 +245,8 @@
    "descriptionEn": "Content marketing certification: editorial strategy, creation, promotion and measurement. Online exam, certificate and badge to share on LinkedIn.",
    "durationEn": "About 8 hours",
    "validityEn": "Certificate valid for 2 years, renewable by retaking the exam",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=hubspot.com&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=hubspot.com&sz=128",
+   "validityType": "period"
   },
   {
    "category": "Data",
@@ -259,7 +269,8 @@
    "descriptionEn": "First machine learning course with Python: models, validation and pipelines. Free Kaggle completion certificate at the end of the course.",
    "durationEn": "About 3 hours",
    "validityEn": "No published deadline",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=kaggle.com&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=kaggle.com&sz=128",
+   "validityType": "indefinite"
   },
   {
    "category": "IA",
@@ -282,7 +293,8 @@
    "descriptionEn": "Harvard AI course with Python: search, knowledge, uncertainty, optimisation, machine learning and neural networks. Free CS50 certificate if all projects score at least 70%.",
    "durationEn": "About 7 weeks",
    "validityEn": "Complete before June 30, 2027 for the free certificate",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=harvard.edu&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=harvard.edu&sz=128",
+   "validityType": "indefinite"
   },
   {
    "id": "stanford-essential-micronutrients",
@@ -305,7 +317,8 @@
    "officialUrl": "https://stanford.cloud-cme.com/course/courseoverview?P=0&EID=53860",
    "verified": true,
    "discoveredAt": "2026-12-27T09:25:00Z",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=med.stanford.edu&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=med.stanford.edu&sz=128",
+   "validityType": "indefinite"
   },
   {
    "id": "stanford-micronutrients-diet",
@@ -328,7 +341,8 @@
    "officialUrl": "https://stanford.cloud-cme.com/",
    "verified": false,
    "discoveredAt": "2026-12-27T09:25:00Z",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=med.stanford.edu&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=med.stanford.edu&sz=128",
+   "validityType": "indefinite"
   },
   {
    "id": "stanford-food-health",
@@ -351,7 +365,8 @@
    "officialUrl": "https://stanford.cloud-cme.com/",
    "verified": false,
    "discoveredAt": "2026-12-27T09:25:00Z",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=med.stanford.edu&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=med.stanford.edu&sz=128",
+   "validityType": "indefinite"
   },
   {
    "id": "oxford-unesco-ai-justice",
@@ -376,7 +391,8 @@
    "officialUrl": "https://secure.sbs.ox.ac.uk/corporate/search/publicCourseSearchDetails.do?method=load&courseId=7710893&corporateGroupId=7948447",
    "verified": true,
    "discoveredAt": "2026-12-27T09:25:00Z",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=ox.ac.uk&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=ox.ac.uk&sz=128",
+   "validityType": "indefinite"
   },
   {
    "id": "openuniversity-navigating-risk",
@@ -399,7 +415,8 @@
    "officialUrl": "https://www.open.edu/openlearncreate/course/view.php?id=15349",
    "verified": true,
    "discoveredAt": "2026-12-27T09:25:00Z",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=open.ac.uk&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=open.ac.uk&sz=128",
+   "validityType": "indefinite"
   },
   {
    "id": "harvard-cs50x",
@@ -422,7 +439,8 @@
    "officialUrl": "https://cs50.harvard.edu/x/syllabus/",
    "verified": true,
    "discoveredAt": "2026-12-27T09:25:00Z",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=harvard.edu&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=harvard.edu&sz=128",
+   "validityType": "indefinite"
   },
   {
    "id": "unitar-git-fragile",
@@ -445,7 +463,8 @@
    "officialUrl": "https://event.unitar.org/print/pdf/commerce_product/6028",
    "verified": true,
    "discoveredAt": "2026-12-27T09:25:00Z",
-   "logoUrl": "https://unitar.org/themes/custom/unitar_2018/logo.png"
+   "logoUrl": "https://unitar.org/themes/custom/unitar_2018/logo.png",
+   "validityType": "indefinite"
   },
   {
    "id": "fifa-football-medicine",
@@ -470,7 +489,8 @@
    "officialUrl": "https://inside.fifa.com/news/fifa-diploma-in-football-medicine-now-available-in-french-and-spanish",
    "verified": true,
    "discoveredAt": "2026-12-27T09:25:00Z",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=fifa.com&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=fifa.com&sz=128",
+   "validityType": "indefinite"
   },
   {
    "id": "afp-investigation-numerique",
@@ -496,7 +516,8 @@
    "officialUrl": "https://digitalcourses.afp.com/",
    "verified": false,
    "discoveredAt": "2026-12-27T09:25:00Z",
-   "logoUrl": "https://icon.horse/icon/afp.com"
+   "logoUrl": "https://icon.horse/icon/afp.com",
+   "validityType": "indefinite"
   },
   {
    "id": "openhpi-certificats",
@@ -520,7 +541,8 @@
    "officialUrl": "https://open.hpi.de/pages/certificates_and_guidelines",
    "verified": true,
    "discoveredAt": "2026-12-27T09:25:00Z",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=hpi.de&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=hpi.de&sz=128",
+   "validityType": "indefinite"
   },
   {
    "id": "freecodecamp-foundational-csharp",
@@ -543,7 +565,8 @@
    "officialUrl": "https://www.freecodecamp.org/news/free-microsoft-c-sharp-certification/",
    "verified": true,
    "discoveredAt": "2026-12-27T09:25:00Z",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=freecodecamp.org&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=freecodecamp.org&sz=128",
+   "validityType": "indefinite"
   },
   {
    "id": "cais-intro-ai-safety",
@@ -566,7 +589,8 @@
    "officialUrl": "https://safe.ai/work/intro-to-ai-safety",
    "verified": false,
    "discoveredAt": "2026-12-27T09:25:00Z",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=safe.ai&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=safe.ai&sz=128",
+   "validityType": "indefinite"
   },
   {
    "id": "ki-campus-microdegree-ml",
@@ -590,7 +614,8 @@
    "officialUrl": "https://ki-campus.org/en/ai-certificates",
    "verified": false,
    "discoveredAt": "2026-12-27T09:25:00Z",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=ki-campus.org&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=ki-campus.org&sz=128",
+   "validityType": "indefinite"
   },
   {
    "id": "iias-ai-governance-risk",
@@ -613,7 +638,8 @@
    "officialUrl": "https://iiasec.org/training/ai-governance",
    "verified": true,
    "discoveredAt": "2026-12-27T09:31:00Z",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=iiasec.org&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=iiasec.org&sz=128",
+   "validityType": "indefinite"
   },
   {
    "category": "Recherche",
@@ -636,7 +662,8 @@
    "validity": "Gratuit, sans date limite publiée",
    "validityEn": "Free, no published deadline",
    "verified": true,
-   "logoUrl": "https://www.google.com/s2/favicons?domain=elsevier.com&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=elsevier.com&sz=128",
+   "validityType": "indefinite"
   },
   {
    "category": "Humanitaire",
@@ -662,7 +689,8 @@
    "validity": "Gratuit, sans date limite publiée",
    "validityEn": "Free, no published deadline",
    "verified": true,
-   "logoUrl": "https://www.fao.org/media/images/corporatelibraries/logos/fao-logo-en.svg"
+   "logoUrl": "https://www.fao.org/media/images/corporatelibraries/logos/fao-logo-en.svg",
+   "validityType": "indefinite"
   },
   {
    "category": "Santé",
@@ -687,7 +715,8 @@
    "validity": "Gratuit, sans date limite publiée",
    "validityEn": "Free, no published deadline",
    "verified": true,
-   "logoUrl": "https://www.fao.org/media/images/corporatelibraries/logos/fao-logo-en.svg"
+   "logoUrl": "https://www.fao.org/media/images/corporatelibraries/logos/fao-logo-en.svg",
+   "validityType": "indefinite"
   },
   {
    "category": "Éducation",
@@ -712,7 +741,8 @@
    "validity": "Gratuit, sans date limite publiée",
    "validityEn": "Free, no published deadline",
    "verified": true,
-   "logoUrl": "https://static.openlearning.unesco.org/static/unesco_2026/images/UNESCO_logo_hor_blue.5f198586278e.png"
+   "logoUrl": "https://static.openlearning.unesco.org/static/unesco_2026/images/UNESCO_logo_hor_blue.5f198586278e.png",
+   "validityType": "indefinite"
   },
   {
    "category": "Recherche",
@@ -735,7 +765,8 @@
    "validity": "Gratuit via MTN Skills Academy, sans date limite publiée",
    "validityEn": "Free via MTN Skills Academy, no published deadline",
    "verified": true,
-   "logoUrl": "https://www.google.com/s2/favicons?domain=london.ac.uk&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=london.ac.uk&sz=128",
+   "validityType": "indefinite"
   },
   {
    "category": "Data",
@@ -758,7 +789,8 @@
    "validity": "Gratuit via MTN Skills Academy, sans date limite publiée",
    "validityEn": "Free via MTN Skills Academy, no published deadline",
    "verified": true,
-   "logoUrl": "https://www.google.com/s2/favicons?domain=jhu.edu&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=jhu.edu&sz=128",
+   "validityType": "indefinite"
   },
   {
    "category": "Éducation",
@@ -781,7 +813,8 @@
    "validity": "100 % gratuit, attestation à confirmer",
    "validityEn": "100% free, certificate to confirm",
    "verified": false,
-   "logoUrl": "https://www.google.com/s2/favicons?domain=gggi.org&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=gggi.org&sz=128",
+   "validityType": "indefinite"
   },
   {
    "category": "Éducation",
@@ -804,7 +837,8 @@
    "validity": "100 % gratuit, attestation à confirmer",
    "validityEn": "100% free, certificate to confirm",
    "verified": false,
-   "logoUrl": "https://www.google.com/s2/favicons?domain=gggi.org&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=gggi.org&sz=128",
+   "validityType": "indefinite"
   },
   {
    "category": "Business",
@@ -827,7 +861,8 @@
    "validity": "100 % gratuit, attestation à confirmer",
    "validityEn": "100% free, certificate to confirm",
    "verified": false,
-   "logoUrl": "https://www.google.com/s2/favicons?domain=gggi.org&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=gggi.org&sz=128",
+   "validityType": "indefinite"
   },
   {
    "category": "Éducation",
@@ -850,7 +885,8 @@
    "validity": "100 % gratuit, attestation à confirmer",
    "validityEn": "100% free, certificate to confirm",
    "verified": false,
-   "logoUrl": "https://www.google.com/s2/favicons?domain=gggi.org&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=gggi.org&sz=128",
+   "validityType": "indefinite"
   },
   {
    "id": "google-analytics-skillshop",
@@ -874,7 +910,8 @@
    "verified": true,
    "issuer": "Google (Skillshop)",
    "discoveredAt": "2026-12-27T10:09:45Z",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=google.com&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=google.com&sz=128",
+   "validityType": "period"
   },
   {
    "id": "google-ads-skillshop",
@@ -898,7 +935,8 @@
    "verified": true,
    "issuer": "Google (Skillshop)",
    "discoveredAt": "2026-12-27T10:09:45Z",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=google.com&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=google.com&sz=128",
+   "validityType": "period"
   },
   {
    "id": "hubspot-inbound-marketing",
@@ -922,7 +960,8 @@
    "verified": true,
    "issuer": "HubSpot Academy",
    "discoveredAt": "2026-12-27T10:09:45Z",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=hubspot.com&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=hubspot.com&sz=128",
+   "validityType": "period"
   },
   {
    "id": "unicef-agora",
@@ -947,7 +986,8 @@
    "officialUrl": "https://agora.unicef.org",
    "verified": true,
    "discoveredAt": "2026-12-27T10:10:26Z",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=unicef.org&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=unicef.org&sz=128",
+   "validityType": "indefinite"
   },
   {
    "id": "kaya-humanitarian",
@@ -973,7 +1013,8 @@
    "officialUrl": "https://kayaconnect.org",
    "verified": true,
    "discoveredAt": "2026-12-27T10:10:26Z",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=kayaconnect.org&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=kayaconnect.org&sz=128",
+   "validityType": "indefinite"
   },
   {
    "id": "ifrc-learning",
@@ -999,7 +1040,8 @@
    "officialUrl": "https://www.ifrc.org/learn-us",
    "verified": true,
    "discoveredAt": "2026-12-27T10:10:26Z",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=ifrc.org&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=ifrc.org&sz=128",
+   "validityType": "indefinite"
   },
   {
    "id": "logistics-cluster-elearning",
@@ -1025,7 +1067,8 @@
    "officialUrl": "https://logcluster.org",
    "verified": true,
    "discoveredAt": "2026-12-27T10:11:00Z",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=logcluster.org&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=logcluster.org&sz=128",
+   "validityType": "indefinite"
   },
   {
    "id": "inee-education-urgence",
@@ -1049,7 +1092,8 @@
    "officialUrl": "https://inee.org/learning",
    "verified": true,
    "discoveredAt": "2026-12-27T10:11:00Z",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=inee.org&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=inee.org&sz=128",
+   "validityType": "indefinite"
   },
   {
    "id": "saylor-academy-cours",
@@ -1072,7 +1116,8 @@
    "officialUrl": "https://www.saylor.org/",
    "verified": true,
    "discoveredAt": "2026-12-27T12:15:11Z",
-   "logoUrl": "https://icon.horse/icon/saylor.org"
+   "logoUrl": "https://icon.horse/icon/saylor.org",
+   "validityType": "indefinite"
   },
   {
    "id": "anthropic-ai-fluency",
@@ -1095,7 +1140,8 @@
    "officialUrl": "https://academy.claude.com/courses/ai-fluency-framework-foundations",
    "verified": true,
    "discoveredAt": "2026-12-27T12:25:44Z",
-   "logoUrl": "https://icon.horse/icon/anthropic.com"
+   "logoUrl": "https://icon.horse/icon/anthropic.com",
+   "validityType": "indefinite"
   },
   {
    "id": "huggingface-agents-course",
@@ -1118,7 +1164,8 @@
    "officialUrl": "https://huggingface.co/learn/agents-course",
    "verified": true,
    "discoveredAt": "2026-12-27T12:25:44Z",
-   "logoUrl": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg?v=2"
+   "logoUrl": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg?v=2",
+   "validityType": "indefinite"
   },
   {
    "id": "helsinki-full-stack-open",
@@ -1141,7 +1188,8 @@
    "officialUrl": "https://fullstackopen.com/en/part0/general_info/",
    "verified": true,
    "discoveredAt": "2026-12-27T12:25:44Z",
-   "logoUrl": "https://icon.horse/icon/fullstackopen.com"
+   "logoUrl": "https://icon.horse/icon/fullstackopen.com",
+   "validityType": "indefinite"
   },
   {
    "id": "oracle-oci-architect-associate",
@@ -1162,7 +1210,8 @@
    "officialUrl": "https://education.oracle.com/oracle-cloud-infrastructure-architect-associate/pexam_1Z0-1072-26",
    "verified": true,
    "discoveredAt": "2026-12-27T09:13:22Z",
-   "logoUrl": "https://icon.horse/icon/oracle.com"
+   "logoUrl": "https://icon.horse/icon/oracle.com",
+   "validityType": "period"
   },
   {
    "id": "freecodecamp-python-fundamentals",
@@ -1183,7 +1232,8 @@
    "officialUrl": "https://forum.freecodecamp.org/t/were-making-major-updates-to-freecodecamps-programming-curriculum-and-im-telling-the-forum-first/824347",
    "verified": true,
    "discoveredAt": "2026-12-27T09:13:22Z",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=freecodecamp.org&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=freecodecamp.org&sz=128",
+   "validityType": "indefinite"
   },
   {
    "id": "ibm-skillsbuild-ai-literacy",
@@ -1217,7 +1267,8 @@
    "officialUrl": "https://www.skillsbuild.org/digital-credentials",
    "verified": true,
    "discoveredAt": "2026-12-27T09:13:22Z",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=ibm.com&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=ibm.com&sz=128",
+   "validityType": "indefinite"
   },
   {
    "id": "ibm-skillsbuild-cybersecurity-fundamentals",
@@ -1251,7 +1302,8 @@
    "officialUrl": "https://www.skillsbuild.org/digital-credentials",
    "verified": true,
    "discoveredAt": "2026-12-27T09:13:22Z",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=ibm.com&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=ibm.com&sz=128",
+   "validityType": "indefinite"
   },
   {
    "id": "disasterready-project-management-essentials",
@@ -1277,7 +1329,8 @@
    "officialUrl": "https://www.disasterready.org/free-certificate-project-management",
    "verified": true,
    "discoveredAt": "2026-12-27T09:13:22Z",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=disasterready.org&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=disasterready.org&sz=128",
+   "validityType": "indefinite"
   },
   {
    "id": "unicef-humanitarian-programme-cycle",
@@ -1302,7 +1355,8 @@
    "officialUrl": "https://agora.unicef.org/course/info.php?id=46589",
    "verified": true,
    "discoveredAt": "2026-12-27T09:13:22Z",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=unicef.org&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=unicef.org&sz=128",
+   "validityType": "indefinite"
   },
   {
    "id": "hp-life-starting-small-business",
@@ -1332,7 +1386,8 @@
    "officialUrl": "https://www.life-global.org/course/17-starting-a-small-business",
    "verified": true,
    "discoveredAt": "2026-12-27T09:13:22Z",
-   "logoUrl": "https://icon.horse/icon/hp.com"
+   "logoUrl": "https://icon.horse/icon/hp.com",
+   "validityType": "indefinite"
   },
   {
    "id": "hubspot-social-media-marketing-ii",
@@ -1353,7 +1408,8 @@
    "officialUrl": "https://academy.hubspot.com/courses/social_media_ii",
    "verified": true,
    "discoveredAt": "2026-12-27T12:06:40Z",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=hubspot.com&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=hubspot.com&sz=128",
+   "validityType": "indefinite"
   },
   {
    "id": "freecodecamp-responsive-web-design",
@@ -1376,7 +1432,8 @@
    "officialUrl": "https://www.freecodecamp.org/news/freecodecamps-new-responsive-web-design-certification-is-now-live/",
    "verified": true,
    "discoveredAt": "2026-12-27T12:06:40Z",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=freecodecamp.org&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=freecodecamp.org&sz=128",
+   "validityType": "indefinite"
   },
   {
    "id": "microsoft-applied-skills-agents-autonomous",
@@ -1399,7 +1456,8 @@
    "officialUrl": "https://learn.microsoft.com/en-us/credentials/applied-skills/enhance-agents-with-autonomous-capabilities",
    "verified": false,
    "discoveredAt": "2026-12-27T12:06:40Z",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=microsoft.com&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=microsoft.com&sz=128",
+   "validityType": "indefinite"
   },
   {
    "id": "unu-eau-science-comportementale-1",
@@ -1424,7 +1482,8 @@
    "deadline": null,
    "verified": true,
    "discoveredAt": "2026-12-27T16:54:56Z",
-   "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/United_Nations_University_logo.svg"
+   "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/United_Nations_University_logo.svg",
+   "validityType": "indefinite"
   },
   {
    "id": "unu-eau-science-comportementale-2",
@@ -1449,7 +1508,8 @@
    "deadline": null,
    "verified": true,
    "discoveredAt": "2026-12-27T16:54:56Z",
-   "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/United_Nations_University_logo.svg"
+   "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/United_Nations_University_logo.svg",
+   "validityType": "indefinite"
   },
   {
    "id": "unu-eau-science-comportementale-3",
@@ -1474,7 +1534,8 @@
    "deadline": null,
    "verified": true,
    "discoveredAt": "2026-12-27T16:54:56Z",
-   "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/United_Nations_University_logo.svg"
+   "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/United_Nations_University_logo.svg",
+   "validityType": "indefinite"
   },
   {
    "id": "openai-academy-parcours",
@@ -1497,7 +1558,8 @@
    "validityEn": "Free with no published deadline",
    "deadline": null,
    "verified": true,
-   "discoveredAt": "2026-12-27T17:10:55Z"
+   "discoveredAt": "2026-12-27T17:10:55Z",
+   "validityType": "indefinite"
   },
   {
    "id": "acs-author-lab",
@@ -1520,7 +1582,8 @@
    "validityEn": "Free with no published deadline",
    "deadline": null,
    "verified": true,
-   "discoveredAt": "2026-12-27T17:10:55Z"
+   "discoveredAt": "2026-12-27T17:10:55Z",
+   "validityType": "indefinite"
   },
   {
    "id": "web-of-science-academy",
@@ -1543,7 +1606,8 @@
    "validityEn": "Free with no published deadline",
    "deadline": null,
    "verified": true,
-   "discoveredAt": "2026-12-27T17:10:55Z"
+   "discoveredAt": "2026-12-27T17:10:55Z",
+   "validityType": "indefinite"
   },
   {
    "id": "global-health-training-centre",
@@ -1569,7 +1633,8 @@
    "validityEn": "Free with no published deadline",
    "deadline": null,
    "verified": true,
-   "discoveredAt": "2026-12-27T17:10:55Z"
+   "discoveredAt": "2026-12-27T17:10:55Z",
+   "validityType": "indefinite"
   },
   {
    "id": "nature-masterclasses-gratuits",
@@ -1592,7 +1657,8 @@
    "validityEn": "Free with no published deadline",
    "deadline": null,
    "verified": true,
-   "discoveredAt": "2026-12-27T17:10:55Z"
+   "discoveredAt": "2026-12-27T17:10:55Z",
+   "validityType": "indefinite"
   },
   {
    "id": "harvard-cs50-cybersecurity",
@@ -1615,7 +1681,8 @@
    "officialUrl": "https://cs50.harvard.edu/cybersecurity/",
    "logoUrl": "https://icon.horse/icon/harvard.edu",
    "verified": true,
-   "discoveredAt": "2026-12-27T17:10:55Z"
+   "discoveredAt": "2026-12-27T17:10:55Z",
+   "validityType": "indefinite"
   },
   {
    "id": "open-mooc-anglais-professionnel",
@@ -1638,7 +1705,8 @@
    "officialUrl": "https://www.openenglishprograms.org/MOOC",
    "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Seal_of_the_United_States_Department_of_State.svg",
    "verified": true,
-   "discoveredAt": "2026-12-27T18:51:06Z"
+   "discoveredAt": "2026-12-27T18:51:06Z",
+   "validityType": "indefinite"
   },
   {
    "id": "linkedin-marketing-academy-certifications",
@@ -1661,7 +1729,8 @@
    "officialUrl": "https://training.marketing.linkedin.com/page/certifications",
    "verified": true,
    "discoveredAt": "2026-12-27T20:16:38Z",
-   "logoUrl": "https://icon.horse/icon/linkedin.com"
+   "logoUrl": "https://icon.horse/icon/linkedin.com",
+   "validityType": "period"
   },
   {
    "id": "oxford-unesco-ai-gouvernement",
@@ -1687,7 +1756,8 @@
    "officialUrl": "https://secure.sbs.ox.ac.uk/corporate/landingPage.do?method=load&corporateGroupId=2938477",
    "verified": true,
    "discoveredAt": "2026-12-27T20:16:38Z",
-   "logoUrl": "https://icon.horse/icon/ox.ac.uk"
+   "logoUrl": "https://icon.horse/icon/ox.ac.uk",
+   "validityType": "indefinite"
   },
   {
    "id": "rfld-academie-francophone",
@@ -1712,7 +1782,8 @@
    "officialUrl": "https://rflgd.org/hub-francophone/",
    "verified": true,
    "discoveredAt": "2026-12-27T20:16:38Z",
-   "logoUrl": "https://icon.horse/icon/rflgd.org"
+   "logoUrl": "https://icon.horse/icon/rflgd.org",
+   "validityType": "indefinite"
   },
   {
    "id": "hp-life-data-science-analytics",
@@ -1735,7 +1806,8 @@
    "officialUrl": "https://www.life-global.org/course/344-data-science-and-analytics",
    "verified": true,
    "discoveredAt": "2026-12-27T20:16:38Z",
-   "logoUrl": "https://icon.horse/icon/hp.com"
+   "logoUrl": "https://icon.horse/icon/hp.com",
+   "validityType": "indefinite"
   },
   {
    "id": "sap-joule-studio-developer",
@@ -1758,7 +1830,8 @@
    "officialUrl": "https://learning.sap.com/joule-studio-certification",
    "verified": true,
    "discoveredAt": "2026-12-27T20:16:38Z",
-   "logoUrl": "https://icon.horse/icon/sap.com"
+   "logoUrl": "https://icon.horse/icon/sap.com",
+   "validityType": "indefinite"
   },
   {
    "id": "kmooc-kyunghee-easy-ai-vibe-coding",
@@ -1781,7 +1854,8 @@
    "officialUrl": "https://www.kmooc.kr",
    "logoUrl": "https://icon.horse/icon/kmooc.kr",
    "verified": true,
-   "discoveredAt": "2026-12-27T20:39:22Z"
+   "discoveredAt": "2026-12-27T20:39:22Z",
+   "validityType": "indefinite"
   },
   {
    "id": "oracle-agentic-ai-foundations",
@@ -1804,7 +1878,8 @@
    "officialUrl": "https://education.oracle.com/agentic-ai-foundations-associate/pexam_1Z0-1157-26",
    "verified": true,
    "discoveredAt": "2026-12-28T05:37:40Z",
-   "logoUrl": "https://icon.horse/icon/oracle.com"
+   "logoUrl": "https://icon.horse/icon/oracle.com",
+   "validityType": "indefinite"
   },
   {
    "id": "openai-ai-foundations-badge",
@@ -1827,7 +1902,8 @@
    "officialUrl": "https://help.openai.com/en/articles/20001270-openai-academy-courses",
    "verified": false,
    "discoveredAt": "2026-12-28T05:37:40Z",
-   "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/OpenAI_Logo.svg"
+   "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/OpenAI_Logo.svg",
+   "validityType": "indefinite"
   },
   {
    "id": "microsoft-applied-skills-streamline-workflows",
@@ -1850,7 +1926,8 @@
    "officialUrl": "https://learn.microsoft.com/en-us/credentials/applied-skills/streamline-business-workflows-with-ai-chat",
    "verified": true,
    "discoveredAt": "2026-12-28T05:37:40Z",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=microsoft.com&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=microsoft.com&sz=128",
+   "validityType": "indefinite"
   },
   {
    "id": "simplilearn-generative-ai-fundamentals",
@@ -1873,7 +1950,8 @@
    "officialUrl": "https://www.simplilearn.com/introduction-to-generative-ai-fundamentals-skillup",
    "verified": true,
    "discoveredAt": "2026-12-28T05:37:40Z",
-   "logoUrl": "https://icon.horse/icon/simplilearn.com"
+   "logoUrl": "https://icon.horse/icon/simplilearn.com",
+   "validityType": "indefinite"
   },
   {
    "id": "google-gemini-certified-university-student",
@@ -1896,7 +1974,8 @@
    "officialUrl": "https://support.google.com/googleforeducation/answer/16561655",
    "verified": true,
    "discoveredAt": "2026-12-28T05:37:40Z",
-   "logoUrl": "https://www.google.com/s2/favicons?domain=google.com&sz=128"
+   "logoUrl": "https://www.google.com/s2/favicons?domain=google.com&sz=128",
+   "validityType": "period"
   },
   {
    "id": "geeksforgeeks-mongodb-developers-toolkit",
@@ -1919,7 +1998,8 @@
    "officialUrl": "https://www.geeksforgeeks.org/courses/mongodb-developers-toolkit-crud-mastery",
    "verified": true,
    "discoveredAt": "2026-12-28T05:37:40Z",
-   "logoUrl": "https://icon.horse/icon/geeksforgeeks.org"
+   "logoUrl": "https://icon.horse/icon/geeksforgeeks.org",
+   "validityType": "indefinite"
   },
   {
    "category": "IA",
@@ -1942,7 +2022,8 @@
    "descriptionEn": "Free Waseda University courses on gacco, in Japanese, open to everyone. Free electronic certificate at 60% or more. Announced deadline: March 3, 2027.",
    "durationEn": "5 weeks, about 2 to 3 hours per week",
    "validityEn": "Enrolment open, course accessible until March 30, 2027",
-   "logoUrl": "https://www.tohoku.ac.jp/assets/img/svgs/logo.svg"
+   "logoUrl": "https://www.tohoku.ac.jp/assets/img/svgs/logo.svg",
+   "validityType": "indefinite"
   },
   {
    "id": "unodc-spark",
@@ -1967,11 +2048,11 @@
    "officialUrl": "https://elearningunodc.org/",
    "verified": true,
    "discoveredAt": "2026-12-28T09:09:00Z",
-   "logoUrl": "https://icon.horse/icon/unodc.org"
+   "logoUrl": "https://icon.horse/icon/unodc.org",
+   "validityType": "indefinite"
   },
   {
    "category": "Aviation",
-   "deadline": "2027-03-30T14:59:00Z",
    "description": "Formation et examen en ligne gratuits, en français. Certificat valable 5 ans dans les pays EASA.",
    "discoveredAt": "2026-12-28T09:17:00Z",
    "duration": "Environ 1 à 2 heures",
@@ -1984,13 +2065,14 @@
    "location": "Luxembourg, en ligne",
    "officialUrl": "https://dac.gouvernement.lu/en/drones/train-where-how.html",
    "title": "Certificat drone A1/A3 gratuit — Luxembourg / EUROCONTROL",
-   "validity": "Inscription ouverte, cours accessible jusqu’au 30 mars 2027",
+   "validity": "Gratuit, certificat valable 5 ans",
    "verified": true,
    "titleEn": "Free A1/A3 drone certificate — Luxembourg / EUROCONTROL",
    "descriptionEn": "Free online training and exam. Certificate valid 5 years in EASA countries.",
    "durationEn": "5 weeks, about 2 to 3 hours per week",
    "validityEn": "Enrolment open, course accessible until March 30, 2027",
-   "logoUrl": "https://icon.horse/icon/gouvernement.lu"
+   "logoUrl": "https://icon.horse/icon/gouvernement.lu",
+   "validityType": "period"
   }
  ],
  "updatedAt": "2026-12-28T05:56:20Z"
