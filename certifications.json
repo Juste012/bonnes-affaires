@@ -1970,18 +1970,18 @@
    "logoUrl": "https://icon.horse/icon/unodc.org"
   },
   {
-   "category": "IA",
+   "category": "Aviation",
    "deadline": "2027-03-30T14:59:00Z",
    "description": "Formation et examen en ligne gratuits, en français. Certificat valable 5 ans dans les pays EASA.",
    "discoveredAt": "2026-12-28T09:17:00Z",
-   "duration": "5 semaines, environ 2 à 3 h par semaine",
+   "duration": "Environ 1 à 2 heures",
    "durationHours": 12,
    "id": "luxembourg-drone-a1-a3",
    "issuer": "Direction de l’aviation civile du Luxembourg",
    "languages": [
     "Japonais"
    ],
-   "location": "Sendai, Japon",
+   "location": "Luxembourg, en ligne",
    "officialUrl": "https://dac.gouvernement.lu/en/drones/train-where-how.html",
    "title": "Certificat drone A1/A3 gratuit — Luxembourg / EUROCONTROL",
    "validity": "Inscription ouverte, cours accessible jusqu’au 30 mars 2027",
