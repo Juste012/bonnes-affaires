@@ -6,53 +6,122 @@
 <title>Les bonnes affaires gratuites</title>
 <meta name="description" content="Offres gratuites vérifiées : abonnements IA, API gratuites, serveurs, domaines, licences et jeux gratuits, classées par niveau S/A/B/C.">
 <style>
-:root{color-scheme:light dark;--bg:#f7f2e7;--card:#fffdf7;--ink:#191713;--muted:#6f6a5e;--accent:#e86a17;--line:#e5dcc8;--ok:#177245;--warn:#b3261e}
-@media (prefers-color-scheme:dark){:root{--bg:#171512;--card:#221f1a;--ink:#f2ecdf;--muted:#b3ab99;--accent:#f07d2a;--line:#3a352c;--ok:#4cc38a;--warn:#ff8a80}}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
-header{background:#191713;color:#f7f2e7;padding:28px 18px 20px}header h1{margin:0 0 6px;font-size:clamp(22px,5vw,34px);line-height:1.15}header p{margin:0;color:#cfc7b4;max-width:720px}
-main{max-width:1100px;margin:0 auto;padding:16px 14px 48px}
-.controls{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
-input,select{padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:15px}
-input[type=search]{flex:1 1 220px}
-.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px;-webkit-overflow-scrolling:touch}
-.tabs button{white-space:nowrap;padding:9px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:14px}
+/* Direction : catalogue utilitaire calme. Identité crème/noir/orange conservée,
+   un seul accent, hiérarchie typographique, aucun effet décoratif. */
+:root{color-scheme:light dark;
+--bg:#faf7f0;--card:#fffefa;--ink:#1d1a16;--muted:#665f53;--accent:#c24e0a;--accent-hover:#a84308;
+--line:#e3dac9;--line-strong:#cfc3aa;--ok:#146c43;--warn:#b3261e;--chip:#f3ecdd;
+--radius:12px;--radius-sm:8px;--shadow:0 1px 2px rgba(29,26,22,.05);
+--ease:cubic-bezier(.22,1,.36,1)}
+@media (prefers-color-scheme:dark){:root{--bg:#161411;--card:#201d19;--ink:#f3ede0;--muted:#b8ae9c;
+--accent:#e8762b;--accent-hover:#f0843a;--line:#373128;--line-strong:#4a4236;--ok:#57c98d;--warn:#ff9d94;--chip:#2a2620;--shadow:0 1px 2px rgba(0,0,0,.25)}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;
+background:var(--bg);color:var(--ink);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+::selection{background:var(--accent);color:#fff}
+main{max-width:1120px;margin:0 auto;padding:20px 16px 56px}
+.site-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding:14px 0 18px;border-bottom:1px solid var(--line)}
+.site-head h1{margin:0;font-size:clamp(24px,4.5vw,34px);line-height:1.12;letter-spacing:-.025em;font-weight:750}
+.site-head p{margin:6px 0 0;color:var(--muted);font-size:15px;max-width:56ch}
+#lang-toggle{flex:none;min-height:40px;padding:8px 14px;font:inherit;font-size:14px;font-weight:650;color:var(--ink);
+background:var(--card);border:1px solid var(--line);border-radius:var(--radius-sm);cursor:pointer;
+transition:border-color 160ms var(--ease),background-color 160ms var(--ease)}
+#lang-toggle:hover{border-color:var(--line-strong);background:var(--chip)}
+#sections{display:flex;gap:4px;margin:18px 0 4px;padding:4px;background:var(--chip);border:1px solid var(--line);border-radius:10px;width:fit-content;max-width:100%}
+#sections button{white-space:nowrap;min-height:42px;padding:9px 18px;border:1px solid transparent;border-radius:7px;
+background:transparent;color:var(--muted);cursor:pointer;font:inherit;font-size:15px;font-weight:650;
+transition:background-color 160ms var(--ease),color 160ms var(--ease)}
+#sections button:hover{color:var(--ink)}
+#sections button.active{background:var(--card);color:var(--ink);border-color:var(--line);box-shadow:var(--shadow)}
+.controls{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 6px}
+input,select{min-height:44px;padding:10px 12px;border:1px solid var(--line);border-radius:var(--radius-sm);
+background:var(--card);color:var(--ink);font:inherit;font-size:15px}
+input[type=search]{flex:1 1 240px;min-width:0}
+input::placeholder{color:var(--muted)}
+input:hover,select:hover{border-color:var(--line-strong)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.controls .badge{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:9px 12px;background:var(--card);cursor:pointer;font-size:14px}
+.controls .badge input{width:17px;height:17px;min-height:0;margin:0;accent-color:var(--accent);cursor:pointer}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:10px 2px 14px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{white-space:nowrap;min-height:40px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);
+background:transparent;color:var(--muted);cursor:pointer;font:inherit;font-size:14px;font-weight:600;
+transition:border-color 160ms var(--ease),color 160ms var(--ease),background-color 160ms var(--ease)}
+.tabs button:hover{color:var(--ink);border-color:var(--line-strong)}
 .tabs button.active{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,324px),1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;
+display:flex;flex-direction:column;gap:9px;box-shadow:var(--shadow);
+transition:border-color 160ms var(--ease),transform 160ms var(--ease)}
+.card:hover{border-color:var(--line-strong);transform:translateY(-1px)}
 .card.claimed{opacity:.55;filter:grayscale(1)}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:8px}
-.top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.tier{font-weight:800;border-radius:8px;padding:2px 9px;color:#fff}.tier-S{background:var(--accent)}.tier-A{background:var(--ok)}.tier-B{background:#8a6d1d}.tier-C{background:#777}
-.issuer-logo{width:76px;height:46px;border-radius:10px;background:#fff;border:1px solid var(--line);padding:5px;object-fit:contain;flex:none}
-.cat{color:var(--muted);font-size:13px}.badge{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:2px 8px}
-.badge.unverified{color:var(--warn);border-color:var(--warn)}.badge.verified{color:var(--ok);border-color:var(--ok)}
-h2{margin:0;font-size:18px}h3{margin:0;font-size:15px;font-weight:600;color:var(--ink)}
-.cond{font-size:14px;color:var(--ink);line-height:1.45}
-.meta{font-size:13px;color:var(--muted);line-height:1.7}
+.card.claimed:hover{transform:none}
+.top{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.tier{font-weight:750;font-size:13px;line-height:1;border-radius:6px;padding:5px 8px;color:#fff;letter-spacing:.01em}
+.tier-S{background:var(--accent)}.tier-A{background:var(--ok)}.tier-B{background:#7c6414}.tier-C{background:#6d675d}
+.issuer-logo{width:74px;height:44px;border-radius:var(--radius-sm);background:#fff;border:1px solid var(--line);padding:5px;object-fit:contain;flex:none}
+.cat{color:var(--muted);font-size:13px;font-weight:600}
+.badge{font-size:12.5px;font-weight:600;border:1px solid var(--line);border-radius:999px;padding:3px 9px;color:var(--muted)}
+.badge.unverified{color:var(--warn);border-color:var(--warn)}
+.badge.verified{color:var(--ok);border-color:var(--ok)}
+h2{margin:2px 0 0;font-size:19px;line-height:1.25;letter-spacing:-.015em;font-weight:720}
+h3{margin:0;font-size:15px;line-height:1.4;font-weight:600;color:var(--ink)}
+.cond{margin:0;font-size:14.5px;color:var(--ink);line-height:1.55}
+.meta{font-size:13.5px;color:var(--muted);line-height:1.75}
+.meta strong{color:var(--ink)}
 .countdown{font-weight:700;color:var(--accent)}
-.actions{margin-top:auto;display:flex;gap:8px;flex-wrap:wrap}
-.claim{background:var(--accent);color:#fff;text-decoration:none;padding:10px 16px;border-radius:10px;font-weight:700}
-.ghost{background:none;border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer}
-.ghost.on{background:var(--ink);color:var(--bg)}
-.empty{color:var(--muted);padding:32px 0;text-align:center}
-footer{color:var(--muted);font-size:13px;max-width:1100px;margin:0 auto;padding:0 14px 32px;line-height:1.6}
-footer a{color:var(--accent)}
-.creator{border-top:1px solid var(--line);padding-top:14px;font-size:14px;color:var(--ink)}
-.creator .social{display:inline-flex;vertical-align:-4px;margin:0 6px;color:var(--ink)}
+.actions{margin-top:auto;padding-top:8px;display:flex;gap:8px;flex-wrap:wrap}
+.claim{display:inline-flex;align-items:center;min-height:44px;background:var(--accent);color:#fff;text-decoration:none;
+padding:10px 16px;border-radius:var(--radius-sm);font-weight:700;font-size:14.5px;
+transition:background-color 160ms var(--ease)}
+.claim:hover{background:var(--accent-hover)}
+.claim:active{transform:translateY(1px)}
+.ghost{min-height:44px;background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:var(--radius-sm);
+padding:10px 12px;cursor:pointer;font:inherit;font-size:14px;font-weight:600;
+transition:border-color 160ms var(--ease),background-color 160ms var(--ease),color 160ms var(--ease)}
+.ghost:hover{border-color:var(--line-strong);background:var(--chip)}
+.ghost:active{transform:translateY(1px)}
+.ghost.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.empty{color:var(--muted);padding:40px 16px;text-align:center;border:1px dashed var(--line-strong);border-radius:var(--radius)}
+footer{color:var(--muted);font-size:13.5px;max-width:1120px;margin:0 auto;padding:0 16px 36px;line-height:1.65}
+footer a{color:var(--accent);text-underline-offset:3px}
+.creator{border-top:1px solid var(--line);padding-top:16px;font-size:14px;color:var(--ink)}
+.creator .social{display:inline-flex;vertical-align:-5px;margin:0 8px 0 0;color:var(--ink);transition:color 160ms var(--ease)}
 .creator .social:hover{color:var(--accent)}
-.creator .social svg{width:20px;height:20px;fill:currentColor;display:block}
-#cookie-banner{position:fixed;left:12px;right:12px;bottom:12px;max-width:640px;margin:0 auto;background:#191713;color:#f7f2e7;border-radius:16px;padding:16px;box-shadow:0 8px 32px rgba(0,0,0,.35);z-index:50}
-#cookie-banner p{margin:0 0 12px;font-size:14px;line-height:1.5}
+.creator .social svg{width:21px;height:21px;fill:currentColor;display:block}
+#cookie-banner{position:fixed;left:12px;right:12px;bottom:12px;max-width:620px;margin:0 auto;background:#1d1a16;color:#faf7f0;
+border:1px solid #373128;border-radius:var(--radius);padding:18px;box-shadow:0 12px 36px rgba(0,0,0,.32);z-index:50}
+#cookie-banner p{margin:0 0 12px;font-size:14.5px;line-height:1.55}
 #cookie-banner .row{display:flex;gap:8px;flex-wrap:wrap}
-#cookie-banner button{padding:10px 16px;border-radius:10px;border:1px solid #f7f2e7;background:none;color:#f7f2e7;cursor:pointer;font-weight:600}
+#cookie-banner button{min-height:44px;padding:10px 16px;border-radius:var(--radius-sm);border:1px solid #faf7f0;background:none;color:#faf7f0;cursor:pointer;font:inherit;font-weight:650}
 #cookie-banner button.accept{background:var(--accent);border-color:var(--accent);color:#fff}
-dialog{border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);max-width:680px;width:calc(100% - 28px);max-height:85vh;overflow:auto;padding:22px}
-dialog h2{margin-bottom:10px}dialog h3{margin:16px 0 6px}dialog p,dialog li{font-size:14px;line-height:1.55;color:var(--ink)}
-dialog .close{margin-top:16px;background:var(--ink);color:#f7f2e7;border:none;padding:10px 18px;border-radius:10px;cursor:pointer;font-weight:700}
+dialog{border:1px solid var(--line);border-radius:var(--radius);background:var(--card);color:var(--ink);
+max-width:680px;width:calc(100% - 28px);max-height:85dvh;overflow:auto;padding:24px;box-shadow:0 16px 48px rgba(0,0,0,.28)}
+dialog::backdrop{background:rgba(20,17,13,.55)}
+dialog h2{margin-bottom:10px}dialog h3{margin:18px 0 6px}
+dialog p,dialog li{font-size:14.5px;line-height:1.6;color:var(--ink)}
+dialog a{color:var(--accent)}
+dialog .close{margin-top:18px;min-height:44px;background:var(--ink);color:var(--bg);border:none;padding:10px 18px;border-radius:var(--radius-sm);cursor:pointer;font:inherit;font-weight:700}
+@media (max-width:640px){
+ main{padding:14px 12px 44px}
+ .site-head{padding-top:8px}
+ #sections{width:100%}#sections button{flex:1;padding-inline:10px}
+ .controls select{flex:1 1 calc(50% - 4px);min-width:0}
+ .card{padding:16px}
+ .actions .claim{flex:1 1 100%;justify-content:center}
+ .actions .ghost{flex:1}
+ footer{padding-inline:12px}
+}
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after{transition:none!important;animation:none!important}
+ .card:hover,.claim:active,.ghost:active{transform:none}
+}
 </style>
 </head>
 <body>
 <main>
-<div style="display:flex;justify-content:flex-end;padding-top:10px"><button id="lang-toggle" class="ghost" aria-label="Changer de langue / Switch language">🌐 FR</button></div>
+<div class="site-head"><div><h1 id="site-title">Les bonnes affaires gratuites</h1><p id="site-intro">Offres et certificats gratuits, vérifiés à la source avant publication.</p></div><button id="lang-toggle" aria-label="Changer de langue / Switch language">FR</button></div>
 <nav class="tabs" id="sections">
 <button data-section="offers" class="active">Bonnes affaires</button>
 <button data-section="certs">Certificats gratuits</button>
@@ -96,7 +165,7 @@ dialog .close{margin-top:16px;background:var(--ink);color:#f7f2e7;border:none;pa
 </footer>
 
 <div id="cookie-banner" hidden role="dialog" aria-label="Consentement et politique de confidentialité">
-<p>🍪 Ce site utilise des cookies et le stockage local pour mesurer l’utilisation des offres et certifications, ainsi que des statistiques de visite et de clics. L’acceptation est obligatoire pour utiliser le site ; il n’est pas possible de la refuser.</p>
+<p>Ce site utilise des cookies et le stockage local pour mesurer l’utilisation des offres et certifications, ainsi que des statistiques de visite et de clics. L’acceptation est obligatoire pour utiliser le site ; il n’est pas possible de la refuser.</p>
 <label style="display:flex;gap:8px;align-items:flex-start;font-size:14px;line-height:1.45;margin:0 0 12px;cursor:pointer"><input type="checkbox" id="consent-check" style="margin-top:3px"> <span>J’ai lu et j’accepte la politique de confidentialité.</span></label>
 <div class="row">
 <button class="accept" id="cookie-accept" disabled style="opacity:.45;cursor:not-allowed">Accepter</button>
@@ -124,8 +193,8 @@ dialog .close{margin-top:16px;background:var(--ink);color:#f7f2e7;border:none;pa
 </dialog>
 <script>
 let LANG="fr";
-const I18N={fr:{title:"Les bonnes affaires gratuites",deals:"Bonnes affaires",certs:"Certificats gratuits",search:"Chercher une offre…",allCats:"Toutes catégories",allTiers:"Tous niveaux",tabs:{new:"Nouveautés du jour",major:"Offres majeures",expiring:"Bientôt expirées",lifetime:"Gratuites à vie",claimed:"Déjà récupérées",fav:"Mes favoris"},nocard:"Sans carte",verifiedOnly:"Vérifiées seulement",empty:"Rien ici pour le moment, reviens plus tard.",verified:"Vérifiée",unverified:"Non vérifiée",certTitle:"Certificats gratuits",certIntro:"Je regroupe ici les certificats que j’ai vérifiés un par un : le cours et le certificat sont gratuits, pas juste le cours. Filtre par catégorie, langue ou durée pour trouver le tien.",certSearch:"Chercher un certificat…",allLoc:"Toutes localisations",allLang:"Toutes langues",allDur:"Toutes durées",durMax:v=>v+" h maximum",issuer:"Entreprise",location:"Localisation",languages:"Langues",duration:"Durée moyenne",validity:"Validité",getCert:"Obtenir le certificat",certUpdated:d=>"Dernière mise à jour : "+d+" (Abidjan).",certLoadErr:"Impossible de charger les certifications pour le moment.",updated:(d,n)=>"Dernière mise à jour : "+d+" (Abidjan)."},
-en:{title:"Free Deals Intelligence Service",deals:"🎁 Free deals",certs:"🎓 Free certifications",search:"Search a deal…",allCats:"All categories",allTiers:"All tiers",tabs:{new:"New today",major:"Major deals",expiring:"Expiring soon",lifetime:"Free for life",claimed:"Already claimed",fav:"My favourites"},nocard:"No card",verifiedOnly:"Verified only",empty:"No deal in this section yet.",verified:"Verified",unverified:"Unverified",certTitle:"🎓 Free certifications",certIntro:"Advanced search by category, issuer location, language and duration. ",certSearch:"Search a certificate, an organisation…",allLoc:"All locations",allLang:"All languages",allDur:"All durations",durMax:v=>"Up to "+v+" h",issuer:"Issuer",location:"Location",languages:"Languages",duration:"Average duration",validity:"Validity",getCert:"Get the certificate",certUpdated:d=>"Last updated: "+d+" (Abidjan).",certLoadErr:"Unable to load certifications right now.",updated:(d,n)=>"Last updated: "+d+" (Abidjan)."}};
+const I18N={fr:{title:"Les bonnes affaires gratuites",intro:"Offres et certificats gratuits, vérifiés à la source avant publication.",deals:"Bonnes affaires",certs:"Certificats gratuits",search:"Chercher une offre…",allCats:"Toutes catégories",allTiers:"Tous niveaux",tabs:{new:"Nouveautés du jour",major:"Offres majeures",expiring:"Bientôt expirées",lifetime:"Gratuites à vie",claimed:"Déjà récupérées",fav:"Mes favoris"},nocard:"Sans carte",verifiedOnly:"Vérifiées seulement",empty:"Rien ici pour le moment, reviens plus tard.",verified:"Vérifiée",unverified:"Non vérifiée",certTitle:"Certificats gratuits",certIntro:"Je regroupe ici les certificats que j’ai vérifiés un par un : le cours et le certificat sont gratuits, pas juste le cours. Filtre par catégorie, langue ou durée pour trouver le tien.",certSearch:"Chercher un certificat…",allLoc:"Toutes localisations",allLang:"Toutes langues",allDur:"Toutes durées",durMax:v=>v+" h maximum",issuer:"Entreprise",location:"Localisation",languages:"Langues",duration:"Durée moyenne",validity:"Validité",getCert:"Obtenir le certificat",certUpdated:d=>"Dernière mise à jour : "+d+" (Abidjan).",certLoadErr:"Impossible de charger les certifications pour le moment.",updated:(d,n)=>"Dernière mise à jour : "+d+" (Abidjan)."},
+en:{title:"Free deals and certificates",intro:"Free deals and certificates, checked at the source before publishing.",deals:"Free deals",certs:"Free certificates",search:"Search a deal…",allCats:"All categories",allTiers:"All tiers",tabs:{new:"New today",major:"Major deals",expiring:"Expiring soon",lifetime:"Free for life",claimed:"Already claimed",fav:"My favourites"},nocard:"No card",verifiedOnly:"Verified only",empty:"No deal in this section yet.",verified:"Verified",unverified:"Unverified",certTitle:"Free certificates",certIntro:"Advanced search by category, issuer location, language and duration. ",certSearch:"Search a certificate, an organisation…",allLoc:"All locations",allLang:"All languages",allDur:"All durations",durMax:v=>"Up to "+v+" h",issuer:"Issuer",location:"Location",languages:"Languages",duration:"Average duration",validity:"Validity",getCert:"Get the certificate",certUpdated:d=>"Last updated: "+d+" (Abidjan).",certLoadErr:"Unable to load certifications right now.",updated:(d,n)=>"Last updated: "+d+" (Abidjan)."}};
 function T(){return I18N[LANG]}
 const CATEN={"IA":"AI","Sécurité":"Security","Infographie":"Graphic design","Humanitaire":"Humanitarian","Marketing":"Marketing","Data":"Data","Santé":"Health","Développement":"Development","Médias":"Media","Recherche":"Research","Éducation":"Education","Business":"Business"};
 function catLabel(c){return LANG==="en"?(CATEN[c]||c):c}
@@ -274,7 +343,9 @@ fetch("certifications.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
 function applyLang(){
   document.documentElement.lang=LANG;
   document.title=T().title;
-  document.getElementById("lang-toggle").textContent="🌐 "+(LANG==="fr"?"FR":"EN");
+  document.getElementById("lang-toggle").textContent=LANG==="fr"?"FR":"EN";
+  document.getElementById("site-title").textContent=T().title;
+  document.getElementById("site-intro").textContent=T().intro;
   document.querySelector('[data-section="offers"]').textContent=T().deals;
   document.querySelector('[data-section="certs"]').textContent=T().certs;
   document.getElementById("q").placeholder=T().search;
