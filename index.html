@@ -18,6 +18,7 @@ input[type=search]{flex:1 1 220px}
 .tabs button{white-space:nowrap;padding:9px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:14px}
 .tabs button.active{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.card.claimed{opacity:.55;filter:grayscale(1)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:8px}
 .top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .tier{font-weight:800;border-radius:8px;padding:2px 9px;color:#fff}.tier-S{background:var(--accent)}.tier-A{background:var(--ok)}.tier-B{background:#8a6d1d}.tier-C{background:#777}
@@ -80,6 +81,7 @@ dialog .close{margin-top:16px;background:var(--ink);color:#f7f2e7;border:none;pa
 </select>
 <label class="badge" style="align-self:center"><input type="checkbox" id="cverified"> <span id="cverified-label">Vérifiées seulement</span></label>
 </div>
+<nav class="tabs" id="cert-tabs"></nav>
 <section class="grid" id="certs-grid"></section>
 <p class="empty" id="certs-empty" hidden>Aucune certification ne correspond à ces critères.</p>
 </section>
@@ -194,7 +196,8 @@ fetch("offers.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{offers=d.offe
  render()}).catch(()=>{document.getElementById("empty").hidden=false;document.getElementById("empty").textContent="Impossible de charger les offres pour le moment."});
 
 // ===== Certifications gratuites =====
-let certifications=[];
+let certifications=[],certTab="all";
+const CERT_TABS=[["all","Tous"],["expiring","Bientôt expirés"],["period","Valides pour une période"],["indefinite","Valides indéfiniment"],["claimed","Déjà récupérés"],["fav","Mes favoris"]];
 const sectionsEl=document.getElementById("sections");
 sectionsEl.querySelectorAll("button").forEach(b=>b.onclick=()=>{
   sectionsEl.querySelectorAll("button").forEach(x=>x.classList.toggle("active",x===b));
@@ -206,12 +209,13 @@ function renderCerts(){
   const q=document.getElementById("cq").value.toLowerCase(),cat=document.getElementById("ccat").value,
         loc=document.getElementById("cloc").value,lang=document.getElementById("clang").value,
         dur=document.getElementById("cdur").value,ver=document.getElementById("cverified").checked;
-  const list=certifications.filter(c=>(!cat||c.category===cat)&&(!loc||c.location===loc)&&
+  const st=store.k,now=Date.now();
+  const list=certifications.filter(c=>{const dl=c.deadline?new Date(c.deadline).getTime():null;if(certTab==="expiring"&&!(dl&&dl>now&&dl-now<30*864e5))return false;if(certTab==="period"&&!dl)return false;if(certTab==="indefinite"&&dl)return false;if(certTab==="claimed"&&!st.certClaimed?.[c.id])return false;if(certTab==="fav"&&!st.certFav?.[c.id])return false;return true}).filter(c=>(!cat||c.category===cat)&&(!loc||c.location===loc)&&
     (!lang||(c.languages||[]).includes(lang))&&(!dur||(c.durationHours??999)<=Number(dur))&&
     (!ver||c.verified)&&(!q||(c.title+" "+c.description+" "+c.issuer+" "+c.category+" "+c.location).toLowerCase().includes(q)))
     .sort((a,b)=>new Date(b.discoveredAt||0)-new Date(a.discoveredAt||0));
   document.getElementById("certs-empty").hidden=list.length>0;
-  document.getElementById("certs-grid").innerHTML=list.map(c=>`<article class="card">
+  document.getElementById("certs-grid").innerHTML=list.map(c=>`<article class="card ${st.certClaimed?.[c.id]?"claimed":""}">
    <div class="top">${c.logoUrl?`<img class="issuer-logo" src="${esc(c.logoUrl)}" alt="${esc(c.issuer)}" loading="lazy" onerror="this.style.display='none'">`:`<span class="tier tier-A">🎓</span>`}<span class="cat">${esc(catLabel(c.category))}</span>
    <span class="badge ${c.verified?"verified":"unverified"}">${c.verified?T().verified:T().unverified}</span></div>
    <h2>${esc(LANG==="en"&&c.titleEn?c.titleEn:c.title)}</h2>
@@ -223,9 +227,12 @@ function renderCerts(){
     ${T().duration} : ${esc(LANG==="en"&&c.durationEn?c.durationEn:c.duration)}<br>
     ${T().validity} : ${esc(LANG==="en"&&c.validityEn?c.validityEn:c.validity)}${c.deadline?` · <span class="countdown" data-deadline="${c.deadline}">${countdown(c.deadline)}</span>`:""}
    </div>
-   <div class="actions"><a class="claim" data-track="click_cert" data-id="${esc(c.id)}" data-title="${esc(c.title)}" href="${esc(c.officialUrl)}" target="_blank" rel="noopener noreferrer">${T().getCert}</a></div>
+   <div class="actions"><button class="ghost ${st.certFav?.[c.id]?"on":""}" data-cert-fav="${c.id}">${st.certFav?.[c.id]?"★ ":"☆ "}${LANG==="en"?"Favourite":"Favori"}</button><button class="ghost ${st.certClaimed?.[c.id]?"on":""}" data-cert-claimed="${c.id}">${st.certClaimed?.[c.id]?(LANG==="en"?"✓ Claimed":"✓ Récupéré"):(LANG==="en"?"Mark as claimed":"Marquer récupéré")}</button><a class="claim" data-track="click_cert" data-id="${esc(c.id)}" data-title="${esc(c.title)}" href="${esc(c.officialUrl)}" target="_blank" rel="noopener noreferrer">${T().getCert}</a></div>
   </article>`).join("");
+  document.querySelectorAll("[data-cert-fav]").forEach(b=>b.onclick=()=>{const s=store.k;s.certFav=s.certFav||{};s.certFav[b.dataset.certFav]=!s.certFav[b.dataset.certFav];store.k=s;renderCerts()});
+  document.querySelectorAll("[data-cert-claimed]").forEach(b=>b.onclick=()=>{const s=store.k;s.certClaimed=s.certClaimed||{};s.certClaimed[b.dataset.certClaimed]=!s.certClaimed[b.dataset.certClaimed];store.k=s;renderCerts()});
 }
+const certTabsEl=document.getElementById("cert-tabs");certTabsEl.innerHTML=CERT_TABS.map(([k,l])=>`<button data-cert-tab="${k}" class="${k===certTab?"active":""}">${l}</button>`).join("");certTabsEl.querySelectorAll("button").forEach(b=>b.onclick=()=>{certTab=b.dataset.certTab;certTabsEl.querySelectorAll("button").forEach(x=>x.classList.toggle("active",x===b));renderCerts()});
 ["cq","ccat","cloc","clang","cdur","cverified"].forEach(id=>document.getElementById(id).addEventListener("input",renderCerts));
 fetch("certifications.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
   certifications=d.certifications||[];
