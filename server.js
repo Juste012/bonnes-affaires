@@ -49,6 +49,11 @@ function checkAuth(req, res) {
   return false;
 }
 
+
+const sessions=new Set();
+function sessionOk(req){const c=req.headers.cookie||"";const m=c.match(/ba-admin=([a-f0-9]+)/);return m&&sessions.has(m[1]);}
+const LOGIN=`<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Connexion — Tableau de bord</title><style>body{font-family:system-ui,sans-serif;background:#171512;color:#f2ecdf;display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0}form{background:#221f1a;border:1px solid #3a352c;border-radius:16px;padding:28px;width:min(340px,90vw)}h1{font-size:20px}label{display:block;margin:14px 0 6px;font-size:14px}input{width:100%;padding:11px;border-radius:10px;border:1px solid #3a352c;background:#171512;color:#f2ecdf;box-sizing:border-box}button{width:100%;margin-top:20px;background:#f07d2a;color:#fff;border:0;padding:12px;border-radius:10px;font-weight:700;cursor:pointer}.err{color:#ff9c9c;font-size:14px}</style></head><body><form method="POST" action="/admin/login"><h1>Tableau de bord privé</h1><p>Accès réservé au créateur du site.</p>__ERR__<label for="username">Identifiant</label><input id="username" name="username" type="text" autocomplete="username" required><label for="password">Mot de passe</label><input id="password" name="password" type="password" autocomplete="current-password" required><button type="submit">Se connecter</button></form></body></html>`;
+
 function stats() {
   const byType = {}, clicksOffers = {}, clicksCerts = {}, ips = {}, langs = {}, days = {};
   for (const e of events) {
@@ -124,14 +129,21 @@ const server = http.createServer((req, res) => {
     return;
   }
 
+  if (url.pathname === "/admin/login" && req.method === "POST") {
+    let body="";req.on("data",c=>{body+=c;if(body.length>5000)req.destroy();});
+    req.on("end",()=>{const p=new URLSearchParams(body);
+      if(ADMIN_PASSWORD&&p.get("username")===ADMIN_USER&&p.get("password")===ADMIN_PASSWORD){const t=crypto.randomBytes(24).toString("hex");sessions.add(t);res.writeHead(302,{Location:"/admin","Set-Cookie":"ba-admin="+t+"; HttpOnly; Secure; SameSite=Lax; Path=/; Max-Age=604800"});return res.end();}
+      res.writeHead(401,{"Content-Type":"text/html; charset=utf-8","X-Robots-Tag":"noindex, nofollow"});return res.end(LOGIN.replace("__ERR__",'<p class="err">Identifiant ou mot de passe incorrect.</p>'));});
+    return;
+  }
   if (url.pathname === "/admin" || url.pathname === "/admin/") {
-    if (!checkAuth(req, res)) return;
+    if (!sessionOk(req)) { res.writeHead(200, { "Content-Type": "text/html; charset=utf-8", "X-Robots-Tag": "noindex, nofollow" }); return res.end(LOGIN.replace("__ERR__","")); }
     res.writeHead(200, { "Content-Type": "text/html; charset=utf-8", "X-Robots-Tag": "noindex, nofollow" });
     return res.end(DASHBOARD);
   }
-  if (url.pathname === "/api/stats") { if (!checkAuth(req, res)) return; return sendJson(res, 200, stats()); }
+  if (url.pathname === "/api/stats") { if (!sessionOk(req) && !checkAuth(req, res)) return; return sendJson(res, 200, stats()); }
   if (url.pathname === "/api/export.csv") {
-    if (!checkAuth(req, res)) return;
+    if (!sessionOk(req) && !checkAuth(req, res)) return;
     const esc = v => '"' + String(v ?? "").replace(/"/g, '""') + '"';
     const csv = ["date,type,id,titre,url,ip,langue,cookies,navigateur"].concat(events.map(e => [e.at, e.type, e.id, e.title, e.url, e.ip, e.lang, e.cookies, e.ua].map(esc).join(","))).join("\n");
     res.writeHead(200, { "Content-Type": "text/csv; charset=utf-8", "Content-Disposition": "attachment; filename=statistiques-bonnes-affaires.csv" });
