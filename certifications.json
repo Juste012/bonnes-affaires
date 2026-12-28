@@ -1943,6 +1943,31 @@
    "durationEn": "5 weeks, about 2 to 3 hours per week",
    "validityEn": "Enrolment open, course accessible until March 30, 2027",
    "logoUrl": "https://www.tohoku.ac.jp/assets/img/svgs/logo.svg"
+  },
+  {
+   "id": "unodc-spark",
+   "title": "UNODC SPARK — cours gratuits avec certificat",
+   "titleEn": "UNODC SPARK — free courses with certificate",
+   "description": "Modules publics gratuits de l’Office des Nations unies contre la drogue et le crime, en plusieurs langues dont le français. Certificat de fin de cours gratuit avec au moins 80 % au test, reprises illimitées.",
+   "descriptionEn": "Free public modules from the UN Office on Drugs and Crime, in several languages including French. Free completion certificate at 80% or more, unlimited retakes.",
+   "category": "IA",
+   "issuer": "UNODC (Nations unies)",
+   "location": "Oxford, Royaume-Uni",
+   "languages": [
+    "Anglais",
+    "Français",
+    "Espagnol"
+   ],
+   "duration": "Environ 18 heures à son rythme",
+   "durationEn": "About 18 hours at your own pace",
+   "durationHours": 18,
+   "validity": "Gratuit, sans date limite publiée",
+   "validityEn": "Free, no published deadline",
+   "deadline": null,
+   "officialUrl": "https://elearningunodc.org/",
+   "verified": true,
+   "discoveredAt": "2026-12-28T09:09:00Z",
+   "logoUrl": "https://icon.horse/icon/unodc.org"
   }
  ],
  "updatedAt": "2026-12-28T05:56:20Z"
