@@ -2098,7 +2098,81 @@
    "discoveredAt": "2026-12-28T10:42:00Z",
    "logoUrl": "https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg",
    "validityType": "indefinite"
+  },
+  {
+   "id": "proofpoint-ai-agent-security-specialist",
+   "title": "Certified AI Agent Security Specialist — Proofpoint",
+   "titleEn": "Certified AI Agent Security Specialist — Proofpoint",
+   "description": "Certification gratuite Proofpoint sur la sécurité des agents IA : 3 sessions à la demande et 3 examens à réussir à 100 % (tentatives illimitées), certificat et badge Credly gratuits. Page officielle : toutes les certifications Specialist sont gratuites, à terminer avant le 31 décembre 2026. Inscription par e-mail, accès à la plateforme sous 3 à 5 jours ouvrés : s’y prendre tôt.",
+   "descriptionEn": "Free Proofpoint certification on AI agent security: 3 on-demand sessions and 3 exams to pass at 100% (unlimited attempts), free certificate and Credly badge. Official page: all Specialist certifications are free, to complete by 31 December 2026. Email enrolment, platform access within 3–5 business days: start early.",
+   "category": "Sécurité",
+   "issuer": "Proofpoint",
+   "location": "En ligne",
+   "languages": [
+    "Anglais"
+   ],
+   "duration": "3 sessions d’environ 1 heure",
+   "durationEn": "3 sessions of about 1 hour",
+   "durationHours": 3,
+   "validity": "Gratuit, à terminer avant le 31 décembre 2026",
+   "validityEn": "Free, complete by 31 December 2026",
+   "deadline": "2026-12-31T23:59:00Z",
+   "officialUrl": "https://www.proofpoint.com/us/ai-agent-security-on-demand-specialist-certifications",
+   "verified": true,
+   "discoveredAt": "2026-12-28T12:20:00Z",
+   "logoUrl": "https://icon.horse/icon/proofpoint.com",
+   "validityType": "period"
+  },
+  {
+   "id": "helsinki-ethics-of-ai",
+   "title": "Ethics of AI — Université d’Helsinki (MOOC.fi)",
+   "titleEn": "Ethics of AI — University of Helsinki (MOOC.fi)",
+   "description": "Cours universitaire gratuit en 7 chapitres sur l’éthique de l’IA, sans programmation. Certificat gratuit téléchargeable depuis le profil MOOC.fi après réussite (90 % des exercices faits, 80 % acceptés, devoir final et formulaire obligatoires). Les 2 ECTS sont optionnels et demandent une inscription séparée à l’université ouverte.",
+   "descriptionEn": "Free university course in 7 chapters on AI ethics, no programming. Free certificate downloadable from the MOOC.fi profile after passing (90% of assignments done, 80% accepted, mandatory final assignment and feedback form). The 2 ECTS credits are optional and require separate Open University enrolment.",
+   "category": "IA",
+   "issuer": "Université d’Helsinki (MOOC.fi)",
+   "location": "En ligne",
+   "languages": [
+    "Anglais",
+    "Finnois",
+    "Suédois"
+   ],
+   "duration": "7 chapitres à son rythme",
+   "durationEn": "7 chapters at your own pace",
+   "durationHours": null,
+   "validity": "Gratuit, session ouverte jusqu’au 31 août 2027",
+   "validityEn": "Free, session open until 31 August 2027",
+   "deadline": "2027-08-31T23:59:00Z",
+   "officialUrl": "https://ethics-of-ai.mooc.fi/",
+   "verified": true,
+   "discoveredAt": "2026-12-28T12:20:00Z",
+   "logoUrl": "https://icon.horse/icon/helsinki.fi",
+   "validityType": "period"
+  },
+  {
+   "id": "saylor-prdv433-spreadsheets-genai",
+   "title": "PRDV433 Enhancing Spreadsheets with Generative AI — Saylor University",
+   "titleEn": "PRDV433 Enhancing Spreadsheets with Generative AI — Saylor University",
+   "description": "Cours gratuit de 10 heures sur l’usage de l’IA générative (ChatGPT, Claude) dans les tableurs : formules, nettoyage et analyse de données, macros. Page officielle : certificat gratuit après l’examen final du cours (70 % en général chez Saylor).",
+   "descriptionEn": "Free 10-hour course on using generative AI (ChatGPT, Claude) in spreadsheets: formulas, data cleaning and analysis, macros. Official page: free certificate after the course final exam (usually 70% at Saylor).",
+   "category": "IA",
+   "issuer": "Saylor University",
+   "location": "En ligne",
+   "languages": [
+    "Anglais"
+   ],
+   "duration": "10 heures à son rythme",
+   "durationEn": "10 hours at your own pace",
+   "durationHours": 10,
+   "validity": "Gratuit, sans date limite publiée",
+   "validityEn": "Free, no published deadline",
+   "deadline": null,
+   "officialUrl": "https://learn.saylor.org/course/prdv433",
+   "verified": true,
+   "discoveredAt": "2026-12-28T12:20:00Z",
+   "logoUrl": "https://icon.horse/icon/saylor.org",
+   "validityType": "indefinite"
   }
  ],
- "updatedAt": "2026-12-28T10:42:00Z"
+ "updatedAt": "2026-12-28T12:20:00Z"
 }
