@@ -162,11 +162,16 @@ function inTab(o,st){const now=Date.now();
  if(tab==="claimed")return !!st.claimed?.[o.id];
  if(tab==="fav")return !!st.fav?.[o.id];
  return true}
-function render(){const st=store.k,q=document.getElementById("q").value.toLowerCase(),cat=document.getElementById("cat").value,tier=document.getElementById("tier").value,nocard=document.getElementById("nocard").checked,ver=document.getElementById("verified").checked;
- const list=offers.filter(o=>inTab(o,st)&&(!cat||o.category===cat)&&(!tier||o.tier===tier)&&(!nocard||o.cardRequired==="no")&&(!ver||o.verified)&&(!q||(o.product+" "+o.title+" "+o.conditions).toLowerCase().includes(q)))
-  .sort((a,b)=>"SABC".indexOf(a.tier)-"SABC".indexOf(b.tier)||new Date(a.deadline||"2999")-new Date(b.deadline||"2999"));
- document.getElementById("empty").hidden=list.length>0;
- document.getElementById("grid").innerHTML=list.map(o=>`<article class="card">
+// Cartes mises en cache et réutilisées d'un rendu à l'autre : les <img> des logos
+// ne sont jamais recréées, donc elles ne clignotent plus au clic favori/récupéré.
+const offerCards=new Map(),certCards=new Map();let cardLang=null;
+function syncGrid(grid,nodes){const cur=[...grid.children];if(cur.length!==nodes.length||cur.some((n,i)=>n!==nodes[i]))grid.replaceChildren(...nodes)}
+function checkCardLang(){if(cardLang!==LANG){offerCards.clear();certCards.clear();cardLang=LANG}}
+function updateOfferCard(card,o,st){const fav=card.querySelector("[data-fav]"),cl=card.querySelector("[data-claimed]");
+ fav.classList.toggle("on",!!st.fav?.[o.id]);fav.textContent=(st.fav?.[o.id]?"★ ":"☆ ")+(LANG==="en"?"Favourite":"Favori");
+ cl.classList.toggle("on",!!st.claimed?.[o.id]);cl.textContent=st.claimed?.[o.id]?(LANG==="en"?"✓ Claimed":"✓ Récupérée"):(LANG==="en"?"Mark as claimed":"Marquer récupérée")}
+function offerCard(o,st){let card=offerCards.get(o.id);if(card){updateOfferCard(card,o,st);return card}
+ const wrap=document.createElement("div");wrap.innerHTML=`<article class="card">
   <div class="top">${o.logoUrl?`<img class="issuer-logo" src="${esc(o.logoUrl)}" alt="${esc(o.product)}" loading="lazy" onerror="this.style.display='none'">`:""}<span class="tier tier-${o.tier}">${o.tier}</span><span class="cat">${esc((LANG==="en"?CATS_EN:CATS)[o.category]||o.category)}</span>
   <span class="badge ${o.verified?"verified":"unverified"}">${o.verified?T().verified:T().unverified}</span>${o.lifetimeFree?`<span class="badge">${LANG==="en"?"Free for life":"Gratuite à vie"}</span>`:""}</div>
   <h2>${esc(o.product)}</h2><h3>${esc(LANG==="en"&&o.titleEn?o.titleEn:o.title)}</h3>
@@ -180,9 +185,17 @@ function render(){const st=store.k,q=document.getElementById("q").value.toLowerC
    <a class="claim" data-track="click_offer" data-id="${esc(o.id)}" data-title="${esc(o.product)}" href="${esc(o.officialUrl)}" target="_blank" rel="noopener noreferrer">${LANG==="en"?"Claim the deal":"Récupérer l'offre"}</a>
    <button class="ghost ${st.fav?.[o.id]?"on":""}" data-fav="${o.id}">${st.fav?.[o.id]?"★ ":"☆ "}${LANG==="en"?"Favourite":"Favori"}</button>
    <button class="ghost ${st.claimed?.[o.id]?"on":""}" data-claimed="${o.id}">${st.claimed?.[o.id]?(LANG==="en"?"✓ Claimed":"✓ Récupérée"):(LANG==="en"?"Mark as claimed":"Marquer récupérée")}</button>
-  </div></article>`).join("");
- document.querySelectorAll("[data-fav]").forEach(b=>b.onclick=()=>{const s=store.k;s.fav=s.fav||{};s.fav[b.dataset.fav]=!s.fav[b.dataset.fav];store.k=s;render()});
- document.querySelectorAll("[data-claimed]").forEach(b=>b.onclick=()=>{const s=store.k;s.claimed=s.claimed||{};s.claimed[b.dataset.claimed]=!s.claimed[b.dataset.claimed];store.k=s;render()});
+  </div></article>`;card=wrap.firstElementChild;offerCards.set(o.id,card);
+ card.querySelector("[data-fav]").onclick=()=>{const s=store.k;s.fav=s.fav||{};s.fav[o.id]=!s.fav[o.id];store.k=s;updateOfferCard(card,o,s);
+  if(tab==="fav"&&!s.fav[o.id]){card.remove();document.getElementById("empty").hidden=document.getElementById("grid").children.length>0}};
+ card.querySelector("[data-claimed]").onclick=()=>{const s=store.k;s.claimed=s.claimed||{};s.claimed[o.id]=!s.claimed[o.id];store.k=s;updateOfferCard(card,o,s);
+  if(tab==="claimed"&&!s.claimed[o.id]){card.remove();document.getElementById("empty").hidden=document.getElementById("grid").children.length>0}};
+ return card}
+function render(){checkCardLang();const st=store.k,q=document.getElementById("q").value.toLowerCase(),cat=document.getElementById("cat").value,tier=document.getElementById("tier").value,nocard=document.getElementById("nocard").checked,ver=document.getElementById("verified").checked;
+ const list=offers.filter(o=>inTab(o,st)&&(!cat||o.category===cat)&&(!tier||o.tier===tier)&&(!nocard||o.cardRequired==="no")&&(!ver||o.verified)&&(!q||(o.product+" "+o.title+" "+o.conditions).toLowerCase().includes(q)))
+  .sort((a,b)=>"SABC".indexOf(a.tier)-"SABC".indexOf(b.tier)||new Date(a.deadline||"2999")-new Date(b.deadline||"2999"));
+ document.getElementById("empty").hidden=list.length>0;
+ syncGrid(document.getElementById("grid"),list.map(o=>offerCard(o,st)));
 }
 const tabsEl=document.getElementById("tabs");
 tabsEl.innerHTML=TABS.map(([k,l])=>`<button data-tab="${k}" class="${k===tab?"active":""}">${l}</button>`).join("");
@@ -205,7 +218,7 @@ sectionsEl.querySelectorAll("button").forEach(b=>b.onclick=()=>{
   document.getElementById("certs-section").hidden=b.dataset.section!=="certs";
 });
 function fillSelect(id,values){const el=document.getElementById(id);[...new Set(values)].sort().forEach(v=>{const o=document.createElement("option");o.value=v;o.textContent=v;el.appendChild(o)})}
-function renderCerts(){
+function renderCerts(){checkCardLang();
   const q=document.getElementById("cq").value.toLowerCase(),cat=document.getElementById("ccat").value,
         loc=document.getElementById("cloc").value,lang=document.getElementById("clang").value,
         dur=document.getElementById("cdur").value,ver=document.getElementById("cverified").checked;
@@ -215,7 +228,14 @@ function renderCerts(){
     (!ver||c.verified)&&(!q||(c.title+" "+c.description+" "+c.issuer+" "+c.category+" "+c.location).toLowerCase().includes(q)))
     .sort((a,b)=>certTab==="expiring"?new Date(a.deadline)-new Date(b.deadline):new Date(b.discoveredAt||0)-new Date(a.discoveredAt||0));
   document.getElementById("certs-empty").hidden=list.length>0;
-  document.getElementById("certs-grid").innerHTML=list.map(c=>`<article class="card ${st.certClaimed?.[c.id]?"claimed":""}">
+  syncGrid(document.getElementById("certs-grid"),list.map(c=>certCard(c,st)));
+}
+function updateCertCard(card,c,st){card.classList.toggle("claimed",!!st.certClaimed?.[c.id]);
+ const fav=card.querySelector("[data-cert-fav]"),cl=card.querySelector("[data-cert-claimed]");
+ fav.classList.toggle("on",!!st.certFav?.[c.id]);fav.textContent=(st.certFav?.[c.id]?"★ ":"☆ ")+(LANG==="en"?"Favourite":"Favori");
+ cl.classList.toggle("on",!!st.certClaimed?.[c.id]);cl.textContent=st.certClaimed?.[c.id]?(LANG==="en"?"✓ Claimed":"✓ Récupéré"):(LANG==="en"?"Mark as claimed":"Marquer récupéré")}
+function certCard(c,st){let card=certCards.get(c.id);if(card){updateCertCard(card,c,st);return card}
+ const wrap=document.createElement("div");wrap.innerHTML=`<article class="card ${st.certClaimed?.[c.id]?"claimed":""}">
    <div class="top">${c.logoUrl?`<img class="issuer-logo" src="${esc(c.logoUrl)}" alt="${esc(c.issuer)}" loading="lazy" onerror="this.style.display='none'">`:`<span class="tier tier-A">🎓</span>`}<span class="cat">${esc(catLabel(c.category))}</span>
    <span class="badge ${c.verified?"verified":"unverified"}">${c.verified?T().verified:T().unverified}</span></div>
    <h2>${esc(LANG==="en"&&c.titleEn?c.titleEn:c.title)}</h2>
@@ -228,10 +248,12 @@ function renderCerts(){
     ${T().validity} : ${esc(LANG==="en"&&c.validityEn?c.validityEn:c.validity)}${c.deadline?` · <span class="countdown" data-deadline="${c.deadline}">${countdown(c.deadline)}</span>`:""}
    </div>
    <div class="actions"><button class="ghost ${st.certFav?.[c.id]?"on":""}" data-cert-fav="${c.id}">${st.certFav?.[c.id]?"★ ":"☆ "}${LANG==="en"?"Favourite":"Favori"}</button><button class="ghost ${st.certClaimed?.[c.id]?"on":""}" data-cert-claimed="${c.id}">${st.certClaimed?.[c.id]?(LANG==="en"?"✓ Claimed":"✓ Récupéré"):(LANG==="en"?"Mark as claimed":"Marquer récupéré")}</button><a class="claim" data-track="click_cert" data-id="${esc(c.id)}" data-title="${esc(c.title)}" href="${esc(c.officialUrl)}" target="_blank" rel="noopener noreferrer">${T().getCert}</a></div>
-  </article>`).join("");
-  document.querySelectorAll("[data-cert-fav]").forEach(b=>b.onclick=()=>{const s=store.k;s.certFav=s.certFav||{};s.certFav[b.dataset.certFav]=!s.certFav[b.dataset.certFav];store.k=s;renderCerts()});
-  document.querySelectorAll("[data-cert-claimed]").forEach(b=>b.onclick=()=>{const s=store.k;s.certClaimed=s.certClaimed||{};s.certClaimed[b.dataset.certClaimed]=!s.certClaimed[b.dataset.certClaimed];store.k=s;renderCerts()});
-}
+  </article>`;card=wrap.firstElementChild;certCards.set(c.id,card);
+ card.querySelector("[data-cert-fav]").onclick=()=>{const s=store.k;s.certFav=s.certFav||{};s.certFav[c.id]=!s.certFav[c.id];store.k=s;updateCertCard(card,c,s);
+  if(certTab==="fav"&&!s.certFav[c.id]){card.remove();document.getElementById("certs-empty").hidden=document.getElementById("certs-grid").children.length>0}};
+ card.querySelector("[data-cert-claimed]").onclick=()=>{const s=store.k;s.certClaimed=s.certClaimed||{};s.certClaimed[c.id]=!s.certClaimed[c.id];store.k=s;updateCertCard(card,c,s);
+  if(certTab==="claimed"&&!s.certClaimed[c.id]){card.remove();document.getElementById("certs-empty").hidden=document.getElementById("certs-grid").children.length>0}};
+ return card}
 const certTabsEl=document.getElementById("cert-tabs");certTabsEl.innerHTML=CERT_TABS.map(([k,l])=>`<button data-cert-tab="${k}" class="${k===certTab?"active":""}">${l}</button>`).join("");certTabsEl.querySelectorAll("button").forEach(b=>b.onclick=()=>{certTab=b.dataset.certTab;certTabsEl.querySelectorAll("button").forEach(x=>x.classList.toggle("active",x===b));renderCerts()});
 ["cq","ccat","cloc","clang","cdur","cverified"].forEach(id=>document.getElementById(id).addEventListener("input",renderCerts));
 fetch("certifications.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
