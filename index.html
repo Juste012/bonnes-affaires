@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Service de renseignement sur les bonnes affaires</title>
+<title>Les bonnes affaires gratuites</title>
 <meta name="description" content="Offres gratuites vérifiées : abonnements IA, API gratuites, serveurs, domaines, licences et jeux gratuits, classées par niveau S/A/B/C.">
 <style>
 :root{color-scheme:light dark;--bg:#f7f2e7;--card:#fffdf7;--ink:#191713;--muted:#6f6a5e;--accent:#e86a17;--line:#e5dcc8;--ok:#177245;--warn:#b3261e}
@@ -50,12 +50,12 @@ dialog .close{margin-top:16px;background:var(--ink);color:#f7f2e7;border:none;pa
 <main>
 <div style="display:flex;justify-content:flex-end;padding-top:10px"><button id="lang-toggle" class="ghost" aria-label="Changer de langue / Switch language">🌐 FR</button></div>
 <nav class="tabs" id="sections">
-<button data-section="offers" class="active">🎁 Bonnes affaires</button>
-<button data-section="certs">🎓 Certifications gratuites</button>
+<button data-section="offers" class="active">Bonnes affaires</button>
+<button data-section="certs">Certificats gratuits</button>
 </nav>
 <section id="offers-section">
 <div class="controls">
-<input type="search" id="q" placeholder="Rechercher une offre…" aria-label="Rechercher">
+<input type="search" id="q" placeholder="Chercher une offre…" aria-label="Rechercher">
 <select id="cat" aria-label="Catégorie"><option value="">Toutes catégories</option></select>
 <select id="tier" aria-label="Niveau"><option value="">Tous niveaux</option><option>S</option><option>A</option><option>B</option><option>C</option></select>
 <label class="badge" style="align-self:center"><input type="checkbox" id="nocard"> <span id="nocard-label">Sans carte</span></label>
@@ -63,11 +63,11 @@ dialog .close{margin-top:16px;background:var(--ink);color:#f7f2e7;border:none;pa
 </div>
 <nav class="tabs" id="tabs"></nav>
 <section class="grid" id="grid"></section>
-<p class="empty" id="empty" hidden>Aucune offre dans cette rubrique pour le moment.</p>
+<p class="empty" id="empty" hidden>Rien ici pour le moment, reviens plus tard.</p>
 </section>
 <section id="certs-section" hidden>
 <div class="controls">
-<input type="search" id="cq" placeholder="Rechercher un certificat, une entreprise…" aria-label="Rechercher une certification">
+<input type="search" id="cq" placeholder="Chercher un certificat…" aria-label="Rechercher une certification">
 <select id="ccat" aria-label="Catégorie du certificat"><option value="">Toutes catégories</option></select>
 <select id="cloc" aria-label="Localisation de l’entreprise délivrante"><option value="">Toutes localisations</option></select>
 <select id="clang" aria-label="Langue"><option value="">Toutes langues</option></select>
@@ -87,7 +87,7 @@ dialog .close{margin-top:16px;background:var(--ink);color:#f7f2e7;border:none;pa
 <footer>
 <p>Les favoris et les offres marquées « récupérées » sont conservés sur cet appareil uniquement. Vérifiez toujours le prix affiché (0 $) et les conditions sur la page officielle avant de valider une offre. Les informations non vérifiées sont signalées en rouge.</p>
 <p><a href="#" id="privacy-link">Politique de confidentialité</a> · <a href="#" id="cookies-link">Cookies et stockage local</a></p>
-<p class="creator">Créé par <strong>Sikaphouet Emmanuel Juste Kouame</strong> · GitHub : <a href="https://github.com/Juste012" target="_blank" rel="noopener noreferrer">github.com/Juste012</a> · X : <a href="https://x.com/actuaioff" target="_blank" rel="noopener noreferrer">@actuaioff</a></p>
+<p class="creator">Étudiant en MIAGE, je partage ici les offres gratuites que je trouve et que je vérifie avant de les publier. · GitHub : <a href="https://github.com/Juste012" target="_blank" rel="noopener noreferrer">github.com/Juste012</a> · X : <a href="https://x.com/actuaioff" target="_blank" rel="noopener noreferrer">@actuaioff</a></p>
 </footer>
 
 <div id="cookie-banner" hidden role="dialog" aria-label="Consentement et politique de confidentialité">
@@ -103,7 +103,7 @@ dialog .close{margin-top:16px;background:var(--ink);color:#f7f2e7;border:none;pa
 <h2>Politique de confidentialité</h2>
 <p><strong>Responsable du site :</strong> Sikaphouet Emmanuel Juste Kouame — GitHub : <a href="https://github.com/Juste012" target="_blank" rel="noopener noreferrer">github.com/Juste012</a> — X : <a href="https://x.com/actuaioff" target="_blank" rel="noopener noreferrer">@actuaioff</a>.</p>
 <h3>Mentions légales</h3>
-<p>Éditeur du site : Sikaphouet Emmanuel Juste Kouame, créateur du « Service de renseignement sur les bonnes affaires ». Contact : via GitHub (github.com/Juste012) ou X (@actuaioff). Hébergement : Render (render.com). Le site présente des offres et certifications gratuites vérifiées à la source ; les marques et logos cités appartiennent à leurs propriétaires respectifs et sont affichés à titre d’identification. Les informations sont fournies à titre indicatif : vérifiez toujours les conditions et le prix (0 $) sur la page officielle avant de valider une offre ou une inscription. L’éditeur ne peut être tenu responsable des changements de conditions, des expirations ou des décisions des sites tiers.</p>
+<p>Éditeur du site : Sikaphouet Emmanuel Juste Kouame, créateur du « Les bonnes affaires gratuites ». Contact : via GitHub (github.com/Juste012) ou X (@actuaioff). Hébergement : Render (render.com). Le site présente des offres et certifications gratuites vérifiées à la source ; les marques et logos cités appartiennent à leurs propriétaires respectifs et sont affichés à titre d’identification. Les informations sont fournies à titre indicatif : vérifiez toujours les conditions et le prix (0 $) sur la page officielle avant de valider une offre ou une inscription. L’éditeur ne peut être tenu responsable des changements de conditions, des expirations ou des décisions des sites tiers.</p>
 <h3>Données collectées</h3>
 <p><strong>En acceptant la présente politique de confidentialité, l’adresse IP de votre appareil sera récupérée.</strong> Sont également recueillis, à des fins de statistiques et d’amélioration du site : les visites de pages, les clics sur les liens des bonnes affaires et des certifications (et leur nombre), la langue choisie, le type de navigateur et les cookies déposés par ce site. Ces données sont consultables uniquement par le créateur du site, dans un tableau de bord privé non visible sur le site. Aucun compte, aucun formulaire, aucun nom, e-mail ou moyen de paiement ne sont demandés, et aucune donnée n’est vendue ni utilisée à des fins publicitaires. L’acceptation de cette politique est obligatoire pour utiliser le site ; elle ne peut pas être refusée.</p>
 <h3>Cookies et stockage local</h3>
@@ -119,7 +119,7 @@ dialog .close{margin-top:16px;background:var(--ink);color:#f7f2e7;border:none;pa
 </dialog>
 <script>
 let LANG="fr";
-const I18N={fr:{title:"Service de renseignement sur les bonnes affaires",deals:"🎁 Bonnes affaires",certs:"🎓 Certifications gratuites",search:"Rechercher une offre…",allCats:"Toutes catégories",allTiers:"Tous niveaux",tabs:{new:"Nouveautés du jour",major:"Offres majeures",expiring:"Bientôt expirées",lifetime:"Gratuites à vie",claimed:"Déjà récupérées",fav:"Mes favoris"},nocard:"Sans carte",verifiedOnly:"Vérifiées seulement",empty:"Aucune offre dans cette rubrique pour le moment.",verified:"Vérifiée",unverified:"Non vérifiée",certTitle:"🎓 Certifications obtenables gratuitement",certIntro:"Recherche avancée par catégorie, localisation de l’entreprise délivrante, langue et durée. ",certSearch:"Rechercher un certificat, une entreprise…",allLoc:"Toutes localisations",allLang:"Toutes langues",allDur:"Toutes durées",durMax:v=>v+" h maximum",issuer:"Entreprise",location:"Localisation",languages:"Langues",duration:"Durée moyenne",validity:"Validité",getCert:"Obtenir le certificat",certUpdated:d=>"Dernière mise à jour : "+d+" (Abidjan).",certLoadErr:"Impossible de charger les certifications pour le moment.",updated:(d,n)=>"Dernière mise à jour : "+d+" (Abidjan)."},
+const I18N={fr:{title:"Les bonnes affaires gratuites",deals:"Bonnes affaires",certs:"Certificats gratuits",search:"Chercher une offre…",allCats:"Toutes catégories",allTiers:"Tous niveaux",tabs:{new:"Nouveautés du jour",major:"Offres majeures",expiring:"Bientôt expirées",lifetime:"Gratuites à vie",claimed:"Déjà récupérées",fav:"Mes favoris"},nocard:"Sans carte",verifiedOnly:"Vérifiées seulement",empty:"Rien ici pour le moment, reviens plus tard.",verified:"Vérifiée",unverified:"Non vérifiée",certTitle:"Certificats gratuits",certIntro:"Je regroupe ici les certificats que j’ai vérifiés un par un : le cours et le certificat sont gratuits, pas juste le cours. Filtre par catégorie, langue ou durée pour trouver le tien.",certSearch:"Chercher un certificat…",allLoc:"Toutes localisations",allLang:"Toutes langues",allDur:"Toutes durées",durMax:v=>v+" h maximum",issuer:"Entreprise",location:"Localisation",languages:"Langues",duration:"Durée moyenne",validity:"Validité",getCert:"Obtenir le certificat",certUpdated:d=>"Dernière mise à jour : "+d+" (Abidjan).",certLoadErr:"Impossible de charger les certifications pour le moment.",updated:(d,n)=>"Dernière mise à jour : "+d+" (Abidjan)."},
 en:{title:"Free Deals Intelligence Service",deals:"🎁 Free deals",certs:"🎓 Free certifications",search:"Search a deal…",allCats:"All categories",allTiers:"All tiers",tabs:{new:"New today",major:"Major deals",expiring:"Expiring soon",lifetime:"Free for life",claimed:"Already claimed",fav:"My favourites"},nocard:"No card",verifiedOnly:"Verified only",empty:"No deal in this section yet.",verified:"Verified",unverified:"Unverified",certTitle:"🎓 Free certifications",certIntro:"Advanced search by category, issuer location, language and duration. ",certSearch:"Search a certificate, an organisation…",allLoc:"All locations",allLang:"All languages",allDur:"All durations",durMax:v=>"Up to "+v+" h",issuer:"Issuer",location:"Location",languages:"Languages",duration:"Average duration",validity:"Validity",getCert:"Get the certificate",certUpdated:d=>"Last updated: "+d+" (Abidjan).",certLoadErr:"Unable to load certifications right now.",updated:(d,n)=>"Last updated: "+d+" (Abidjan)."}};
 function T(){return I18N[LANG]}
 const CATEN={"IA":"AI","Sécurité":"Security","Infographie":"Graphic design","Humanitaire":"Humanitarian","Marketing":"Marketing","Data":"Data","Santé":"Health","Développement":"Development","Médias":"Media","Recherche":"Research","Éducation":"Education","Business":"Business"};
