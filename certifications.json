@@ -2073,7 +2073,32 @@
    "validityEn": "Enrolment open, course accessible until March 30, 2027",
    "logoUrl": "https://icon.horse/icon/gouvernement.lu",
    "validityType": "period"
+  },
+  {
+   "id": "nasa-arset-fundamentals-remote-sensing",
+   "title": "Fundamentals of Remote Sensing — NASA ARSET",
+   "titleEn": "Fundamentals of Remote Sensing — NASA ARSET",
+   "description": "Cours gratuit de la NASA (programme ARSET) sur les bases de la télédétection par satellite, en anglais et en espagnol. Compte ARSET gratuit requis, certificat gratuit après réussite des modules et de l’évaluation finale.",
+   "descriptionEn": "Free NASA course (ARSET program) on the fundamentals of satellite remote sensing, in English and Spanish. Free ARSET account required, free certificate after completing the modules and passing the final assessment.",
+   "category": "Recherche",
+   "issuer": "NASA ARSET",
+   "location": "En ligne",
+   "languages": [
+    "Anglais",
+    "Espagnol"
+   ],
+   "duration": "Environ 2 heures à son rythme",
+   "durationEn": "About 2 hours at your own pace",
+   "durationHours": 2,
+   "validity": "Gratuit, sans date limite publiée",
+   "validityEn": "Free, no published deadline",
+   "deadline": null,
+   "officialUrl": "https://www.earthdata.nasa.gov/learn/trainings/fundamentals-remote-sensing",
+   "verified": true,
+   "discoveredAt": "2026-12-28T10:42:00Z",
+   "logoUrl": "https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg",
+   "validityType": "indefinite"
   }
  ],
- "updatedAt": "2026-12-28T05:56:20Z"
+ "updatedAt": "2026-12-28T10:42:00Z"
 }
