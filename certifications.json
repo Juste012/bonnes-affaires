@@ -2656,7 +2656,67 @@
       "discoveredAt": "2026-12-29T12:20:47Z",
       "logoUrl": "https://icon.horse/icon/clickhouse.com",
       "validityType": "indefinite"
+    },
+    {
+      "id": "cisco-introduction-to-modern-ai",
+      "title": "Introduction to Modern AI",
+      "titleEn": "Introduction to Modern AI",
+      "description": "Cours d'introduction gratuit de Cisco Networking Academy pour apprendre les concepts de l'IA et pratiquer avec plus de 10 chatbots et outils d'IA, avec un badge numérique à la clé. Adapté aux débutants, sans programmation requise.",
+      "descriptionEn": "Free introductory Cisco Networking Academy course to learn AI concepts and practise with more than 10 AI chatbots and tools, with a digital badge on completion. Suitable for beginners, no programming required.",
+      "category": "IA",
+      "issuer": "Cisco",
+      "location": "En ligne",
+      "languages": [
+        "Anglais",
+        "Français"
+      ],
+      "duration": "Environ 6 heures",
+      "durationEn": "About 6 hours",
+      "durationHours": 6,
+      "validity": "Cours gratuit sans date limite annoncée, badge numérique inclus",
+      "validityEn": "Free course with no announced deadline, digital badge included",
+      "deadline": null,
+      "officialUrl": "https://www.netacad.com/courses/introduction-to-modern-ai/?courseLang=en-US",
+      "verified": true,
+      "discoveredAt": "2026-12-29T12:02:19Z",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cisco_logo_blue_2016.svg",
+      "validityType": "indefinite"
+    },
+    {
+      "id": "ibm-skillsbuild-artificial-intelligence-fundamentals",
+      "title": "Artificial Intelligence Fundamentals",
+      "titleEn": "Artificial Intelligence Fundamentals",
+      "description": "Badge numérique IBM SkillsBuild attestant des connaissances en IA : traitement du langage, vision par ordinateur, machine learning, deep learning, éthique de l'IA et applications. Pour les apprenants de tous niveaux qui veulent un premier titre IBM en IA.",
+      "descriptionEn": "IBM SkillsBuild digital badge attesting AI knowledge: natural language processing, computer vision, machine learning, deep learning, AI ethics and applications. For learners of all levels who want a first IBM credential in AI.",
+      "category": "IA",
+      "issuer": "IBM SkillsBuild",
+      "location": "En ligne",
+      "languages": [
+        "Anglais",
+        "Arabe",
+        "Portugais brésilien",
+        "Tchèque",
+        "Chinois traditionnel",
+        "Français",
+        "Allemand",
+        "Hindi",
+        "Indonésien",
+        "Japonais",
+        "Espagnol",
+        "Turc"
+      ],
+      "duration": "Plus de 10 heures",
+      "durationEn": "More than 10 hours",
+      "durationHours": 10,
+      "validity": "Gratuit via IBM SkillsBuild sans date limite annoncée, badge numérique inclus",
+      "validityEn": "Free through IBM SkillsBuild with no announced deadline, digital badge included",
+      "deadline": null,
+      "officialUrl": "https://skillsbuild.org/digital-credentials",
+      "verified": true,
+      "discoveredAt": "2026-12-29T12:02:19Z",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/IBM_logo.svg",
+      "validityType": "indefinite"
     }
   ],
-  "updatedAt": "2026-12-29T12:20:47Z"
+  "updatedAt": "2026-12-29T12:58:32Z"
 }
