@@ -2980,7 +2980,58 @@
       "deadline": null,
       "verified": true,
       "discoveredAt": "2026-12-29T20:18:59Z"
+    },
+    {
+      "id": "oracle-oci-foundations-associate",
+      "title": "Oracle Cloud Infrastructure Foundations Associate",
+      "titleEn": "Oracle Cloud Infrastructure Foundations Associate",
+      "description": "Certification Oracle de niveau fondation attestant des connaissances de base des services cloud OCI (compute, réseau, stockage, sécurité, gouvernance). Examen de 40 questions en 60 minutes, seuil de réussite 65 %, sans expérience technique préalable requise. Parcours de formation et examen gratuits.",
+      "descriptionEn": "Foundation-level Oracle certification covering the basics of OCI cloud services (compute, networking, storage, security, governance). 40-question, 60-minute exam, 65% pass mark, no prior technical experience required. Free learning path and exam.",
+      "category": "Cloud",
+      "issuer": "Oracle University",
+      "location": "En ligne",
+      "languages": [
+        "Anglais",
+        "Espagnol",
+        "Portugais",
+        "Japonais"
+      ],
+      "duration": "Examen de 60 minutes (40 questions)",
+      "durationEn": "60-minute exam (40 questions)",
+      "durationHours": null,
+      "validity": "Parcours de formation et examen gratuits sans date limite annoncée ; certification valable 24 mois, à renouveler.",
+      "validityEn": "Free learning path and exam with no announced deadline; certification valid for 24 months, renewable.",
+      "deadline": null,
+      "officialUrl": "https://education.oracle.com/oracle-cloud-infrastructure-foundations-associate/pexam_1Z0-1085-26",
+      "verified": true,
+      "discoveredAt": "2026-12-29T20:00:57Z",
+      "logoUrl": "https://icon.horse/icon/oracle.com",
+      "validityType": "period"
+    },
+    {
+      "id": "aws-serverless-demonstrated",
+      "title": "AWS Serverless Demonstrated",
+      "titleEn": "AWS Serverless Demonstrated",
+      "description": "Microcredential pratique AWS : évaluation chronométrée en environnement AWS réel sur Lambda, API Gateway, Step Functions et DynamoDB, sans QCM. Réussite récompensée par un badge Credly vérifiable, valable 12 mois ; convient plutôt avec une première expérience AWS.",
+      "descriptionEn": "Hands-on AWS microcredential: a timed assessment in a real AWS environment covering Lambda, API Gateway, Step Functions and DynamoDB, with no multiple-choice questions. Passing earns a verifiable Credly badge valid for 12 months; best suited if you already have some AWS experience.",
+      "category": "Cloud",
+      "issuer": "Amazon Web Services",
+      "location": "En ligne",
+      "languages": [
+        "Anglais"
+      ],
+      "duration": "Évaluation pratique chronométrée de 90 à 140 minutes",
+      "durationEn": "Timed hands-on assessment, 90 to 140 minutes",
+      "durationHours": 2,
+      "validity": "Microcredentials AWS gratuits sans abonnement Skill Builder, sans date limite annoncée ; badge valable 12 mois, nouvel essai après 25 jours en cas d'échec.",
+      "validityEn": "AWS microcredentials are free with no Skill Builder subscription and no announced deadline; badge valid for 12 months, retake after 25 days if you fail.",
+      "deadline": null,
+      "officialUrl": "https://builder.aws.com/content/3IyqxjV5zH9ryovJ5U9n3w5UEDP/unlock-real-world-cloud-skills-a-complete-guide-to-aws-free-microcredentials",
+      "verified": true,
+      "discoveredAt": "2026-12-29T20:00:57Z",
+      "logoUrl": "https://icon.horse/icon/aws.amazon.com",
+      "validityType": "period"
     }
   ],
-  "updatedAt": "2026-12-29T20:18:59Z"
+  "updatedAt": "2026-12-29T20:47:57Z"
 }
