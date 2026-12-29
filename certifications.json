@@ -2608,7 +2608,55 @@
       "discoveredAt": "2026-12-29T04:59:56Z",
       "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cisco_logo_blue_2016.svg",
       "validityType": "indefinite"
+    },
+    {
+      "id": "tcs-ion-yuva-ai-for-all",
+      "title": "YUVA AI for All — IndiaAI × TCS iON (certificat conjoint gratuit)",
+      "titleEn": "YUVA AI for All — IndiaAI × TCS iON (free joint certificate)",
+      "description": "Programme gratuit d’initiation à l’IA de l’IndiaAI Mission (ministère indien de l’Électronique et des TI) dispensé par TCS iON : six modules sur les fondements, applications, éthique et avenir de l’IA, avec des exemples indiens. Certificat numérique conjoint gratuit après 100 % de complétion, quiz et évaluation de fin de cours. Compte TCS iON requis, aucun prérequis technique.",
+      "descriptionEn": "Free AI literacy programme from the IndiaAI Mission (India’s Ministry of Electronics and IT) delivered by TCS iON: six modules on AI foundations, applications, ethics and future, with Indian examples. Free joint digital certificate after 100% completion, quizzes and the end-of-course assessment. TCS iON account required, no technical prerequisite.",
+      "category": "IA",
+      "issuer": "IndiaAI (MeitY) et TCS iON",
+      "location": "En ligne",
+      "languages": [
+        "Anglais"
+      ],
+      "duration": "Environ 4 à 5 heures, à son rythme (1 semaine)",
+      "durationEn": "About 4 to 5 hours, self-paced (1 week)",
+      "durationHours": 5,
+      "validity": "Certificat de complétion sans date d’expiration annoncée",
+      "validityEn": "Completion certificate with no announced expiry date",
+      "deadline": null,
+      "officialUrl": "https://www.tcsion.com/courses/yuva-ai/",
+      "verified": true,
+      "discoveredAt": "2026-12-29T12:20:47Z",
+      "logoUrl": "https://icon.horse/icon/tcsion.com",
+      "validityType": "indefinite"
+    },
+    {
+      "id": "clickhouse-certified-developer-code",
+      "title": "ClickHouse Certified Developer — examen de 200 $ annoncé gratuit avec le code HAPPYHOLIDAYS26 (non vérifié)",
+      "titleEn": "ClickHouse Certified Developer — $200 exam reported free with code HAPPYHOLIDAYS26 (unverified)",
+      "description": "ATTENTION, fiche non vérifiée : la page officielle ClickHouse affiche l’examen à 200 $ par tentative et ne mentionne aucun code. Un site tiers dit avoir testé le code HAPPYHOLIDAYS26 le 29 décembre 2026 avec un total ramené à 0 $, code annoncé valable jusqu’au 31 janvier 2027. Ne confirme l’inscription que si le total affiché est exactement 0 $ ; les achats sont non remboursables. Examen pratique de 2 h sur HackerRank (10 à 12 tâches, seuil 70 %, en anglais, webcam requise), tentative valable 365 jours après achat, badge Credly et certificat signable, certification sans expiration.",
+      "descriptionEn": "WARNING, unverified listing: the official ClickHouse page shows the exam at $200 per attempt and mentions no code. A third-party site says it tested code HAPPYHOLIDAYS26 on 29 December 2026 with the total reduced to $0, code reported valid until 31 January 2027. Only confirm registration if the displayed total is exactly $0; purchases are non-refundable. Two-hour hands-on exam on HackerRank (10 to 12 tasks, 70% pass mark, in English, webcam required), attempt valid 365 days after purchase, Credly badge and printable certificate, certification does not expire.",
+      "category": "Data",
+      "issuer": "ClickHouse",
+      "location": "En ligne",
+      "languages": [
+        "Anglais"
+      ],
+      "duration": "Examen pratique de 2 heures",
+      "durationEn": "Two-hour hands-on exam",
+      "durationHours": 2,
+      "validity": "Certification sans expiration une fois obtenue ; code annoncé jusqu’au 31 janvier 2027 (non confirmé à la source)",
+      "validityEn": "Certification does not expire once earned; code reported until 31 January 2027 (not confirmed at source)",
+      "deadline": "2027-01-31T23:59:59Z",
+      "officialUrl": "https://clickhouse.com/learn/certification",
+      "verified": false,
+      "discoveredAt": "2026-12-29T12:20:47Z",
+      "logoUrl": "https://icon.horse/icon/clickhouse.com",
+      "validityType": "indefinite"
     }
   ],
-  "updatedAt": "2026-12-29T05:54:08Z"
+  "updatedAt": "2026-12-29T12:20:47Z"
 }
