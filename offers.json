@@ -1,6 +1,69 @@
 {
   "offers": [
     {
+      "id": "google-labs-trusted-tester",
+      "product": "Google Labs Trusted Tester",
+      "title": "Candidature pour tester en avant-première les produits IA non publiés de Google",
+      "titleEn": "Apply to test Google's unreleased AI products early",
+      "tier": "B",
+      "category": "ia",
+      "conditions": "Candidature gratuite via le formulaire officiel Google Labs. La sélection n'est pas garantie : Google choisit un petit groupe de testeurs et peut demander des retours réguliers sous accord de confidentialité.",
+      "conditionsEn": "Free application through the official Google Labs form. Selection is not guaranteed: Google picks a small group of testers and may ask for regular feedback under a confidentiality agreement.",
+      "deadline": null,
+      "officialUrl": "https://labs.google/trusted-tester",
+      "verified": true,
+      "lifetimeFree": false,
+      "cardRequired": "no",
+      "idVerification": "unknown",
+      "autoRenew": "no",
+      "geoStatus": "unknown",
+      "newUsersOnly": "unknown",
+      "discoveredAt": "2026-12-29T17:41:02Z",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=google.com&sz=128"
+    },
+    {
+      "id": "openai-codex-for-open-source",
+      "product": "OpenAI Codex for Open Source",
+      "title": "6 mois de ChatGPT Pro gratuits pour les mainteneurs open source sélectionnés",
+      "titleEn": "6 months of ChatGPT Pro free for selected open-source maintainers",
+      "tier": "B",
+      "category": "ia",
+      "conditions": "Réservé aux mainteneurs principaux ou centraux de projets open source actifs et largement utilisés. Candidature gratuite sur le formulaire officiel OpenAI, sélection au cas par cas, aucune garantie. Crédits API et Codex Security possibles séparément.",
+      "conditionsEn": "For primary or core maintainers of active, widely used open-source projects. Free application on OpenAI's official form, case-by-case selection, no guarantee. API credits and Codex Security may be granted separately.",
+      "deadline": null,
+      "officialUrl": "https://openai.com/form/codex-for-oss",
+      "verified": true,
+      "lifetimeFree": false,
+      "cardRequired": "no",
+      "idVerification": "unknown",
+      "autoRenew": "no",
+      "geoStatus": "unknown",
+      "newUsersOnly": "unknown",
+      "discoveredAt": "2026-12-29T17:41:02Z",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=openai.com&sz=128"
+    },
+    {
+      "id": "claude-for-open-source-ultra",
+      "product": "Claude for Open Source",
+      "title": "6 mois de Claude Ultra gratuits pour les contributeurs open source éligibles",
+      "titleEn": "6 months of Claude Ultra free for eligible open-source contributors",
+      "tier": "B",
+      "category": "ia",
+      "conditions": "Réservé aux mainteneurs et contributeurs open source remplissant un des critères Anthropic (paquets très utilisés, committer d'un grand projet, 100+ PR fusionnées en 12 mois, 20+ contributeurs externes, ou infrastructure critique). Compte GitHub d'au moins 2 ans et activité récente requis, sélection sans garantie.",
+      "conditionsEn": "For open-source maintainers and contributors meeting one of Anthropic's criteria (widely used packages, committer on a major project, 100+ merged PRs in 12 months, 20+ outside contributors, or critical infrastructure). GitHub account at least 2 years old and recent activity required, selection not guaranteed.",
+      "deadline": null,
+      "officialUrl": "https://claude.com/contact-sales/claude-for-oss",
+      "verified": true,
+      "lifetimeFree": false,
+      "cardRequired": "no",
+      "idVerification": "unknown",
+      "autoRenew": "no",
+      "geoStatus": "unknown",
+      "newUsersOnly": "unknown",
+      "discoveredAt": "2026-12-29T17:41:02Z",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=claude.com&sz=128"
+    },
+    {
       "autoRenew": "no",
       "cardRequired": "no",
       "category": "api_tokens",
@@ -1450,5 +1513,5 @@
       "logoUrl": "https://icon.horse/icon/store.steampowered.com"
     }
   ],
-  "updatedAt": "2026-12-29T12:58:32Z"
+  "updatedAt": "2026-12-29T17:43:30Z"
 }
