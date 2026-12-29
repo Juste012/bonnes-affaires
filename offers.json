@@ -1511,7 +1511,49 @@
       "newUsersOnly": "no",
       "discoveredAt": "2026-12-29T12:02:19Z",
       "logoUrl": "https://icon.horse/icon/store.steampowered.com"
+    },
+    {
+      "id": "epic-the-survivalists",
+      "product": "Epic Games Store — The Survivalists",
+      "title": "Jeu The Survivalists gratuit à conserver, jusqu'au 30 décembre 16 h UTC",
+      "titleEn": "The Survivalists free to keep, until December 30 at 16:00 UTC",
+      "tier": "A",
+      "category": "jeux",
+      "conditions": "Jeu mystère des fêtes Epic n° 14 (jeu de base, sans extensions) : gratuit à réclamer avant le 30 décembre 2026 à 16 h UTC (16 h à Abidjan), puis conservé dans la bibliothèque. Compte Epic gratuit, commande à 0, sans carte. Version Windows, survie coopérative de Team17.",
+      "conditionsEn": "Epic holiday mystery game #14 (base game, no add-ons): free to claim before December 30, 2026 at 16:00 UTC, then kept in your library. Free Epic account, $0 checkout, no card. Windows version, co-op survival by Team17.",
+      "deadline": "2026-12-30T16:00:00Z",
+      "officialUrl": "https://store.epicgames.com/p/the-survivalists",
+      "verified": true,
+      "lifetimeFree": true,
+      "cardRequired": "no",
+      "idVerification": "unknown",
+      "autoRenew": "no",
+      "geoStatus": "unknown",
+      "newUsersOnly": "no",
+      "discoveredAt": "2026-12-29T20:18:59Z",
+      "logoUrl": "https://icon.horse/icon/epicgames.com"
+    },
+    {
+      "id": "openorange-sunport-essai",
+      "product": "OpenOrange Sunport",
+      "title": "Essai gratuit Sunport : espace IA privé avec crédit modèles, sans carte",
+      "titleEn": "Free Sunport trial: private AI workspace with model credit, no card",
+      "tier": "B",
+      "category": "plateformes_limite",
+      "conditions": "Nouveaux comptes : vérification gratuite via GitHub, Apple, X ou carte (sans débit) pour démarrer l'essai, crédit d'essai pour une sélection de modèles fournis et la recherche web, petites machines en réseau privé. Le montant du crédit et la durée ne sont pas publiés sur la page officielle des prix : vérifier le solde dans la facturation du Sunport avant tout usage, et ne pas recharger par erreur. Sans renouvellement automatique annoncé.",
+      "conditionsEn": "New accounts: free verification via GitHub, Apple, X or a card (no charge) to start the trial, trial credit for a set of provided models and web search, small machines in a private network. The credit amount and trial length are not published on the official pricing page: check the balance in Sunport billing before use, and do not top up by mistake. No auto-renewal announced.",
+      "deadline": null,
+      "officialUrl": "https://openorange.ai/pricing/",
+      "verified": true,
+      "lifetimeFree": false,
+      "cardRequired": "no",
+      "idVerification": "yes",
+      "autoRenew": "no",
+      "geoStatus": "unknown",
+      "newUsersOnly": "yes",
+      "discoveredAt": "2026-12-29T20:18:59Z",
+      "logoUrl": "https://icon.horse/icon/openorange.ai"
     }
   ],
-  "updatedAt": "2026-12-29T17:43:30Z"
+  "updatedAt": "2026-12-29T20:18:59Z"
 }
