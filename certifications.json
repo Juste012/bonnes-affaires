@@ -1,6 +1,30 @@
 {
   "certifications": [
     {
+      "id": "politecnico-milano-technologies-platforms-ai",
+      "title": "Technologies and platforms for Artificial Intelligence",
+      "titleEn": "Technologies and platforms for Artificial Intelligence",
+      "description": "MOOC gratuit du Politecnico di Milano sur les technologies matérielles et les plateformes de machine et deep learning, environ 8 heures en anglais : Open Badge gratuit après au moins 60 % au quiz final et le questionnaire de fin.",
+      "descriptionEn": "Free Politecnico di Milano MOOC on hardware technologies and machine/deep learning platforms, about 8 hours in English: free Open Badge after scoring at least 60% on the final quiz and completing the final survey.",
+      "category": "IA",
+      "issuer": "Politecnico di Milano (POK)",
+      "location": "En ligne",
+      "languages": [
+        "Anglais"
+      ],
+      "duration": "Environ 8 heures",
+      "durationEn": "About 8 hours",
+      "durationHours": 8,
+      "validity": "Badge valable indéfiniment, sans date limite publiée",
+      "validityEn": "Badge valid indefinitely, no published deadline",
+      "deadline": null,
+      "officialUrl": "https://www.pok.polimi.it/course/view.php?id=9",
+      "verified": true,
+      "discoveredAt": "2026-12-29T18:14:50Z",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=polimi.it&sz=128",
+      "validityType": "indefinite"
+    },
+    {
       "id": "open-university-mses-academy-of-money",
       "title": "MSE's Academy of Money",
       "titleEn": "MSE's Academy of Money",
@@ -2742,5 +2766,5 @@
       "validityType": "indefinite"
     }
   ],
-  "updatedAt": "2026-12-29T13:15:00Z"
+  "updatedAt": "2026-12-29T18:16:00Z"
 }
