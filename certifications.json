@@ -1,6 +1,30 @@
 {
   "certifications": [
     {
+      "id": "open-university-mses-academy-of-money",
+      "title": "MSE's Academy of Money",
+      "titleEn": "MSE's Academy of Money",
+      "description": "Cours gratuit de finances personnelles de l'Open University avec MoneySavingExpert, en 6 sessions d'environ 2 heures : badge numérique et attestation de participation gratuits après réussite du quiz final, sans être étudiant.",
+      "descriptionEn": "Free personal-finance course from The Open University with MoneySavingExpert, in 6 sessions of about 2 hours: free digital badge and statement of participation after passing the final quiz, open to non-students.",
+      "category": "Finance",
+      "issuer": "The Open University (OpenLearn) / MoneySavingExpert",
+      "location": "En ligne",
+      "languages": [
+        "Anglais"
+      ],
+      "duration": "Environ 12 heures",
+      "durationEn": "About 12 hours",
+      "durationHours": 12,
+      "validity": "Badge et attestation valables indéfiniment, sans date limite publiée",
+      "validityEn": "Badge and statement valid indefinitely, no published deadline",
+      "deadline": null,
+      "officialUrl": "https://www.open.edu/openlearn/money-business/mses-academy-money",
+      "verified": true,
+      "discoveredAt": "2026-12-29T13:13:00Z",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=open.ac.uk&sz=128",
+      "validityType": "indefinite"
+    },
+    {
       "category": "IA",
       "deadline": "2027-03-30T14:59:00Z",
       "description": "Cours en ligne de 5 semaines sur les fondements de l’IA, ses usages industriels et ses impacts sociétaux. Certificat et badge numérique si le score atteint au moins 60 % aux quiz et au devoir final.",
@@ -2718,5 +2742,5 @@
       "validityType": "indefinite"
     }
   ],
-  "updatedAt": "2026-12-29T12:58:32Z"
+  "updatedAt": "2026-12-29T13:15:00Z"
 }
