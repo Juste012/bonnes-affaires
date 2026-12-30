@@ -3031,7 +3031,79 @@
       "discoveredAt": "2026-12-29T20:00:57Z",
       "logoUrl": "https://icon.horse/icon/aws.amazon.com",
       "validityType": "period"
+    },
+    {
+      "id": "elevenlabs-elevenagents-101",
+      "title": "ElevenAgents 101 — ElevenLabs Academy",
+      "titleEn": "ElevenAgents 101 — ElevenLabs Academy",
+      "description": "Cours gratuit ElevenLabs Academy ouvert à tous le 21 décembre 2026 : concevoir, construire et déployer des agents conversationnels ElevenLabs en 8 modules et 28 leçons (voix, instructions, base de connaissances, outils, tests, déploiement), avec contrôle de connaissances par module. Certificat gratuit à ajouter à la section Licenses & Certifications de LinkedIn. Compte ElevenLabs gratuit requis ; l'usage réel des agents au-delà du plan gratuit est facturé en minutes.",
+      "descriptionEn": "Free ElevenLabs Academy course opened to everyone on 21 December 2026: design, build and deploy ElevenLabs conversational agents in 8 modules and 28 lessons (voice, instructions, knowledge base, tools, testing, deployment), with a knowledge check per module. Free certificate to add to LinkedIn's Licenses & Certifications section. Free ElevenLabs account required; real agent usage beyond the free plan is billed in minutes.",
+      "category": "IA",
+      "issuer": "ElevenLabs",
+      "duration": "8 modules, 28 leçons, à son rythme",
+      "durationEn": "8 modules, 28 lessons, self-paced",
+      "durationHours": null,
+      "validity": "Cours et certificat gratuits, sans date limite annoncée",
+      "validityEn": "Free course and certificate, no announced deadline",
+      "officialUrl": "https://elevenlabs.io/blog/elevenlabs-academy",
+      "logoUrl": "https://icon.horse/icon/elevenlabs.io",
+      "validityType": "indefinite",
+      "location": "En ligne",
+      "languages": [
+        "Anglais"
+      ],
+      "deadline": null,
+      "verified": true,
+      "discoveredAt": "2026-12-30T05:17:41Z"
+    },
+    {
+      "id": "harvard-cs50-business",
+      "title": "CS50's Computer Science for Business — Harvard",
+      "titleEn": "CS50's Computer Science for Business — Harvard",
+      "description": "Variante CS50 pour managers et fondateurs, en 9 semaines à son rythme : cloud, réseaux, vie privée, sécurité, web et mobile, pour décider en technologie sans être technicien. Certificat CS50 gratuit de Harvard avec au moins 70 % à chaque devoir requis, compte edX gratuit pour soumettre les travaux. Le certificat vérifié edX est payant et distinct ; aucun des deux n'est une offre académique accréditée. Échéance globale : 30 juin 2027.",
+      "descriptionEn": "CS50 variant for managers and founders, 9 weeks self-paced: cloud, networking, privacy, security, web and mobile, to make technology decisions without being a technologist. Free Harvard CS50 Certificate with at least 70% on every required assignment, free edX account to submit work. The edX verified certificate is paid and separate; neither is an accredited academic offering. Overall deadline: 30 June 2027.",
+      "category": "Business",
+      "issuer": "Harvard University (CS50)",
+      "duration": "9 semaines à son rythme",
+      "durationEn": "9 weeks, self-paced",
+      "durationHours": null,
+      "validity": "Cours et certificat CS50 gratuits ; terminer avant le 30 juin 2027",
+      "validityEn": "Free course and CS50 certificate; finish by 30 June 2027",
+      "deadline": "2027-06-30",
+      "officialUrl": "https://cs50.harvard.edu/business",
+      "logoUrl": "https://icon.horse/icon/harvard.edu",
+      "validityType": "deadline",
+      "location": "En ligne",
+      "languages": [
+        "Anglais"
+      ],
+      "verified": true,
+      "discoveredAt": "2026-12-30T05:17:41Z"
+    },
+    {
+      "id": "brevo-email-marketing",
+      "title": "Certification for Email Marketing — Brevo Academy",
+      "titleEn": "Certification for Email Marketing — Brevo Academy",
+      "description": "Certification gratuite Brevo Academy en marketing par e-mail, niveau débutant, environ 2 heures : 8 modules, 63 vidéos, 62 questions et 4 eBooks, de la délivrabilité aux tests A/B et au RGPD. Certificat d'expert personnel gratuit après l'examen final, compte Brevo Academy gratuit requis. Les vidéos de démonstration utilisent l'outil Brevo.",
+      "descriptionEn": "Free Brevo Academy email marketing certification, beginner level, about 2 hours: 8 modules, 63 videos, 62 questions and 4 eBooks, from deliverability to A/B testing and GDPR. Free personal expert certificate after the final exam, free Brevo Academy account required. Demo videos use the Brevo tool.",
+      "category": "Marketing",
+      "issuer": "Brevo Academy",
+      "duration": "Environ 2 heures à son rythme",
+      "durationEn": "About 2 hours, self-paced",
+      "durationHours": 2,
+      "validity": "Cours et certificat gratuits, sans date limite annoncée",
+      "validityEn": "Free course and certificate, no announced deadline",
+      "officialUrl": "https://academy.brevo.com/course/email-marketing-course-english",
+      "logoUrl": "https://icon.horse/icon/brevo.com",
+      "validityType": "indefinite",
+      "location": "En ligne",
+      "languages": [
+        "Anglais"
+      ],
+      "deadline": null,
+      "verified": true,
+      "discoveredAt": "2026-12-30T05:17:41Z"
     }
   ],
-  "updatedAt": "2026-12-29T20:47:57Z"
+  "updatedAt": "2026-12-30T05:17:41Z"
 }
