@@ -3103,7 +3103,54 @@
       "deadline": null,
       "verified": true,
       "discoveredAt": "2026-12-30T05:17:41Z"
+    },
+    {
+      "id": "caltech-ctme-ai-tools-for-everyone",
+      "title": "AI Tools for Everyone: A Hands-On Learning Lab (Online)",
+      "titleEn": "AI Tools for Everyone: A Hands-On Learning Lab (Online)",
+      "description": "Certificat de fin de cours gratuit de Caltech CTME attestant une pratique des outils IA du quotidien (ChatGPT, Claude, Gemini, NotebookLM, Perplexity) pour le travail et les études. Aucun prérequis technique, cours en ligne à son rythme sur quatre semaines.",
+      "descriptionEn": "Free Caltech CTME course completion certificate covering hands-on use of everyday AI tools (ChatGPT, Claude, Gemini, NotebookLM, Perplexity) for work and study. No technical prerequisites, self-paced online course over four weeks.",
+      "category": "IA",
+      "issuer": "Caltech CTME",
+      "location": "Pasadena, Californie, États-Unis",
+      "languages": [],
+      "duration": "4 semaines, à son rythme",
+      "durationEn": "4 weeks, self-paced",
+      "durationHours": null,
+      "validity": "Cours gratuit sans date limite annoncée sur la page officielle ; certificat de fin de cours inclus, sans crédit académique",
+      "validityEn": "Free course with no deadline announced on the official page; completion certificate included, with no academic credit",
+      "deadline": null,
+      "officialUrl": "https://ctme.caltech.edu/artificial-intelligence-tools-for-everyone-online.html",
+      "verified": true,
+      "discoveredAt": "2026-12-30T05:04:03Z",
+      "logoUrl": "https://icon.horse/icon/caltech.edu",
+      "validityType": "indefinite"
+    },
+    {
+      "id": "hp-life-ai-for-business-professionals",
+      "title": "AI for Business Professionals",
+      "titleEn": "AI for Business Professionals",
+      "description": "Certificat de fin de cours gratuit HP LIFE sur l'usage de l'IA en entreprise : choix d'outils, prompts efficaces, plan d'intégration et usage éthique. Adapté aux étudiants, entrepreneurs et professionnels.",
+      "descriptionEn": "Free HP LIFE course completion certificate on using AI in business: choosing tools, effective prompts, an integration plan and ethical use. Suited to students, entrepreneurs and professionals.",
+      "category": "IA",
+      "issuer": "HP Foundation, HP LIFE",
+      "location": "En ligne",
+      "languages": [
+        "Français",
+        "Anglais"
+      ],
+      "duration": "Non précisée",
+      "durationEn": "Not specified",
+      "durationHours": null,
+      "validity": "Gratuit sans date limite annoncée ; certificat de fin de cours pour chaque cours terminé, non accrédité",
+      "validityEn": "Free with no announced deadline; completion certificate for each finished course, not accredited",
+      "deadline": null,
+      "officialUrl": "https://www.life-global.org/course/423-ai-",
+      "verified": true,
+      "discoveredAt": "2026-12-30T05:04:03Z",
+      "logoUrl": "https://icon.horse/icon/hp.com",
+      "validityType": "indefinite"
     }
   ],
-  "updatedAt": "2026-12-30T05:17:41Z"
+  "updatedAt": "2026-12-30T05:54:08Z"
 }
