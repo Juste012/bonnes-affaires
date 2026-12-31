@@ -3611,7 +3611,33 @@
       "discoveredAt": "2026-12-31T04:59:11Z",
       "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cisco_logo_blue_2016.svg",
       "validityType": "indefinite"
+    },
+    {
+      "id": "certiprof-ai-foundation-microcredential",
+      "title": "AI Foundation Microcredential (AIFM)",
+      "titleEn": "AI Foundation Microcredential (AIFM)",
+      "description": "Micro-certification CertiProf de culture IA : 100 concepts essentiels en 8 dimensions, e-learning d'environ 2 heures puis examen en ligne de 20 questions en 30 minutes (80 % pour réussir, reprises illimitées). Formation, examen, certificat et badge numérique entièrement gratuits pour 200 000 candidats, offre se terminant le 31 décembre 2026 selon la page officielle. Aucun prérequis, en anglais, espagnol ou portugais brésilien.",
+      "descriptionEn": "CertiProf AI literacy microcredential: 100 essential concepts across 8 dimensions, about 2 hours of e-learning then a 20-question, 30-minute online exam (80% to pass, unlimited retakes). Training, exam, certificate and digital badge entirely free for 200,000 candidates, offer ending 31 December 2026 per the official page. No prerequisites, in English, Spanish or Brazilian Portuguese.",
+      "category": "IA",
+      "issuer": "CertiProf",
+      "location": "En ligne",
+      "languages": [
+        "Anglais",
+        "Espagnol",
+        "Portugais"
+      ],
+      "duration": "Environ 2 h 30 (e-learning 2 h + examen 30 min)",
+      "durationEn": "About 2.5 hours (2 h e-learning + 30 min exam)",
+      "durationHours": 2.5,
+      "validity": "Certificat et badge valables 1 an ; gratuité de l'examen jusqu'au 31 décembre 2026",
+      "validityEn": "Certificate and badge valid for 1 year; free exam until 31 December 2026",
+      "deadline": "2026-12-31T23:59:00Z",
+      "officialUrl": "https://certiprof.com/pages/ai-foundation-microcredential",
+      "verified": true,
+      "discoveredAt": "2026-12-31T12:20:00Z",
+      "logoUrl": "https://icon.horse/icon/certiprof.com",
+      "validityType": "period"
     }
   ],
-  "updatedAt": "2026-12-31T05:54:08Z"
+  "updatedAt": "2026-12-31T12:20:00Z"
 }
