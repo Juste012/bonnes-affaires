@@ -3661,7 +3661,79 @@
       "discoveredAt": "2026-12-31T12:01:55Z",
       "logoUrl": "https://icon.horse/icon/newrelic.com",
       "validityType": "indefinite"
+    },
+    {
+      "id": "neo4j-generative-ai-certification",
+      "title": "Neo4j & Generative AI Certification",
+      "titleEn": "Neo4j & Generative AI Certification",
+      "description": "Examen gratuit Neo4j GraphAcademy sur le RAG, la recherche vectorielle, les graphes de connaissances, neo4j-graphrag et les outils MCP. Certificat hébergé sur GraphAcademy avec URL de vérification partageable, documentation Neo4j consultable pendant l'examen.",
+      "descriptionEn": "Free Neo4j GraphAcademy exam on RAG, vector search, knowledge graphs, neo4j-graphrag and MCP tools. Certificate hosted on GraphAcademy with a shareable verification URL; Neo4j documentation may be consulted during the exam.",
+      "category": "IA",
+      "issuer": "Neo4j GraphAcademy",
+      "location": "En ligne",
+      "languages": [
+        "Anglais"
+      ],
+      "duration": "Examen en ligne d'1 heure, 50 questions, 80 % pour réussir",
+      "durationEn": "1-hour online exam, 50 questions, 80% to pass",
+      "durationHours": 1,
+      "validity": "Certification gratuite sans date limite annoncée sur la page officielle ; elle n'expire pas formellement (recertification recommandée tous les deux ans), reprises gratuites après 24 h d'attente",
+      "validityEn": "Free certification with no deadline announced on the official page; it does not formally expire (re-certifying every two years is recommended), free retakes after a 24-hour wait",
+      "deadline": null,
+      "officialUrl": "https://graphacademy.neo4j.com/certifications",
+      "verified": true,
+      "discoveredAt": "2026-12-31T20:15:00Z",
+      "logoUrl": "https://icon.horse/icon/neo4j.com",
+      "validityType": "indefinite"
+    },
+    {
+      "id": "neo4j-certified-professional",
+      "title": "Neo4j Certified Professional",
+      "titleEn": "Neo4j Certified Professional",
+      "description": "Examen gratuit Neo4j GraphAcademy couvrant Cypher, la modélisation de données en graphe, l'import, les index et le développement avec les drivers. Certificat hébergé sur GraphAcademy avec URL de vérification partageable.",
+      "descriptionEn": "Free Neo4j GraphAcademy exam covering Cypher, graph data modelling, importing, indexes and driver development. Certificate hosted on GraphAcademy with a shareable verification URL.",
+      "category": "Développement",
+      "issuer": "Neo4j GraphAcademy",
+      "location": "En ligne",
+      "languages": [
+        "Anglais"
+      ],
+      "duration": "Examen en ligne d'1 heure, 80 questions, 80 % pour réussir",
+      "durationEn": "1-hour online exam, 80 questions, 80% to pass",
+      "durationHours": 1,
+      "validity": "Certification gratuite sans date limite annoncée sur la page officielle ; elle n'expire pas formellement (recertification recommandée tous les deux ans), reprises gratuites après 24 h d'attente",
+      "validityEn": "Free certification with no deadline announced on the official page; it does not formally expire (re-certifying every two years is recommended), free retakes after a 24-hour wait",
+      "deadline": null,
+      "officialUrl": "https://graphacademy.neo4j.com/certifications",
+      "verified": true,
+      "discoveredAt": "2026-12-31T20:15:00Z",
+      "logoUrl": "https://icon.horse/icon/neo4j.com",
+      "validityType": "indefinite"
+    },
+    {
+      "id": "neo4j-graph-data-science-certification",
+      "title": "Neo4j Graph Data Science Certification",
+      "titleEn": "Neo4j Graph Data Science Certification",
+      "description": "Examen gratuit Neo4j GraphAcademy sur les algorithmes GDS, les projections de graphes et les workflows d'analyse dans Neo4j. Certificat hébergé sur GraphAcademy avec URL de vérification partageable.",
+      "descriptionEn": "Free Neo4j GraphAcademy exam on GDS algorithms, graph projections and analytics workflows in Neo4j. Certificate hosted on GraphAcademy with a shareable verification URL.",
+      "category": "Data",
+      "issuer": "Neo4j GraphAcademy",
+      "location": "En ligne",
+      "languages": [
+        "Anglais"
+      ],
+      "duration": "Examen en ligne d'1 heure, 50 questions, 80 % pour réussir",
+      "durationEn": "1-hour online exam, 50 questions, 80% to pass",
+      "durationHours": 1,
+      "validity": "Certification gratuite sans date limite annoncée sur la page officielle ; elle n'expire pas formellement (recertification recommandée tous les deux ans), reprises gratuites après 24 h d'attente",
+      "validityEn": "Free certification with no deadline announced on the official page; it does not formally expire (re-certifying every two years is recommended), free retakes after a 24-hour wait",
+      "deadline": null,
+      "officialUrl": "https://graphacademy.neo4j.com/certifications",
+      "verified": true,
+      "discoveredAt": "2026-12-31T20:15:00Z",
+      "logoUrl": "https://icon.horse/icon/neo4j.com",
+      "validityType": "indefinite"
     }
   ],
-  "updatedAt": "2026-12-31T12:58:29Z"
+  "updatedAt": "2026-12-31T20:15:00Z"
 }

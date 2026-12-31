@@ -2435,7 +2435,28 @@
       "newUsersOnly": "no",
       "discoveredAt": "2026-12-31T12:20:00Z",
       "logoUrl": "https://icon.horse/icon/aomeitech.com"
+    },
+    {
+      "id": "epic-payday-3",
+      "product": "Epic Games Store — PAYDAY 3",
+      "title": "PAYDAY 3 gratuit à garder sur Epic Games Store jusqu'au 7 janvier 2027",
+      "titleEn": "PAYDAY 3 free to keep on Epic Games Store until 7 January 2027",
+      "tier": "A",
+      "category": "jeux",
+      "conditions": "Jeu complet gratuit affiché sur la page officielle des jeux gratuits Epic le 31 décembre 2026 au soir (« Gratuit jusqu'au 7 janv. à 16:00 », heure d'Abidjan), à ajouter à la bibliothèque avant le 7 janvier 2027 à 16 h UTC. Compte Epic gratuit requis, sans carte ; vérification d'âge sur la fiche (jeu classé mature), connexion Internet requise pour jouer, Windows. Vérifier le total 0,00 avant de confirmer.",
+      "conditionsEn": "Full game shown free on Epic's official free-games page on the evening of 31 December 2026 (\"Free until 7 Jan at 16:00\", Abidjan time), to add to your library before 7 January 2027 at 16:00 UTC. Free Epic account required, no card; age check on the listing (mature-rated game), internet connection required to play, Windows. Check the 0.00 total before confirming.",
+      "deadline": "2027-01-07T16:00:00Z",
+      "officialUrl": "https://store.epicgames.com/p/payday-3",
+      "verified": true,
+      "lifetimeFree": true,
+      "cardRequired": "no",
+      "idVerification": "unknown",
+      "autoRenew": "no",
+      "geoStatus": "unknown",
+      "newUsersOnly": "no",
+      "discoveredAt": "2026-12-31T20:15:00Z",
+      "logoUrl": "https://icon.horse/icon/epicgames.com"
     }
   ],
-  "updatedAt": "2026-12-31T12:20:00Z"
+  "updatedAt": "2026-12-31T20:15:00Z"
 }
