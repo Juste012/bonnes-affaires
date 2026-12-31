@@ -3637,7 +3637,31 @@
       "discoveredAt": "2026-12-31T12:20:00Z",
       "logoUrl": "https://icon.horse/icon/certiprof.com",
       "validityType": "period"
+    },
+    {
+      "id": "new-relic-apm-practitioner-ai-monitoring",
+      "title": "APM Practitioner - AI Monitoring for APM",
+      "titleEn": "APM Practitioner - AI Monitoring for APM",
+      "description": "Examen gratuit de New Relic qui atteste la capacité à activer et exploiter la supervision IA dans APM : appels de modèles, coûts en tokens, agents et protection des données sensibles. Pour les développeurs d'applications LLM, SRE et profils DevOps.",
+      "descriptionEn": "Free New Relic exam showing you can enable and use AI monitoring in APM: model calls, token costs, agents and sensitive data protection. For LLM application developers, SREs and DevOps profiles.",
+      "category": "IA",
+      "issuer": "New Relic",
+      "location": "En ligne",
+      "languages": [
+        "Anglais"
+      ],
+      "duration": "Examen en ligne de 45 minutes, 18 questions, 70 % pour réussir",
+      "durationEn": "45-minute online exam, 18 questions, 70% to pass",
+      "durationHours": 0.75,
+      "validity": "Examen gratuit sans date limite annoncée sur la page officielle ; cinquième examen du parcours New Relic Verified APM Practitioner, lui aussi composé d'examens gratuits",
+      "validityEn": "Free exam with no deadline announced on the official page; fifth exam in the New Relic Verified APM Practitioner path, also made up of free exams",
+      "deadline": null,
+      "officialUrl": "https://learn.newrelic.com/apm-practitioner-ai-monitoring-for-apm",
+      "verified": true,
+      "discoveredAt": "2026-12-31T12:01:55Z",
+      "logoUrl": "https://icon.horse/icon/newrelic.com",
+      "validityType": "indefinite"
     }
   ],
-  "updatedAt": "2026-12-31T12:20:00Z"
+  "updatedAt": "2026-12-31T12:58:29Z"
 }
