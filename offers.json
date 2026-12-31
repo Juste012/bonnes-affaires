@@ -2456,7 +2456,28 @@
       "newUsersOnly": "no",
       "discoveredAt": "2026-12-31T20:15:00Z",
       "logoUrl": "https://icon.horse/icon/epicgames.com"
+    },
+    {
+      "id": "bazaarlink-api-llm-gratuite",
+      "product": "BazaarLink",
+      "title": "API LLM gratuite BazaarLink : 5 modèles, 60 unités pondérées par jour, sans carte",
+      "titleEn": "Free BazaarLink LLM API: 5 models, 60 weighted units per day, no card",
+      "tier": "B",
+      "category": "api_tokens",
+      "conditions": "Créez un compte BazaarLink et une clé API gratuite, puis appelez un modèle :free (Qwen3.7 Flash, DeepSeek Flash, Nemotron 3.5 Lightning…) via l'endpoint compatible OpenAI. Limite partagée : 10 requêtes/minute et 60 unités pondérées par jour sans solde, réinitialisée à minuit UTC ; passerelle partagée, ne pas y envoyer de contenu sensible.",
+      "conditionsEn": "Create a BazaarLink account and a free API key, then call a :free model (Qwen3.7 Flash, DeepSeek Flash, Nemotron 3.5 Lightning…) through the OpenAI-compatible endpoint. Shared limit: 10 requests/minute and 60 weighted units per day with no balance, reset at midnight UTC; shared gateway, do not send sensitive content through it.",
+      "deadline": null,
+      "officialUrl": "https://bazaarlink.ai/free",
+      "verified": true,
+      "lifetimeFree": true,
+      "cardRequired": "no",
+      "idVerification": "unknown",
+      "autoRenew": "no",
+      "geoStatus": "unknown",
+      "newUsersOnly": "no",
+      "discoveredAt": "2026-12-31T20:03:04Z",
+      "logoUrl": "https://icon.horse/icon/bazaarlink.ai"
     }
   ],
-  "updatedAt": "2026-12-31T20:15:00Z"
+  "updatedAt": "2026-12-31T20:45:58Z"
 }

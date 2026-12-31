@@ -3733,7 +3733,127 @@
       "discoveredAt": "2026-12-31T20:15:00Z",
       "logoUrl": "https://icon.horse/icon/neo4j.com",
       "validityType": "indefinite"
+    },
+    {
+      "id": "oracle-multicloud-foundations-associate",
+      "title": "Oracle Multicloud Foundations Associate",
+      "titleEn": "Oracle Multicloud Foundations Associate",
+      "description": "Certification Oracle de niveau Foundations sur les concepts multicloud et Oracle AI Database sur AWS, Azure et Google Cloud. Pour débutants cloud et profils techniques ou non, sans expérience pratique requise ; examen de 40 questions en 60 minutes, seuil 65 %.",
+      "descriptionEn": "Oracle Foundations-level certification on multicloud concepts and Oracle AI Database on AWS, Azure and Google Cloud. For cloud beginners and technical or non-technical profiles, no hands-on experience required; 40-question exam in 60 minutes, 65% to pass.",
+      "category": "Cloud",
+      "issuer": "Oracle University",
+      "location": "En ligne",
+      "languages": [
+        "Anglais"
+      ],
+      "duration": "Environ 7 h 30 de cours, examen d'1 heure",
+      "durationEn": "About 7.5 hours of training, 1-hour exam",
+      "durationHours": 8.5,
+      "validity": "Cours et certification Foundations gratuits sans date limite annoncée ; certification valable 24 mois une fois obtenue",
+      "validityEn": "Free Foundations training and certification with no announced deadline; certification valid for 24 months once earned",
+      "deadline": null,
+      "officialUrl": "https://blogs.oracle.com/oracleuniversity/oracle-multicloud-foundations-associate-training-and-certification-now-available",
+      "verified": true,
+      "discoveredAt": "2026-12-31T20:03:04Z",
+      "logoUrl": "https://icon.horse/icon/oracle.com",
+      "validityType": "period"
+    },
+    {
+      "id": "saylor-prdv004-spreadsheets",
+      "title": "PRDV004: Spreadsheets — Saylor University",
+      "titleEn": "PRDV004: Spreadsheets — Saylor University",
+      "description": "Certificat de fin de cours Saylor sur les tableurs Excel et Google Sheets : cellules, formules, conception et usages pratiques. Pour débutants voulant une preuve gratuite de compétences bureautiques ; examen final gratuit à réussir à 70 % minimum.",
+      "descriptionEn": "Saylor course-completion certificate on Excel and Google Sheets spreadsheets: cells, formulas, design and practical uses. For beginners who want free proof of office skills; free final exam to pass with at least 70%.",
+      "category": "Data",
+      "issuer": "Saylor University",
+      "location": "En ligne",
+      "languages": [
+        "Anglais"
+      ],
+      "duration": "Environ 5 heures",
+      "durationEn": "About 5 hours",
+      "durationHours": 5,
+      "validity": "Cours, examen final et certificat gratuits, sans date limite annoncée",
+      "validityEn": "Free course, final exam and certificate, no announced deadline",
+      "deadline": null,
+      "officialUrl": "https://learn.saylor.org/course/prdv004",
+      "verified": true,
+      "discoveredAt": "2026-12-31T20:03:04Z",
+      "logoUrl": "https://icon.horse/icon/saylor.org",
+      "validityType": "indefinite"
+    },
+    {
+      "id": "openlearn-english-skills-for-learning",
+      "title": "English: skills for learning — OpenLearn",
+      "titleEn": "English: skills for learning — OpenLearn",
+      "description": "Cours OpenLearn de l'Open University pour développer la lecture et l'écriture académiques en anglais, avec badge numérique gratuit et attestation de participation téléchargeable. Pour étudiants et futurs étudiants ; badge obtenu en terminant le cours et en réussissant les quiz.",
+      "descriptionEn": "OpenLearn course from The Open University to build academic reading and writing skills in English, with a free digital badge and downloadable statement of participation. For students and future students; badge earned by completing the course and passing the quizzes.",
+      "category": "Éducation",
+      "issuer": "The Open University (OpenLearn)",
+      "location": "En ligne",
+      "languages": [
+        "Anglais"
+      ],
+      "duration": "Environ 8 semaines à 3 h par semaine",
+      "durationEn": "About 8 weeks at 3 hours per week",
+      "durationHours": 24,
+      "validity": "Cours, badge et attestation gratuits, sans date limite annoncée ; le badge n'est pas un crédit universitaire",
+      "validityEn": "Free course, badge and statement, no announced deadline; the badge is not university credit",
+      "deadline": null,
+      "officialUrl": "https://www.open.edu/openlearn/education-development/english-skills-learning/?active-tab=review-tab",
+      "verified": true,
+      "discoveredAt": "2026-12-31T20:03:04Z",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=open.ac.uk&sz=128",
+      "validityType": "indefinite"
+    },
+    {
+      "id": "hp-life-agile-project-management",
+      "title": "Agile Project Management — HP LIFE",
+      "titleEn": "Agile Project Management — HP LIFE",
+      "description": "Certificat de fin de cours HP LIFE sur la gestion de projet agile (Scrum, Kanban, produit minimum viable). Pour débutants en gestion de projet ; certificat de complétion gratuit, non accrédité, délivré à la fin du cours.",
+      "descriptionEn": "HP LIFE course-completion certificate on agile project management (Scrum, Kanban, minimum viable product). For project-management beginners; free, non-accredited completion certificate issued at the end of the course.",
+      "category": "Gestion de projet",
+      "issuer": "HP Foundation, HP LIFE",
+      "location": "En ligne",
+      "languages": [
+        "Anglais"
+      ],
+      "duration": null,
+      "durationEn": null,
+      "durationHours": null,
+      "validity": "Cours et certificat de complétion gratuits, sans date limite annoncée",
+      "validityEn": "Free course and completion certificate, no announced deadline",
+      "deadline": null,
+      "officialUrl": "https://www.life-global.org/course/380",
+      "verified": true,
+      "discoveredAt": "2026-12-31T20:03:04Z",
+      "logoUrl": "https://icon.horse/icon/hp.com",
+      "validityType": "indefinite"
+    },
+    {
+      "id": "lean-six-sigma-white-belt",
+      "title": "Lean Six Sigma White Belt Certification",
+      "titleEn": "Lean Six Sigma White Belt Certification",
+      "description": "Certification d'entrée du Council for Six Sigma Certification sur les bases de la méthodologie Six Sigma (définition, historique, rôles). Pour débutants en amélioration des processus ; voie examen standard gratuite à 0 $, l'autre voie affichée à 399 $ est à éviter.",
+      "descriptionEn": "Entry-level certification from the Council for Six Sigma Certification on Six Sigma basics (definition, history, roles). For process-improvement beginners; the standard exam path is free at $0, the other path shown at $399 is to be avoided.",
+      "category": "Gestion de projet",
+      "issuer": "Council for Six Sigma Certification",
+      "location": "En ligne",
+      "languages": [
+        "Anglais"
+      ],
+      "duration": "Examen de 30 minutes, préparation libre",
+      "durationEn": "30-minute exam, self-paced preparation",
+      "durationHours": 0.5,
+      "validity": "Examen standard gratuit (0 $) sans date limite annoncée ; guides d'autoformation gratuits",
+      "validityEn": "Free standard exam ($0) with no announced deadline; free self-training guides",
+      "deadline": null,
+      "officialUrl": "https://www.sixsigmacouncil.org/lean-six-sigma-white-belt-certification/",
+      "verified": true,
+      "discoveredAt": "2026-12-31T20:03:04Z",
+      "logoUrl": "https://icon.horse/icon/sixsigmacouncil.org",
+      "validityType": "indefinite"
     }
   ],
-  "updatedAt": "2026-12-31T20:15:00Z"
+  "updatedAt": "2026-12-31T20:45:58Z"
 }
