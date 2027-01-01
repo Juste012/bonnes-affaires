@@ -4064,7 +4064,55 @@
       "discoveredAt": "2027-01-01T12:01:39Z",
       "logoUrl": "https://www.google.com/s2/favicons?domain=ibm.com&sz=128",
       "validityType": "indefinite"
+    },
+    {
+      "id": "esri-going-places-spatial-analysis",
+      "title": "Going Places with Spatial Analysis — Esri (MOOC)",
+      "titleEn": "Going Places with Spatial Analysis — Esri (MOOC)",
+      "description": "MOOC gratuit Esri de 6 semaines (2 à 3 heures par semaine à votre rythme) sur l'analyse spatiale avec ArcGIS : appliquer la pensée géospatiale et tirer des conclusions des données cartographiques, avec exercices pratiques sur le logiciel ArcGIS. Cours ouvert le 27 janvier 2027, inscription jusqu'au 10 février 2027 selon la page officielle vérifiée le 1er janvier 2027 ; certificat de fin de cours gratuit, compte ArcGIS gratuit requis.",
+      "descriptionEn": "Free 6-week Esri MOOC (2 to 3 self-paced hours per week) on spatial analysis with ArcGIS: apply geospatial thinking and draw insight from map data, with hands-on exercises in ArcGIS software. Course opens 27 January 2027, registration closes 10 February 2027 per the official page checked 1 January 2027; free certificate of completion, free ArcGIS account required.",
+      "category": "Data",
+      "issuer": "Esri",
+      "location": "En ligne",
+      "languages": [
+        "Anglais"
+      ],
+      "duration": "6 semaines, 2 à 3 heures par semaine à votre rythme (cours du 27 janvier au 10 mars 2027)",
+      "durationEn": "6 weeks, 2 to 3 self-paced hours per week (course from 27 January to 10 March 2027)",
+      "durationHours": 15,
+      "validity": "Inscription gratuite jusqu'au 10 février 2027 ; certificat de fin de cours gratuit, durée de validité du certificat non précisée sur la page officielle",
+      "validityEn": "Free registration until 10 February 2027; free certificate of completion, certificate validity period not stated on the official page",
+      "deadline": "2027-02-10T23:59:00Z",
+      "officialUrl": "https://www.esri.com/en-us/training/catalog/live-training-seminars-moocs",
+      "verified": true,
+      "discoveredAt": "2027-01-01T20:15:00Z",
+      "logoUrl": "https://icon.horse/icon/esri.com",
+      "validityType": "deadline"
+    },
+    {
+      "id": "adbi-introduction-e-commerce",
+      "title": "Introduction to E-Commerce — ADBI E-Learning",
+      "titleEn": "Introduction to E-Commerce — ADBI E-Learning",
+      "description": "Cours gratuit ADBI E-Learning (Institut de la Banque asiatique de développement) : concepts du commerce électronique, modèles d'affaires en ligne, aspects techniques et banque en ligne, en 2 unités vidéo de 41 minutes. Quiz de 8 questions à réussir à 80 % ou plus et questionnaire de retour, puis certificat gratuit avec identifiant unique, selon la page officielle du cours.",
+      "descriptionEn": "Free ADBI E-Learning course (Asian Development Bank Institute): e-commerce concepts, online business models, technical aspects and online banking, in 2 video units of 41 minutes. Pass an 8-question quiz at 80% or more and answer feedback questions, then get a free certificate with a unique ID, per the official course page.",
+      "category": "Business",
+      "issuer": "Asian Development Bank Institute (ADBI)",
+      "location": "En ligne",
+      "languages": [
+        "Anglais"
+      ],
+      "duration": "1 heure 22 minutes (2 unités vidéo de 41 minutes)",
+      "durationEn": "1 hour 22 minutes (2 video units of 41 minutes)",
+      "durationHours": 1.37,
+      "validity": "Cours et certificat gratuits sans date limite annoncée ; durée de validité du certificat non précisée sur la page officielle",
+      "validityEn": "Free course and certificate with no deadline announced; certificate validity period not stated on the official page",
+      "deadline": null,
+      "officialUrl": "https://elearning-adbi.org/courses/introduction-to-e-commerce/",
+      "verified": true,
+      "discoveredAt": "2027-01-01T20:15:00Z",
+      "logoUrl": "https://icon.horse/icon/elearning-adbi.org",
+      "validityType": "indefinite"
     }
   ],
-  "updatedAt": "2027-01-01T12:59:13Z"
+  "updatedAt": "2027-01-01T20:15:00Z"
 }
