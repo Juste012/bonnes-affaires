@@ -4112,7 +4112,32 @@
       "discoveredAt": "2027-01-01T20:15:00Z",
       "logoUrl": "https://icon.horse/icon/elearning-adbi.org",
       "validityType": "indefinite"
+    },
+    {
+      "id": "dreambuilder-program",
+      "title": "DreamBuilder Program",
+      "titleEn": "DreamBuilder Program",
+      "description": "Programme d’entrepreneuriat gratuit en 13 cours (marketing, prix, comptabilité, financement) qui aboutit à un business plan personnalisé et à un certificat de fin de programme. Conçu pour les femmes entrepreneures et ouvert à toute personne qui lance ou développe une petite entreprise. Inscrivez-vous directement sur le site officiel : un partenaire local peut demander de petits frais.",
+      "descriptionEn": "Free entrepreneurship program in 13 courses (marketing, pricing, accounting, financing) leading to a personalized business plan and a program completion certificate. Designed for women entrepreneurs and open to anyone starting or growing a small business. Register directly on the official site: a local partner may charge small fees.",
+      "category": "Business",
+      "issuer": "Thunderbird School of Global Management et Freeport-McMoRan Foundation",
+      "location": "En ligne (Phoenix, États-Unis)",
+      "languages": [
+        "Anglais",
+        "Espagnol"
+      ],
+      "duration": "Environ 25 à 30 heures",
+      "durationEn": "About 25 to 30 hours",
+      "durationHours": 28,
+      "validity": "Gratuit sans date limite annoncée en s’inscrivant directement sur le site DreamBuilder",
+      "validityEn": "Free with no announced deadline when registering directly on the DreamBuilder site",
+      "deadline": null,
+      "officialUrl": "https://dreambuilder.org/programs/",
+      "verified": true,
+      "discoveredAt": "2027-01-01T20:01:51Z",
+      "logoUrl": "https://icon.horse/icon/dreambuilder.org",
+      "validityType": "indefinite"
     }
   ],
-  "updatedAt": "2027-01-01T20:15:00Z"
+  "updatedAt": "2027-01-01T20:48:00Z"
 }

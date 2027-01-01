@@ -337,27 +337,6 @@
       "logoUrl": "https://icon.horse/icon/workbuddy.ai"
     },
     {
-      "id": "sybil-free-models",
-      "product": "Sybil (Manifold Labs)",
-      "title": "Tous les modèles ouverts gratuits en chat et API jusqu'au 1er janvier 2027",
-      "titleEn": "All open models free in chat and API until January 1, 2027",
-      "tier": "A",
-      "category": "api_tokens",
-      "conditions": "Pages officielles Sybil lues le 27 décembre : usage gratuit jusqu'au 1er janvier 2027 à 9 h Pacific Time, ensuite plan ou crédits obligatoires, aucun plan gratuit. Carte à l'inscription non confirmée sur les pages publiques. Attention confidentialité : les requêtes non payées peuvent être stockées pendant la promotion, n'y envoyez rien de sensible.",
-      "conditionsEn": "Official Sybil pages read on December 27: usage free until January 1, 2027 at 9:00 AM Pacific Time, then a plan or credits are required, no free plan. Card requirement at sign-up not confirmed on public pages. Privacy warning: unpaid requests may be stored during the promotion, do not send anything sensitive.",
-      "deadline": "2027-01-01T17:00:00Z",
-      "officialUrl": "https://sybil.com/pricing",
-      "verified": true,
-      "lifetimeFree": false,
-      "cardRequired": "unknown",
-      "idVerification": "unknown",
-      "autoRenew": "no",
-      "geoStatus": "unknown",
-      "newUsersOnly": "no",
-      "discoveredAt": "2026-12-27T12:25:44Z",
-      "logoUrl": "https://icon.horse/icon/sybil.com"
-    },
-    {
       "id": "amd-ai-developer-credits",
       "product": "AMD AI Developer Program",
       "title": "Crédit d'introduction au choix : 100 $ de GPU cloud AMD ou 5 points Token Lab API",
@@ -2624,7 +2603,28 @@
       "newUsersOnly": "no",
       "discoveredAt": "2027-01-01T20:15:00Z",
       "logoUrl": "https://icon.horse/icon/nebius.com"
+    },
+    {
+      "id": "steam-cave-of-treats",
+      "product": "Steam — Cave of Treats",
+      "title": "Cave of Treats gratuit sur Steam à ajouter avant son retrait le 15 février 2027",
+      "titleEn": "Cave of Treats free on Steam, add it before its removal on 15 February 2027",
+      "tier": "C",
+      "category": "jeux",
+      "conditions": "Ajoutez gratuitement Cave of Treats à votre bibliothèque Steam avant son retrait définitif le 15 février 2027, date de fermeture du studio Soligames, selon l’annonce officielle du développeur sur Steam. Les copies ajoutées avant cette date restent téléchargeables et jouables ; seul le classement en ligne disparaîtra. Compte Steam gratuit requis, sans carte. Heure exacte de retrait non annoncée : n’attendez pas le dernier jour.",
+      "conditionsEn": "Add Cave of Treats to your Steam library for free before its permanent removal on 15 February 2027, when studio Soligames closes, per the developer’s official Steam announcement. Copies added before that date remain downloadable and playable; only the online leaderboard will disappear. Free Steam account required, no card. Exact removal time not announced: do not wait until the last day.",
+      "deadline": null,
+      "officialUrl": "https://store.steampowered.com/news/app/4227010/view/698783859690440216",
+      "verified": true,
+      "lifetimeFree": true,
+      "cardRequired": "no",
+      "idVerification": "no",
+      "autoRenew": "no",
+      "geoStatus": "unknown",
+      "newUsersOnly": "no",
+      "discoveredAt": "2027-01-01T20:01:51Z",
+      "logoUrl": "https://icon.horse/icon/store.steampowered.com"
     }
   ],
-  "updatedAt": "2027-01-01T20:15:00Z"
+  "updatedAt": "2027-01-01T20:48:00Z"
 }
