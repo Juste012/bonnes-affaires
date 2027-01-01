@@ -2498,7 +2498,8 @@
       "newUsersOnly": "no",
       "discoveredAt": "2027-01-01T04:58:22Z",
       "logoUrl": "https://icon.horse/icon/requesty.ai"
-    }
+    },
+    {"id":"zapier-mcp-appels-gratuits","product":"Zapier MCP","title":"Zapier MCP gratuit jusqu'au 5 janvier 2027 : appels d'outils sans consommer de tâches","titleEn":"Zapier MCP free until 5 January 2027: tool calls use no tasks","tier":"B","category":"plateformes_limite","conditions":"Page officielle Zapier vérifiée le 1er janvier 2027 : les appels d'outils Zapier MCP sont gratuits jusqu'au 5 janvier 2027 à 12 h ET (17 h GMT), puis chaque appel réussi consommera 1 tâche du forfait. Compte Zapier gratuit possible, sans carte pour le plan Free ; connecter seulement les applications nécessaires, Zapier gère les identifiants des applications connectées. Après la date, rester sur le plan Free (100 tâches/mois) pour ne rien payer.","conditionsEn":"Official Zapier page checked 1 January 2027: Zapier MCP tool calls are free until 5 January 2027 at 12 p.m. ET (17:00 GMT), then each successful call will use 1 task from your plan. A free Zapier account works, no card for the Free plan; connect only the apps you need, Zapier manages connected-app credentials. After the deadline, stay on the Free plan (100 tasks/month) to pay nothing.","deadline":"2027-01-05T17:00:00Z","officialUrl":"https://zapier.com/mcp","verified":true,"lifetimeFree":false,"cardRequired":"no","idVerification":"unknown","autoRenew":"no","geoStatus":"unknown","newUsersOnly":"no","discoveredAt":"2027-01-01T12:15:00Z","logoUrl":"https://icon.horse/icon/zapier.com"}
   ],
-  "updatedAt": "2027-01-01T05:54:08Z"
+  "updatedAt": "2027-01-01T12:15:00Z"
 }
