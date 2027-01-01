@@ -1858,30 +1858,6 @@
       "validityType": "indefinite"
     },
     {
-      "id": "sap-joule-studio-developer",
-      "title": "SAP Certified – Joule Studio Developer (une tentative d'examen gratuite)",
-      "titleEn": "SAP Certified – Joule Studio Developer (one free exam attempt)",
-      "description": "Campagne de lancement SAP : une tentative gratuite à l'examen de certification Joule Studio (agents IA), sans abonnement SAP Learning Hub ni carte. Bon à réclamer avant le 31 décembre 2026, examen à terminer avant le 31 janvier 2027 selon la page campagne ; système de pratique ouvert 24 heures seulement. Après la campagne, l'examen devient payant.",
-      "descriptionEn": "SAP launch campaign: one free attempt at the Joule Studio certification exam (AI agents), no SAP Learning Hub subscription or card. Claim the voucher by 31 December 2026 and complete the exam by 31 January 2027 per the campaign page; the practice system is open for only 24 hours. After the campaign, the exam becomes paid.",
-      "category": "IA",
-      "issuer": "SAP Learning",
-      "location": "En ligne",
-      "languages": [
-        "Anglais"
-      ],
-      "duration": "Examen pratique de 2 heures, système de pratique de 24 heures",
-      "durationEn": "2-hour performance-based exam, 24-hour practice system",
-      "durationHours": 2,
-      "validity": "Gratuit une fois, bon à réclamer avant le 31 décembre 2026",
-      "validityEn": "Free once, claim the voucher by 31 December 2026",
-      "deadline": "2026-12-31",
-      "officialUrl": "https://learning.sap.com/joule-studio-certification",
-      "verified": true,
-      "discoveredAt": "2026-12-27T20:16:38Z",
-      "logoUrl": "https://icon.horse/icon/sap.com",
-      "validityType": "indefinite"
-    },
-    {
       "id": "kmooc-kyunghee-easy-ai-vibe-coding",
       "title": "Easy AI and Vibe Coding — Université Kyung Hee (K-MOOC, en coréen)",
       "titleEn": "Easy AI and Vibe Coding — Kyung Hee University (K-MOOC, in Korean)",
@@ -2146,30 +2122,6 @@
       "discoveredAt": "2026-12-28T10:42:00Z",
       "logoUrl": "https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg",
       "validityType": "indefinite"
-    },
-    {
-      "id": "proofpoint-ai-agent-security-specialist",
-      "title": "Certified AI Agent Security Specialist — Proofpoint",
-      "titleEn": "Certified AI Agent Security Specialist — Proofpoint",
-      "description": "Certification gratuite Proofpoint sur la sécurité des agents IA : 3 sessions à la demande et 3 examens à réussir à 100 % (tentatives illimitées), certificat et badge Credly gratuits. Page officielle : toutes les certifications Specialist sont gratuites, à terminer avant le 31 décembre 2026. Inscription par e-mail, accès à la plateforme sous 3 à 5 jours ouvrés : s’y prendre tôt.",
-      "descriptionEn": "Free Proofpoint certification on AI agent security: 3 on-demand sessions and 3 exams to pass at 100% (unlimited attempts), free certificate and Credly badge. Official page: all Specialist certifications are free, to complete by 31 December 2026. Email enrolment, platform access within 3–5 business days: start early.",
-      "category": "Sécurité",
-      "issuer": "Proofpoint",
-      "location": "En ligne",
-      "languages": [
-        "Anglais"
-      ],
-      "duration": "3 sessions d’environ 1 heure",
-      "durationEn": "3 sessions of about 1 hour",
-      "durationHours": 3,
-      "validity": "Gratuit, à terminer avant le 31 décembre 2026",
-      "validityEn": "Free, complete by 31 December 2026",
-      "deadline": "2026-12-31T23:59:00Z",
-      "officialUrl": "https://www.proofpoint.com/us/ai-agent-security-on-demand-specialist-certifications",
-      "verified": true,
-      "discoveredAt": "2026-12-28T12:20:00Z",
-      "logoUrl": "https://icon.horse/icon/proofpoint.com",
-      "validityType": "period"
     },
     {
       "id": "helsinki-ethics-of-ai",
@@ -3613,32 +3565,6 @@
       "validityType": "indefinite"
     },
     {
-      "id": "certiprof-ai-foundation-microcredential",
-      "title": "AI Foundation Microcredential (AIFM)",
-      "titleEn": "AI Foundation Microcredential (AIFM)",
-      "description": "Micro-certification CertiProf de culture IA : 100 concepts essentiels en 8 dimensions, e-learning d'environ 2 heures puis examen en ligne de 20 questions en 30 minutes (80 % pour réussir, reprises illimitées). Formation, examen, certificat et badge numérique entièrement gratuits pour 200 000 candidats, offre se terminant le 31 décembre 2026 selon la page officielle. Aucun prérequis, en anglais, espagnol ou portugais brésilien.",
-      "descriptionEn": "CertiProf AI literacy microcredential: 100 essential concepts across 8 dimensions, about 2 hours of e-learning then a 20-question, 30-minute online exam (80% to pass, unlimited retakes). Training, exam, certificate and digital badge entirely free for 200,000 candidates, offer ending 31 December 2026 per the official page. No prerequisites, in English, Spanish or Brazilian Portuguese.",
-      "category": "IA",
-      "issuer": "CertiProf",
-      "location": "En ligne",
-      "languages": [
-        "Anglais",
-        "Espagnol",
-        "Portugais"
-      ],
-      "duration": "Environ 2 h 30 (e-learning 2 h + examen 30 min)",
-      "durationEn": "About 2.5 hours (2 h e-learning + 30 min exam)",
-      "durationHours": 2.5,
-      "validity": "Certificat et badge valables 1 an ; gratuité de l'examen jusqu'au 31 décembre 2026",
-      "validityEn": "Certificate and badge valid for 1 year; free exam until 31 December 2026",
-      "deadline": "2026-12-31T23:59:00Z",
-      "officialUrl": "https://certiprof.com/pages/ai-foundation-microcredential",
-      "verified": true,
-      "discoveredAt": "2026-12-31T12:20:00Z",
-      "logoUrl": "https://icon.horse/icon/certiprof.com",
-      "validityType": "period"
-    },
-    {
       "id": "new-relic-apm-practitioner-ai-monitoring",
       "title": "APM Practitioner - AI Monitoring for APM",
       "titleEn": "APM Practitioner - AI Monitoring for APM",
@@ -4044,7 +3970,29 @@
       "verified": true,
       "discoveredAt": "2027-01-01T05:20:00Z",
       "logoUrl": "https://icon.horse/icon/onlyoffice.com"
+    },
+    {
+      "id": "databricks-generative-ai-fundamentals",
+      "title": "Generative AI Fundamentals — Databricks",
+      "titleEn": "Generative AI Fundamentals — Databricks",
+      "description": "Badge officiel Databricks attestant des bases de l’IA générative, de ses usages et de son lien avec les agents IA, après un court quiz. Pour les débutants et profils data/IA qui veulent une première preuve partageable sur LinkedIn.",
+      "descriptionEn": "Official Databricks badge covering the basics of generative AI, its uses and its link with AI agents, after a short quiz. For beginners and data/AI profiles who want a first shareable proof on LinkedIn.",
+      "category": "IA",
+      "issuer": "Databricks",
+      "location": "En ligne",
+      "languages": [],
+      "duration": "Environ 1 heure",
+      "durationEn": "About 1 hour",
+      "durationHours": 1,
+      "validity": "Formation et quiz gratuits sans date limite annoncée sur la page officielle",
+      "validityEn": "Free training and quiz with no deadline announced on the official page",
+      "deadline": null,
+      "officialUrl": "https://www.databricks.com/learn/training/generative-ai-fundamentals-accreditation",
+      "verified": true,
+      "discoveredAt": "2027-01-01T04:58:22Z",
+      "logoUrl": "https://icon.horse/icon/databricks.com",
+      "validityType": "indefinite"
     }
   ],
-  "updatedAt": "2027-01-01T05:20:00Z"
+  "updatedAt": "2027-01-01T05:54:08Z"
 }
