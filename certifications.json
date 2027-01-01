@@ -3992,7 +3992,8 @@
       "discoveredAt": "2027-01-01T04:58:22Z",
       "logoUrl": "https://icon.horse/icon/databricks.com",
       "validityType": "indefinite"
-    }
+    },
+          {"id":"scienceofapps-api-design-integration","title":"API Design and Integration Certification — Science of Apps","titleEn":"API Design and Integration Certification — Science of Apps","description":"Test de compétences gratuit Science of Apps (15 minutes, 15 questions, sans inscription) : conception REST, codes de statut, versioning, pagination, OAuth 2.0, webhooks, limites de débit et documentation OpenAPI. Certificat vérifiable gratuit (SOA-APID, QR code et identifiant) dès 70 % de bonnes réponses, téléchargeable en PDF/PNG et ajoutable à LinkedIn, selon la page officielle vérifiée le 1er janvier 2027. Certification d'un organisme privé, non accréditée.","descriptionEn":"Free Science of Apps skill test (15 minutes, 15 questions, no sign-up): REST design, status codes, versioning, pagination, OAuth 2.0, webhooks, rate limits and OpenAPI documentation. Free verifiable certificate (SOA-APID, QR code and credential ID) at 70% or more, downloadable as PDF/PNG and addable to LinkedIn, per the official page checked 1 January 2027. Private-issuer certification, not accredited.","category":"Développement","issuer":"Science of Apps","location":"En ligne","languages":["Anglais"],"duration":"Test de 15 minutes (15 questions)","durationEn":"15-minute test (15 questions)","durationHours":0.25,"validity":"Certification gratuite sans date limite annoncée ; durée de validité du certificat non précisée sur la page officielle","validityEn":"Free certification with no deadline announced; certificate validity period not stated on the official page","deadline":null,"officialUrl":"https://scienceofapps.com/certification/api-design-and-integration/","verified":true,"discoveredAt":"2027-01-01T12:15:00Z","logoUrl":"https://icon.horse/icon/scienceofapps.com"}
   ],
-  "updatedAt": "2027-01-01T05:54:08Z"
+"updatedAt": "2027-01-01T12:15:00Z"
 }
