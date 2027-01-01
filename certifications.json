@@ -3993,7 +3993,78 @@
       "logoUrl": "https://icon.horse/icon/databricks.com",
       "validityType": "indefinite"
     },
-          {"id":"scienceofapps-api-design-integration","title":"API Design and Integration Certification — Science of Apps","titleEn":"API Design and Integration Certification — Science of Apps","description":"Test de compétences gratuit Science of Apps (15 minutes, 15 questions, sans inscription) : conception REST, codes de statut, versioning, pagination, OAuth 2.0, webhooks, limites de débit et documentation OpenAPI. Certificat vérifiable gratuit (SOA-APID, QR code et identifiant) dès 70 % de bonnes réponses, téléchargeable en PDF/PNG et ajoutable à LinkedIn, selon la page officielle vérifiée le 1er janvier 2027. Certification d'un organisme privé, non accréditée.","descriptionEn":"Free Science of Apps skill test (15 minutes, 15 questions, no sign-up): REST design, status codes, versioning, pagination, OAuth 2.0, webhooks, rate limits and OpenAPI documentation. Free verifiable certificate (SOA-APID, QR code and credential ID) at 70% or more, downloadable as PDF/PNG and addable to LinkedIn, per the official page checked 1 January 2027. Private-issuer certification, not accredited.","category":"Développement","issuer":"Science of Apps","location":"En ligne","languages":["Anglais"],"duration":"Test de 15 minutes (15 questions)","durationEn":"15-minute test (15 questions)","durationHours":0.25,"validity":"Certification gratuite sans date limite annoncée ; durée de validité du certificat non précisée sur la page officielle","validityEn":"Free certification with no deadline announced; certificate validity period not stated on the official page","deadline":null,"officialUrl":"https://scienceofapps.com/certification/api-design-and-integration/","verified":true,"discoveredAt":"2027-01-01T12:15:00Z","logoUrl":"https://icon.horse/icon/scienceofapps.com"}
+    {
+      "id": "scienceofapps-api-design-integration",
+      "title": "API Design and Integration Certification — Science of Apps",
+      "titleEn": "API Design and Integration Certification — Science of Apps",
+      "description": "Test de compétences gratuit Science of Apps (15 minutes, 15 questions, sans inscription) : conception REST, codes de statut, versioning, pagination, OAuth 2.0, webhooks, limites de débit et documentation OpenAPI. Certificat vérifiable gratuit (SOA-APID, QR code et identifiant) dès 70 % de bonnes réponses, téléchargeable en PDF/PNG et ajoutable à LinkedIn, selon la page officielle vérifiée le 1er janvier 2027. Certification d'un organisme privé, non accréditée.",
+      "descriptionEn": "Free Science of Apps skill test (15 minutes, 15 questions, no sign-up): REST design, status codes, versioning, pagination, OAuth 2.0, webhooks, rate limits and OpenAPI documentation. Free verifiable certificate (SOA-APID, QR code and credential ID) at 70% or more, downloadable as PDF/PNG and addable to LinkedIn, per the official page checked 1 January 2027. Private-issuer certification, not accredited.",
+      "category": "Développement",
+      "issuer": "Science of Apps",
+      "location": "En ligne",
+      "languages": [
+        "Anglais"
+      ],
+      "duration": "Test de 15 minutes (15 questions)",
+      "durationEn": "15-minute test (15 questions)",
+      "durationHours": 0.25,
+      "validity": "Certification gratuite sans date limite annoncée ; durée de validité du certificat non précisée sur la page officielle",
+      "validityEn": "Free certification with no deadline announced; certificate validity period not stated on the official page",
+      "deadline": null,
+      "officialUrl": "https://scienceofapps.com/certification/api-design-and-integration/",
+      "verified": true,
+      "discoveredAt": "2027-01-01T12:15:00Z",
+      "logoUrl": "https://icon.horse/icon/scienceofapps.com"
+    },
+    {
+      "id": "hp-life-data-storytelling-basics",
+      "title": "Data Storytelling Basics",
+      "titleEn": "Data Storytelling Basics",
+      "description": "Cours HP LIFE pour transformer des données en récits clairs qui éclairent les décisions, avec visualisation et usage responsable de l'IA. Certificat de fin de cours gratuit, non accrédité, adapté aux étudiants et professionnels débutants en data.",
+      "descriptionEn": "HP LIFE course on turning data into clear stories that inform decisions, with visualisation and responsible use of AI. Free, non-accredited course completion certificate, suited to students and professionals new to data.",
+      "category": "Data",
+      "issuer": "HP Foundation, HP LIFE",
+      "location": "En ligne",
+      "languages": [],
+      "duration": "Jusqu'à environ 1 heure",
+      "durationEn": "Up to about 1 hour",
+      "durationHours": 1,
+      "validity": "Gratuit sans date limite annoncée ; certificat de fin de cours inclus, HP précise qu'il n'est accrédité par aucun établissement.",
+      "validityEn": "Free with no announced deadline; course completion certificate included, HP states it is not accredited by any institution.",
+      "deadline": null,
+      "officialUrl": "https://www.life-global.org/en",
+      "verified": true,
+      "discoveredAt": "2027-01-01T12:01:39Z",
+      "logoUrl": "https://icon.horse/icon/hp.com",
+      "validityType": "indefinite"
+    },
+    {
+      "id": "ibm-skillsbuild-getting-started-generative-ai",
+      "title": "Getting Started with Generative AI",
+      "titleEn": "Getting Started with Generative AI",
+      "description": "Badge numérique IBM SkillsBuild sur les fondements de l'IA générative, l'éthique, les risques et l'usage de modèles de langage (dont IBM Granite) en service client et création de contenu. Pour débutants, en français notamment, via un compte SkillsBuild et Credly gratuits.",
+      "descriptionEn": "IBM SkillsBuild digital badge on the foundations of generative AI, ethics, risks and using language models (including IBM Granite) in customer service and content creation. For beginners, available in French among other languages, via free SkillsBuild and Credly accounts.",
+      "category": "IA",
+      "issuer": "IBM SkillsBuild",
+      "location": "En ligne",
+      "languages": [
+        "Anglais",
+        "Portugais brésilien",
+        "Français",
+        "Espagnol"
+      ],
+      "duration": "Environ 3 heures",
+      "durationEn": "About 3 hours",
+      "durationHours": 3,
+      "validity": "Gratuit sans date limite annoncée ; badge numérique gratuit délivré via Credly, ce n'est ni un diplôme ni un crédit universitaire.",
+      "validityEn": "Free with no announced deadline; free digital badge issued via Credly, it is neither a degree nor university credit.",
+      "deadline": null,
+      "officialUrl": "https://skillsbuild.org/digital-credentials",
+      "verified": true,
+      "discoveredAt": "2027-01-01T12:01:39Z",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=ibm.com&sz=128",
+      "validityType": "indefinite"
+    }
   ],
-"updatedAt": "2027-01-01T12:15:00Z"
+  "updatedAt": "2027-01-01T12:59:13Z"
 }
