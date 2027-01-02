@@ -4209,7 +4209,79 @@
       "discoveredAt": "2027-01-02T05:18:00Z",
       "logoUrl": "https://icon.horse/icon/smarttechacademy.org",
       "validityType": "indefinite"
+    },
+    {
+      "id": "ey-microsoft-ai-skills-passport",
+      "title": "AI Skills Passport — EY et Microsoft",
+      "titleEn": "AI Skills Passport — EY and Microsoft",
+      "description": "Programme en ligne gratuit d'EY et Microsoft sur les fondements de l'IA, son usage responsable et ses applications pratiques, pour les apprenants de 16 ans et plus. Un certificat co-marqué EY et Microsoft est délivré à la fin du parcours, selon la page officielle EY vérifiée le 2 janvier 2027.",
+      "descriptionEn": "Free online program from EY and Microsoft on AI fundamentals, responsible use and practical applications, for learners aged 16 and over. A co-branded EY and Microsoft certificate is issued on completion, per the official EY page checked on 2 January 2027.",
+      "category": "IA",
+      "issuer": "EY et Microsoft",
+      "location": "En ligne (Londres, Royaume-Uni)",
+      "languages": [
+        "Anglais"
+      ],
+      "duration": "Environ 6 à 10 heures",
+      "durationEn": "About 6 to 10 hours",
+      "durationHours": 8,
+      "validity": "Cours et certificat gratuits sans date limite annoncée sur la page officielle ; durée de validité du certificat non précisée",
+      "validityEn": "Free course and certificate with no deadline announced on the official page; certificate validity period not stated",
+      "deadline": null,
+      "officialUrl": "https://www.ey.com/en_gl/ai-skills-passport",
+      "verified": true,
+      "discoveredAt": "2027-01-02T04:59:18Z",
+      "logoUrl": "https://icon.horse/icon/ey.com",
+      "validityType": "indefinite"
+    },
+    {
+      "id": "yoast-seo-for-beginners",
+      "title": "SEO for Beginners — Yoast",
+      "titleEn": "SEO for Beginners — Yoast",
+      "description": "Cours gratuit Yoast sur les fondamentaux du référencement : fonctionnement des moteurs de recherche, mots-clés, rédaction SEO et structure de site, en 20 courtes vidéos avec quiz. Certificat et badge délivrés à la fin, pour débutants sans expérience, selon la page officielle vérifiée le 2 janvier 2027. Compte MyYoast gratuit requis, sans coordonnées de paiement.",
+      "descriptionEn": "Free Yoast course on SEO fundamentals: how search engines work, keywords, SEO writing and site structure, in 20 short videos with quizzes. Certificate and badge issued at the end, for beginners with no experience, per the official page checked on 2 January 2027. Free MyYoast account required, no payment details.",
+      "category": "Marketing",
+      "issuer": "Yoast",
+      "location": "En ligne (Wijchen, Pays-Bas)",
+      "languages": [
+        "Anglais"
+      ],
+      "duration": "Environ 2 heures de vidéo",
+      "durationEn": "About 2 hours of video",
+      "durationHours": 2,
+      "validity": "Cours entièrement gratuit sans coordonnées de paiement, sans date limite et accès qui n'expire pas, selon la page officielle",
+      "validityEn": "Entirely free course with no payment details, no deadline and access that does not expire, per the official page",
+      "deadline": null,
+      "officialUrl": "https://yoast.com/academy/free-seo-training-seo-for-beginners/",
+      "verified": true,
+      "discoveredAt": "2027-01-02T04:59:18Z",
+      "logoUrl": "https://icon.horse/icon/yoast.com",
+      "validityType": "indefinite"
+    },
+    {
+      "id": "harvard-cs50-databases-sql",
+      "title": "CS50's Introduction to Databases with SQL — Harvard",
+      "titleEn": "CS50's Introduction to Databases with SQL — Harvard",
+      "description": "Cours Harvard CS50 sur les bases de données relationnelles avec SQL : requêtes, conception, optimisation et passage à l'échelle, avec travaux notés et projet final. Le certificat CS50 est gratuit avec au moins 70 % à chaque travail et au projet final ; le certificat vérifié edX est payant et distinct, selon la page officielle CS50 vérifiée le 2 janvier 2027.",
+      "descriptionEn": "Harvard CS50 course on relational databases with SQL: querying, designing, optimizing and scaling, with graded work and a final project. The CS50 certificate is free with at least 70% on each assignment and the final project; the edX verified certificate is paid and separate, per the official CS50 page checked on 2 January 2027.",
+      "category": "Data",
+      "issuer": "Harvard University (CS50)",
+      "location": "En ligne (Cambridge, États-Unis)",
+      "languages": [
+        "Anglais"
+      ],
+      "duration": "7 semaines à 6-12 h/semaine",
+      "durationEn": "7 weeks at 6-12 hours/week",
+      "durationHours": 63,
+      "validity": "Gratuit, travaux à terminer avant le 30 juin 2027 ; certificat CS50 gratuit si chaque travail et le projet final atteignent 70 %",
+      "validityEn": "Free, complete the work by 30 June 2027; free CS50 certificate if each assignment and the final project reach 70%",
+      "deadline": "2027-06-30T23:59:00Z",
+      "officialUrl": "https://cs50.harvard.edu/sql/certificate/",
+      "verified": true,
+      "discoveredAt": "2027-01-02T04:59:18Z",
+      "logoUrl": "https://icon.horse/icon/harvard.edu",
+      "validityType": "indefinite"
     }
   ],
-  "updatedAt": "2027-01-02T05:18:00Z"
+  "updatedAt": "2027-01-02T05:58:00Z"
 }

@@ -2185,27 +2185,6 @@
       "logoUrl": "https://icon.horse/icon/epicgames.com"
     },
     {
-      "id": "epic-together-after-dark",
-      "product": "Epic Games Store — Together After Dark",
-      "title": "Together After Dark gratuit à garder sur Epic Games Store jusqu'au 2 janvier 2027 (non vérifié)",
-      "titleEn": "Together After Dark free to keep on Epic Games Store until 2 January 2027 (unverified)",
-      "tier": "B",
-      "category": "jeux",
-      "conditions": "Fiche non vérifiée : la page Epic officielle est derrière un contrôle d'âge (18+) qui a empêché de lire le prix le 31 décembre 2026. Plusieurs sources concordantes annoncent le jeu d'horreur coopératif (1 à 4 joueurs, Windows, prix habituel 2,99 $) gratuit à garder jusqu'au 2 janvier 2027 à 3 h 03 UTC, promotion du développeur. Compte Epic gratuit et authentification à deux facteurs requis, sans carte. Vérifier impérativement le total 0,00 $ avant de confirmer.",
-      "conditionsEn": "Unverified listing: the official Epic page sits behind an age gate (18+) that prevented reading the price on 31 December 2026. Several consistent sources report the co-op horror game (1-4 players, Windows, usual price $2.99) free to keep until 2 January 2027 at 03:03 UTC, a developer promotion. Free Epic account and two-factor authentication required, no card. Always check the $0.00 total before confirming.",
-      "deadline": "2027-01-02T03:03:00Z",
-      "officialUrl": "https://store.epicgames.com/en-US/p/together-after-dark-fa0ce0",
-      "verified": false,
-      "lifetimeFree": true,
-      "cardRequired": "no",
-      "idVerification": "unknown",
-      "autoRenew": "no",
-      "geoStatus": "unknown",
-      "newUsersOnly": "no",
-      "discoveredAt": "2026-12-31T12:20:00Z",
-      "logoUrl": "https://icon.horse/icon/epicgames.com"
-    },
-    {
       "id": "simafri-vps-gratuit",
       "product": "Simafri Free VPS",
       "title": "VPS Linux gratuit sans carte chez Simafri (0,5 vCPU, 512 Mo RAM, root, Docker)",
@@ -2689,5 +2668,5 @@
       "logoUrl": "https://icon.horse/icon/epicgames.com"
     }
   ],
-  "updatedAt": "2027-01-02T05:18:00Z"
+  "updatedAt": "2027-01-02T05:58:00Z"
 }
