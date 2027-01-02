@@ -4137,7 +4137,79 @@
       "discoveredAt": "2027-01-01T20:01:51Z",
       "logoUrl": "https://icon.horse/icon/dreambuilder.org",
       "validityType": "indefinite"
+    },
+    {
+      "id": "xero-associate-certification-level-1",
+      "title": "Xero associate certification (Level 1)",
+      "titleEn": "Xero associate certification (Level 1)",
+      "description": "Certification gratuite Xero de niveau 1 sur les fondamentaux du logiciel de comptabilité Xero : saisie des informations financières de base et prise en main rapide. Cours en ligne à son rythme (1 à 2 heures selon Xero Central), webinaire en direct ou évaluation directe, puis badge numérique et certificat PDF téléchargeable après réussite, selon la page officielle vérifiée le 2 janvier 2027. Les niveaux 2 et 3 se font ensuite dans l'ordre, également gratuitement.",
+      "descriptionEn": "Free Xero Level 1 certification on the fundamentals of the Xero accounting software: entering basic financial information and getting set up quickly. Self-paced online course (1 to 2 hours per Xero Central), live webinar or assessment only, then a digital badge and downloadable PDF certificate on passing, per the official page checked 2 January 2027. Levels 2 and 3 follow in order, also free.",
+      "category": "Finance",
+      "issuer": "Xero",
+      "location": "En ligne",
+      "languages": [
+        "Anglais"
+      ],
+      "duration": "1 à 2 heures (cours à son rythme)",
+      "durationEn": "1 to 2 hours (self-paced course)",
+      "durationHours": 1.5,
+      "validity": "Certification et certificat gratuits sans date limite annoncée ; certificat valable 12 mois à partir de son obtention, renouvelable par l'évaluation annuelle gratuite du niveau le plus élevé détenu (80 % requis)",
+      "validityEn": "Free certification and certificate with no announced deadline; certificate valid for 12 months from the day it is earned, renewable through the free annual recertification assessment for the highest level held (80% pass mark)",
+      "deadline": null,
+      "officialUrl": "https://www.xero.com/hk/certifications/",
+      "verified": true,
+      "discoveredAt": "2027-01-02T05:18:00Z",
+      "logoUrl": "https://icon.horse/icon/xero.com",
+      "validityType": "period"
+    },
+    {
+      "id": "nonprofitready-board-member-essentials",
+      "title": "Nonprofit Board Member Essentials Certificate — NonprofitReady",
+      "titleEn": "Nonprofit Board Member Essentials Certificate — NonprofitReady",
+      "description": "Programme de certificat gratuit NonprofitReady (Cornerstone OnDemand Foundation, avec le Center for Nonprofit Management) pour les personnes qui veulent rejoindre ou siéger au conseil d'administration d'une organisation à but non lucratif : trois cours en ligne (rôle des conseils, fonctionnement efficace, évaluation de l'efficacité), puis examen de certificat et badge, selon la page officielle vérifiée le 2 janvier 2027. Toute la plateforme NonprofitReady est annoncée 100 % gratuite, compte gratuit requis.",
+      "descriptionEn": "Free NonprofitReady certificate program (Cornerstone OnDemand Foundation, with the Center for Nonprofit Management) for people who want to join or serve on a nonprofit board: three online courses (board roles, operating effectively, determining board effectiveness), then a certificate exam and badge, per the official page checked 2 January 2027. The whole NonprofitReady platform is stated to be 100% free; a free account is required.",
+      "category": "Humanitaire",
+      "issuer": "NonprofitReady (Cornerstone OnDemand Foundation)",
+      "location": "En ligne",
+      "languages": [
+        "Anglais"
+      ],
+      "duration": "3 cours en ligne, durée non précisée sur la page officielle",
+      "durationEn": "3 online courses, duration not stated on the official page",
+      "durationHours": null,
+      "validity": "Cours, examen et certificat gratuits sans date limite annoncée ; durée de validité du certificat non précisée sur la page officielle",
+      "validityEn": "Free courses, exam and certificate with no announced deadline; certificate validity period not stated on the official page",
+      "deadline": null,
+      "officialUrl": "https://www.nonprofitready.org/nonprofit-board-member-essentials-certificate",
+      "verified": true,
+      "discoveredAt": "2027-01-02T05:18:00Z",
+      "logoUrl": "https://icon.horse/icon/nonprofitready.org",
+      "validityType": "indefinite"
+    },
+    {
+      "id": "smarttech-data-analyst-bootcamp",
+      "title": "Data Analyst Bootcamp: SQL, Excel, Power BI, Python and AI — SmartTech Academy",
+      "titleEn": "Data Analyst Bootcamp: SQL, Excel, Power BI, Python and AI — SmartTech Academy",
+      "description": "Bootcamp gratuit SmartTech Academy pour débutants : SQL, Excel, Power BI et Python, 18 modules et 161 leçons en anglais, avec un quiz noté par module et un portfolio d'analyses. Selon les conditions officielles vérifiées le 2 janvier 2027, cours, quiz et certificat de fin de cours sont gratuits sans frais cachés ; le certificat atteste la fin du programme SmartTech et n'est pas un diplôme accrédité ni une certification professionnelle reconnue par un organisme officiel. Défi de janvier 2027 : terminer un cours avant le 31 janvier, sans obligation (la progression reste conservée après).",
+      "descriptionEn": "Free SmartTech Academy bootcamp for beginners: SQL, Excel, Power BI and Python, 18 modules and 161 lessons in English, with a graded quiz per module and an analysis portfolio. Per the official terms checked 2 January 2027, the course, quizzes and completion certificate are free with no hidden charge; the certificate confirms completion of the SmartTech program and is not an accredited degree or a professional certification endorsed by an official body. January 2027 challenge: finish one course by 31 January, with no obligation (progress is kept afterwards).",
+      "category": "Data",
+      "issuer": "SmartTech Academy",
+      "location": "En ligne",
+      "languages": [
+        "Anglais"
+      ],
+      "duration": "18 modules, 161 leçons, à son rythme (estimation du cours : 6 à 12 mois)",
+      "durationEn": "18 modules, 161 lessons, self-paced (course estimate: 6 to 12 months)",
+      "durationHours": null,
+      "validity": "Cours, quiz et certificat gratuits sans date limite annoncée ; durée de validité du certificat non précisée sur la page officielle",
+      "validityEn": "Free course, quizzes and certificate with no announced deadline; certificate validity period not stated on the official page",
+      "deadline": null,
+      "officialUrl": "https://www.smarttechacademy.org/courses/details/data-analyst-bootcamp-sql-excel-power-bi-python-and-ai-from-zero-to-portfolio",
+      "verified": true,
+      "discoveredAt": "2027-01-02T05:18:00Z",
+      "logoUrl": "https://icon.horse/icon/smarttechacademy.org",
+      "validityType": "indefinite"
     }
   ],
-  "updatedAt": "2027-01-01T20:48:00Z"
+  "updatedAt": "2027-01-02T05:18:00Z"
 }
