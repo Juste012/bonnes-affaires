@@ -197,7 +197,9 @@ const I18N={fr:{title:"Les bonnes affaires gratuites",intro:"Offres et certifica
 en:{title:"Free deals and certificates",intro:"Free deals and certificates, checked at the source before publishing.",deals:"Free deals",certs:"Free certificates",search:"Search a deal…",allCats:"All categories",allTiers:"All tiers",tabs:{new:"New today",major:"Major deals",expiring:"Expiring soon",lifetime:"Free for life",claimed:"Already claimed",fav:"My favourites"},nocard:"No card",verifiedOnly:"Verified only",empty:"No deal in this section yet.",verified:"Verified",unverified:"Unverified",certTitle:"Free certificates",certIntro:"Advanced search by category, issuer location, language and duration. ",certSearch:"Search a certificate, an organisation…",allLoc:"All locations",allLang:"All languages",allDur:"All durations",durMax:v=>"Up to "+v+" h",issuer:"Issuer",location:"Location",languages:"Languages",duration:"Average duration",validity:"Validity",getCert:"Get the certificate",certUpdated:d=>"Last updated: "+d+" (Abidjan).",certLoadErr:"Unable to load certifications right now.",updated:(d,n)=>"Last updated: "+d+" (Abidjan)."}};
 function T(){return I18N[LANG]}
 const CATEN={"IA":"AI","Sécurité":"Security","Infographie":"Graphic design","Humanitaire":"Humanitarian","Marketing":"Marketing","Data":"Data","Santé":"Health","Développement":"Development","Médias":"Media","Recherche":"Research","Éducation":"Education","Business":"Business"};
-function catLabel(c){return LANG==="en"?(CATEN[c]||c):c}
+const CERT_CAT_CANON={"ia":"IA","ai":"IA","developpement":"Développement","development":"Développement"};
+function canonCertCat(c){return CERT_CAT_CANON[String(c||"").trim().toLowerCase()]||c}
+function catLabel(c){c=canonCertCat(c);return LANG==="en"?(CATEN[c]||c):c}
 const LANGEN={"Français":"French","Anglais":"English","Espagnol":"Spanish","Arabe":"Arabic","Japonais":"Japanese","Allemand":"German","Portugais":"Portuguese","Multilingue":"Multilingual"};
 function langLabel(l){return LANG==="en"?(LANGEN[l]||l):l}
 const CATS_EN={ia_abonnements:"AI subscriptions",api_tokens:"Free API / tokens",serveurs:"Free servers",domaine_hebergement:"Free domain / hosting",licences:"Software licences",plateformes_limite:"Limited-access platforms",jeux:"Free Steam/Epic games",codes:"Redemption codes"};
@@ -279,7 +281,7 @@ const catEl=document.getElementById("cat");
 Object.entries(CATS).forEach(([k,l])=>{const o=document.createElement("option");o.value=k;o.textContent=l;catEl.appendChild(o)});
 ["q","cat","tier","nocard","verified"].forEach(id=>document.getElementById(id).addEventListener("input",render));
 setInterval(()=>document.querySelectorAll("[data-deadline]").forEach(el=>el.textContent=countdown(el.dataset.deadline)),30000);
-fetch("offers.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{offers=d.offers||[];
+fetch("offers.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{offers=(d.offers||[]).map(o=>({...o,category:({ia:"ia_abonnements",codes_caches:"codes"})[o.category]||o.category}));
  window.__offersUpdatedAt=d.updatedAt;
  render()}).catch(()=>{document.getElementById("empty").hidden=false;document.getElementById("empty").textContent="Impossible de charger les offres pour le moment."});
 
@@ -332,7 +334,7 @@ function certCard(c,st){let card=certCards.get(c.id);if(card){updateCertCard(car
 const certTabsEl=document.getElementById("cert-tabs");certTabsEl.innerHTML=CERT_TABS.map(([k,l])=>`<button data-cert-tab="${k}" class="${k===certTab?"active":""}">${l}</button>`).join("");certTabsEl.querySelectorAll("button").forEach(b=>b.onclick=()=>{certTab=b.dataset.certTab;certTabsEl.querySelectorAll("button").forEach(x=>x.classList.toggle("active",x===b));renderCerts()});
 ["cq","ccat","cloc","clang","cdur","cverified"].forEach(id=>document.getElementById(id).addEventListener("input",renderCerts));
 fetch("certifications.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
-  certifications=d.certifications||[];
+  certifications=(d.certifications||[]).map(c=>({...c,category:canonCertCat(c.category)}));
   window.__certsUpdatedAt=d.updatedAt;
   fillSelect("ccat",certifications.map(c=>c.category));
   fillSelect("cloc",certifications.map(c=>c.location));
