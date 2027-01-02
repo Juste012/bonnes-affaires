@@ -4281,7 +4281,38 @@
       "discoveredAt": "2027-01-02T04:59:18Z",
       "logoUrl": "https://icon.horse/icon/harvard.edu",
       "validityType": "indefinite"
+    },
+    {
+      "id": "basel-learn-osint",
+      "title": "Open-source Intelligence (OSINT) — Basel LEARN",
+      "titleEn": "Open-source Intelligence (OSINT) — Basel LEARN",
+      "description": "Cours en ligne gratuit et à son rythme du Basel Institute on Governance (plateforme Basel LEARN) sur le renseignement en sources ouvertes appliqué aux enquêtes de corruption et de blanchiment : cycle du renseignement, préparation de l'environnement de recherche, recherche web et bases de données, analyse de domaines, puis rapport OSINT sur une enquête simulée. Selon la page officielle vérifiée le 2 janvier 2027, après réussite du cours, un certificat de fin de cours est délivré gratuitement. Inscription gratuite requise sur la plateforme.",
+      "descriptionEn": "Free self-paced online course from the Basel Institute on Governance (Basel LEARN platform) on open-source intelligence for corruption and money-laundering investigations: the intelligence cycle, preparing the research environment, web and database searching, domain analysis, then an OSINT report on a simulated investigation. Per the official page checked 2 January 2027, on successfully completing the course a certificate of completion is awarded free of charge. Free registration on the platform is required.",
+      "category": "Sécurité",
+      "issuer": "Basel Institute on Governance (Basel LEARN / ICAR)",
+      "location": "En ligne (Bâle, Suisse)",
+      "languages": [
+        "Anglais",
+        "Espagnol",
+        "Portugais",
+        "Indonésien",
+        "Ukrainien",
+        "Bulgare",
+        "Serbe",
+        "Albanais"
+      ],
+      "duration": "7 sessions, environ 5 heures au total, à son rythme",
+      "durationEn": "7 sessions, approximately 5 hours in total, self-paced",
+      "durationHours": 5,
+      "validity": "Cours et certificat de fin de cours gratuits sans date limite annoncée ; durée de validité du certificat non précisée sur la page officielle",
+      "validityEn": "Free course and certificate of completion with no announced deadline; certificate validity period not stated on the official page",
+      "deadline": null,
+      "officialUrl": "https://jam-nuxt.baselgovernance.org/learning/basel-learn",
+      "verified": true,
+      "discoveredAt": "2027-01-02T12:15:00Z",
+      "logoUrl": "https://icon.horse/icon/baselgovernance.org",
+      "validityType": "indefinite"
     }
   ],
-  "updatedAt": "2027-01-02T08:58:55Z"
+  "updatedAt": "2027-01-02T12:15:00Z"
 }
